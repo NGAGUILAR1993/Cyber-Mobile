@@ -283,3 +283,19 @@ Contexto: Observatorio al 24/11: "Tienda online falsa" N.º 1 del ranking intern
 ## 2026-11-25 · Vera en todos tus dispositivos (pedido de Germán)
 - Elegida: 3 escenas con la familia del 13/11 (señora/celu, señor/web en su comercio, hija/extensión en su pieza), situación → zoom a la pantalla real, cierre "una suscripción, Vera en todas". Venta + confianza.
 - Descartadas: pantalla partida con la misma estafa en 3 dispositivos; "un día con Vera" con reloj; la hija le instala la extensión al padre.
+
+## 2026-11-30 · lunes · PROPUESTA para aprobar (regla 12: solo preview)
+Contexto: `ar.topperoutlet.shop` sigue activa hoy (Firecrawl 30/11, HTTP 200, todavía con "Black Friday sale"); Vera le dio 🟡 porque solo 1 de 93 antivirus la marca. Observatorio 30/11: n.º 1 AR "App de acceso remoto" (91); n.º 1 internacional "Tienda online falsa" (95). Caso del comercio que preguntó por el CBU (informe 25/11). Último día de la promo de referidos. Última pieza: "Vera en todos tus dispositivos" (lo-fi house 118). Gancho elegido: hookscore 62,6.
+
+| Fecha | Idea | Formato | Por qué podría funcionar | Estado |
+|---|---|---|---|---|
+| 30/11 | **"92 antivirus no vieron nada"**: el link real de la tienda trucha de Topper pasa por 93 antivirus, 92 dan verde; giro "Igual, no es de Topper"; se lo mandás a Vera, 🟡 con las señales; sello amarillo "NO ES TOPPER." y la oficial topper.com.ar. Episodio 2 de "El tablero de Vera" | Reel 30 s, estilo estándar (negro → crema con Vera en el celular → amarillo pleno) | Caso real y activo hoy, marca que todos conocen (gancho tipo fraude.uy "no es de [marca]"), dato que rompe una creencia ("si el antivirus no dice nada, es segura") y muestra cómo piensa Vera por dentro | **Elegida** (`scripts/redes/propuestas/2026-11-30/`) |
+| 30/11 | "Ninguna página te dice de quién es un CBU. Tu banco sí": paso a paso para comercios que reciben comprobantes (pregunta real del 19/11) | Carrusel para vendedores y PyMEs | Guardable, protagonista nuevo (el comercio), empuja el plan Empresas | Guardada (para el jueves 03/12; se cruza con la guía del CBU y con comercial) |
+| 30/11 | "El comprobante no es la plata": POV del vendedor que despacha con un comprobante editado | Reel POV vendedor | Le pasa a miles de emprendedores | Descartada por ahora (sin captura real de comprobante falso; el TikTok del 19/10 ya lo usó como 1 de 3) |
+| 30/11 | "Hoy vence": último día de 3 meses gratis por compartir Vera | Historia + placa | Urgencia real | Fusionada (línea opcional en el texto y historia de apoyo si sale hoy) |
+| 30/11 | "Vera te contesta aunque se te haya vencido la prueba" | Reel de producto | Saca el miedo a "me cobran para preguntar" | Descartada (es un cambio interno, no engancha a desconocidos; va en una respuesta a comentarios) |
+| 30/11 | "Lo que no dice el candadito": el 🔒 de la barra también lo tiene la tienda trucha | Reel corto | Rompe otra creencia | Fusionada (el candado aparece en el cuadro 1 junto al dominio) |
+| 30/11 | "App de acceso remoto" n.º 1 de noviembre en AR: el mes cerró con ella arriba | Carrusel del ranking | Dato del mes | Descartada (05/11 ya fue acceso remoto y el 16/11 el ranking) |
+| 30/11 | "Navidad: vuelven con otra marca": predicción de qué marcas van a copiar en diciembre | Reel de anticipo | Guardable para diciembre | Guardada (necesita casos reales; seguir el Observatorio la semana que viene) |
+| 30/11 | Dúo/respuesta al post de la cuenta que denunció la tienda (servicio técnico de Santa Fe) | Colaboración | Alcance prestado y local | Propuesta (no se ejecuta: Germán decide si contactarlos) |
+| 30/11 | Encuesta "¿Comprarías en ar.topperoutlet.shop?" Sí / No antes del reel | Historia | 1 toque, anticipa el reel | A usar como historia de apoyo |
