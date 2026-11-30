@@ -31,5 +31,6 @@ Pedido del dueño (17/11): la base de las publicaciones es el Observatorio, pero
 | - | Segunda búsqueda 28/11 en fuentes oficiales (CERT.ar, Defensa del Consumidor, bancos, billeteras, ANSES, PAMI, Correo, Edenor/Edesur) | 28/11 buscado: sin captura completa de SMS/mail/sitio en 60 días; sin caso válido (ver `propuestas/2026-11-28/real2/textos.md`) |
 | - | Búsqueda internacional (FTC, Which?, Malwarebytes, ESET/WLS otros países, Kaspersky, Proofpoint, Google TI) | 28/11 buscado (12 llamadas): sin caso nuevo con artefacto completo, legible y sin marca de agua; solo repite quishing ESET 29/10 y Frávega ya usado (ver `propuestas/2026-11-28/internacional/textos.md`) |
 | - | Quishing / QR falso en restaurantes (LA NACION 22/11/2026) | 29/11 buscado: nota genérica con fotos de archivo (Magnific), sin caso argentino ni imagen del artefacto; búsqueda de QR en estacionamiento/parquímetro/cajero sin fuente argentina descargable; sin caso válido (ver `propuestas/2026-11-29/real/textos.md`) |
+| - | Black Friday / Cyber Monday, segunda búsqueda (27-30/11: ESET, medios AR, infosertecla) | 30/11 buscado (9 llamadas): sin captura completa nueva; Frávega ESET 13/10 ya usado y la otra nota es de 2025; sin caso válido (ver `propuestas/2026-11-30/real/textos.md`) |
 
 Cuando termine la lista, volver a `observatorio/datos.json` (el ranking cambia por mes) y seguir.
