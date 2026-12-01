@@ -76,3 +76,6 @@ El archivo final en `redes/<fecha>/<nombre>/` (más `textos.json`, `instagram.tx
 
 ## Chat real con Vera (dueño, 01/12)
 En todo reel, lo que se ve de Vera sale de la CAPTURA REAL de la conversación de Germán con Vera (ver regla 15 de CLAUDE.md): recortes, zoom o paneo y marcas a mano encima, montada en el celular de la mano. Nunca burbujas redibujadas ni texto de Vera reescrito. Datos y números del estafador siempre tapados en negro sólido. Referencia: `redes/2026-12-01/no-era-andreani/`.
+
+## Música (dueño, 01/12)
+La música sintetizada está descartada ("la música es malísima"). Entregá el reel SIN audio (`reel-sin-musica.mp4`) y sugerí 2 o 3 audios en tendencia de la biblioteca de IG/TikTok para que Germán los agregue al publicar. Pista propia solo si él la pide.
