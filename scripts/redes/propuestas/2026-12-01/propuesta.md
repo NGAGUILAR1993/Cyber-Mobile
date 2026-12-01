@@ -1,6 +1,6 @@
 # Propuesta martes 01/12 · "No era Andreani"
 
-**Estado:** PROPUESTA para aprobar. Solo preview (regla 12): `scripts/redes/propuestas/2026-12-01/preview.jpg` (3 cuadros, 1080x1920 c/u; fuente `p.html` + `shot.mjs`). No se anima ni se publica nada sin el OK de Germán.
+**Estado:** PROPUESTA para aprobar, con la respuesta real de Vera ya incluida (01/12). Solo preview (regla 12): `scripts/redes/propuestas/2026-12-01/preview.jpg` (3 cuadros, 1080x1920 c/u; fuente `p.html` + `shot.mjs`). No se anima ni se publica nada sin el OK de Germán.
 
 ## Por qué esta y no Topper (30/11)
 Los datos de los últimos 30 días dicen que lo único que rindió fue GTA 6: noticia real, de esa semana, con una marca que todos conocen y una captura real de Vera. Topper ya no cumple la primera condición: el Black Friday terminó y sigue esperando la captura de Germán. **Andreani** sí cumple las tres:
@@ -24,17 +24,17 @@ Un estafador llama 4 veces en un día haciéndose pasar por Andreani. Te dice qu
 | 0,0 – 3,0 | Negro. Caen 4 notificaciones de WhatsApp: "Andreani · Llamada de voz perdida" (10:12, 11:40, 13:05, 16:58); en lugar del avatar va el sticker rojo "LOGO COPIADO" (sin el logo real). Texto gigante desde el cuadro 0 | **ANDREANI LLAMÓ 4 VECES EN UN DÍA.** (3,0 s) | Un timbre de teléfono genérico sintetizado por notificación, sobre el compás |
 | 3,0 – 6,0 | Entra el sello rojo con sombra amarilla, con un golpe | **NO ERA ANDREANI.** (3,0 s) | Bombo y corte |
 | 6,0 – 6,6 | Barrido lento a negro (0,6 s) | — | Riser corto |
-| 6,6 – 10,6 | Notificación de WhatsApp en grande: "Tu código de WhatsApp: ███-███. No compartas este código". Círculo rojo a mano en "No compartas". Arriba: | **ESTO TE PIDEN "PARA ENTREGARTE EL PEDIDO".** (4,0 s) | Entra el beat |
-| 10,6 – 11,2 | Barrido crema (0,6 s) | — | Whoosh |
-| 11,2 – 15,2 | Mano con el celular: chat con **Vera AI Antiestafas**. Sale el mensaje con el contacto (número tapado) y el relato. Título arriba | **ANTES DE DICTAR EL CÓDIGO, LE PREGUNTÉ A VERA.** + mensaje (4,0 s) | Groove |
-| 15,2 – 15,7 | "escribiendo…" | — | Filtro |
-| 15,7 – 21,2 | **Respuesta REAL de Vera** (captura de Germán). Resaltador amarillo en cada señal, una por compás | 5,5 s | Golpe en cada resaltado |
+| 6,6 – 10,6 | Mano con el celular: chat con **Vera AI Antiestafas** (12:09). Sale el mensaje real enviado por Germán, con el número tapado (bloque negro). Título arriba | **ANTES DE DICTAR EL CÓDIGO, LE PREGUNTÉ A VERA.** + mensaje (4,0 s) | Entra el beat |
+| 10,6 – 11,1 | "escribiendo…" | — | Filtro |
+| 11,1 – 16,6 | **Respuesta REAL de Vera (01/12, 12:09)**, textual y resumida a lo legible: sello rojo "🔴 Es una estafa." + "No, bajo ningún concepto le pases ese código." + "Andreani y Mercado Libre nunca te van a pedir un código de verificación por WhatsApp para entregarte un paquete." Resaltador amarillo y círculo rojo a mano en "nunca te van a pedir un código" | 5,5 s | Golpe en el resaltado |
+| 16,6 – 17,2 | El chat sube solo (0,6 s) | — | Whoosh |
+| 17,2 – 21,2 | Llega lo que Vera manda después: "🛡️ Ayudá a frenar esta estafa: reenviale la tarjeta a tu familia o a tus grupos" + la **tarjeta real "ESTAFA DETECTADA · Te piden el código para robarte el WhatsApp"**. Zoom lento a la tarjeta. Título: **"Y TE DA EL AVISO PARA TU FAMILIA."** | 4,0 s | Groove |
 | 21,2 – 21,8 | El fondo se llena de rojo (0,6 s) | — | Riser |
-| 21,8 – 24,3 | Semáforo en franjas: se enciende el color que haya dado Vera. Sello a pantalla completa **"ES ESTAFA."** (si Vera da otro color, se adapta el sello) | 2,5 s | Drop |
+| 21,8 – 24,3 | Semáforo en franjas con el **rojo** encendido (el que dio Vera). Sello a pantalla completa **"ES ESTAFA."** | 2,5 s | Drop |
 | 24,3 – 24,9 | Barrido amarillo (0,6 s) | — | — |
 | 24,9 – 30,0 | **Entrega:** "3 SEÑALES DE QUE NO ES EL CORREO". Las 3 señales entran a 24,9 / 25,5 / 26,1 y quedan fijas. Franja negra: **"NINGÚN REPARTIDOR NECESITA TU CÓDIGO."** + `cybermobile.com.ar/vera · 7 días gratis` | Placa completa 5,1 s (la última señal queda 3,9 s) | Último golpe y corte seco en 30,0 |
 
-Ningún texto queda menos de 2,5 s, los mensajes de chat duran 4,0 s o más y las transiciones son de 0,6 s. Si al animar no entra todo, se saca la escena del código (6,6 a 10,6) y el código se menciona solo dentro del chat. No se acelera nada.
+Ningún texto queda menos de 2,5 s, los mensajes de chat duran 4,0 s o más y las transiciones son de 0,6 s. La escena aparte del código de WhatsApp (la notificación "No compartas este código") se sacó para hacerle lugar a la tarjeta real de Vera, porque Vera ya explica el código en su respuesta. Si al animar algo no entra, se saca el zoom a la tarjeta (17,2 a 21,2) antes que acelerar.
 
 ## La entrega (cuadro 3, para guardar y mandar)
 1. **TE LLAMAN POR WHATSAPP.** El aviso real llega por mail, con tu número de seguimiento.
@@ -45,10 +45,10 @@ Cierre: "NINGÚN REPARTIDOR NECESITA TU CÓDIGO." La placa también sale sola co
 ## Datos y transparencia
 - **Todo sale de la nota** (La Opinión, 30/11): las 4 llamadas en un día, que lo llaman por WhatsApp para coordinar la entrega de una compra de Mercado Libre, que le piden el código de WhatsApp y después el del mail, y que en la oficina de Andreani le dijeron que ellos no piden ningún código por WhatsApp y que el seguimiento se manda por mail. Los medios de Ramallo y Casilda describen el mismo método, con foto y logo falsos de Andreani.
 - **Pantallas recreadas:** las notificaciones y el código llevan el rótulo "PANTALLA RECREADA". El código va tapado (███-███).
-- **Respuesta de Vera:** en el mock es un lugar vacío marcado "RESPUESTA REAL DE VERA · PENDIENTE" (regla 15). No se produce hasta tener la captura de Germán. Si Vera da otro semáforo o señales distintas, se ajustan el sello y los resaltados.
+- **Respuesta de Vera: RECIBIDA (01/12, 12:09).** Germán la pasó desde su WhatsApp: 🔴 "Es una estafa." El cuadro 2 usa ese texto textual, recortado a las 2 frases clave y rotulado "RESPUESTA REAL DE VERA · 01/12 · TEXTO TEXTUAL, RESUMIDO". La captura original queda fuera del repo. En la carpeta están `vera-respuesta-real-tapada.png` (la captura recortada, con el número pintado en negro sólido en sus 2 apariciones) y `vera-tarjeta-real.png` (la tarjeta "ESTAFA DETECTADA" que mandó Vera). Vera también dijo que el número no tiene denuncias públicas, pero que los estafadores cambian de número seguido. Esa parte no entra legible en la pieza y no se usa; tampoco se dice nunca que "el número está denunciado".
 - **Marcas:** Andreani y Mercado Libre aparecen solo como texto, sin logos. El número del estafador va siempre tapado (regla 3).
 
-## Para Germán (regla 15): qué pasar por Vera
+## Para Germán (regla 15): hecho el 01/12, respuesta real recibida (queda como registro)
 Desde su WhatsApp, mandarle a Vera este mensaje (con el número que difundieron los medios de Ramallo como el que usan para estas llamadas):
 > Me llamó 4 veces "Andreani" por WhatsApp desde el +54 11 XXXX-XXXX (número del estafador: va en el chat a Germán, no en el repo). Para entregarme el pedido de Mercado Libre me piden el código que me llegó. ¿Se lo paso?
 
