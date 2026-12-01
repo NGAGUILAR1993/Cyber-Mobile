@@ -299,3 +299,19 @@ Contexto: `ar.topperoutlet.shop` sigue activa hoy (Firecrawl 30/11, HTTP 200, to
 | 30/11 | "Navidad: vuelven con otra marca": predicción de qué marcas van a copiar en diciembre | Reel de anticipo | Guardable para diciembre | Guardada (necesita casos reales; seguir el Observatorio la semana que viene) |
 | 30/11 | Dúo/respuesta al post de la cuenta que denunció la tienda (servicio técnico de Santa Fe) | Colaboración | Alcance prestado y local | Propuesta (no se ejecuta: Germán decide si contactarlos) |
 | 30/11 | Encuesta "¿Comprarías en ar.topperoutlet.shop?" Sí / No antes del reel | Historia | 1 toque, anticipa el reel | A usar como historia de apoyo |
+
+## 2026-12-01 · martes · PROPUESTA para aprobar (pedido de Germán: aplicar los datos de IG y TikTok de 30 días)
+Contexto: el único reel que despegó fue GTA 6 (22/11): noticia de la semana, marca conocida y captura real de Vera. 0 compartidos y 0 guardados en el mes, y entre el 33 y el 87 % se va en los primeros 3 s. Gancho elegido: hookscore 62,6. Música propuesta: afro house a 120 BPM con un timbre de teléfono genérico (nueva).
+
+| Fecha | Idea | Formato | Por qué podría funcionar | Estado |
+|---|---|---|---|---|
+| 01/12 | **"No era Andreani"**: 4 llamadas perdidas de "Andreani" que te piden el código de WhatsApp para entregar tu pedido de Mercado Libre (La Opinión, San Pedro, 30/11); Vera real; placa de 3 señales para compartir | Reel 30 s, estilo estándar (negro → crema con Vera → rojo → amarillo) | Noticia de esta semana, marca que todos conocen, justo después del Black Friday; la entrega está hecha para mandar | **Elegida** (`scripts/redes/propuestas/2026-12-01/`) |
+| 01/12 | Reforzar "92 antivirus" (Topper) con el gancho en el cuadro 0 | Reel | Ya está diseñada | Postergada (el Black Friday pasó y falta la captura real; va para Navidad) |
+| 01/12 | Mensajes falsos de ANSES por el aguinaldo de diciembre | Reel noticia | Organismo conocido, fecha de cobro | Guardada (cerca de la fecha de pago; sin nota local con detalle todavía) |
+| 01/12 | "Le pedí un link a una IA y me dio uno falso" (Infobae 30/11: chatbots que recomiendan tiendas falsas) | Reel noticia | Tema nuevo y sorprendente | Descartada por ahora (hay riesgo de comparar con otras IA de forma injusta; necesita un caso local) |
+| 01/12 | Desde diciembre, el BCRA obliga a los bancos a reforzar los controles: "lo que cambia y lo que van a usar los estafadores" | Carrusel | Noticia del día | Descartada (es especulativa: todavía no hay un caso real que use la norma) |
+| 01/12 | Falso TelePASE en una autopista (Ámbito) | Reel | Es actual | Descartada (el 18/11 ya hicimos falso Telepase) |
+| 01/12 | "Te ofrecen $600.000 por alquilar tu cuenta de Mercado Libre" | Reel | Plata concreta | Guardada (falta una fuente periodística sólida) |
+| 01/12 | Clonación de voz con IA para pedir plata a familiares | Reel | Da miedo y se comparte | Descartada (sin voz real no se puede mostrar; repetida en todas las cuentas) |
+| 01/12 | Historia: encuesta "¿Estás esperando un pedido?" Sí / No, antes del reel | Historia | 1 toque y segmenta | A usar como historia de apoyo |
+| 01/12 | Placa de 3 señales sola para el canal de WhatsApp y los estados | Repurposing | Se comparte por WhatsApp | A usar después de publicar el reel |

@@ -73,3 +73,6 @@ Leé `scripts/redes/CAPACITACION.md` antes de cada pieza: es el criterio de las 
 
 ## Entrega
 El archivo final en `redes/<fecha>/<nombre>/` (más `textos.json`, `instagram.txt` y `whatsapp.txt`), las 3 mejores ideas que descartaste en una línea cada una, en una línea por qué la elegida debería traer seguidores y en otra qué tramo del embudo empuja (alcance, confianza o venta) y con qué número se mide.
+
+## Chat real con Vera (dueño, 01/12)
+En todo reel, lo que se ve de Vera sale de la CAPTURA REAL de la conversación de Germán con Vera (ver regla 15 de CLAUDE.md): recortes, zoom o paneo y marcas a mano encima, montada en el celular de la mano. Nunca burbujas redibujadas ni texto de Vera reescrito. Datos y números del estafador siempre tapados en negro sólido. Referencia: `redes/2026-12-01/no-era-andreani/`.
