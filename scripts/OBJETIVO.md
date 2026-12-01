@@ -3,7 +3,7 @@
 **Fijado por el dueño el 17/10/2026.** Lo leen todos los agentes antes de trabajar. Cuando se cumpla, el dueño fija el siguiente: no se baja la ambición.
 
 ## La meta
-1. **100 clientes pagos de Vera al 31/12/2026.**
+1. **100 clientes pagos de Vera al 31/12/2026.** (Desde el 01/12, por decisión del dueño, **cliente pago = contrato de empresa o entidad**; las suscripciones individuales suman como ingreso pero no cuentan para la meta. Ver `scripts/estrategia/asesoria-2026-12-01-mejora-y-expansion.md` y `scripts/comercial/piloto-b2b/`.)
 2. **Que Cyber Mobile y Vera se hagan virales:** que la gente nos comparta, nos siga y nos recomiende sin que se lo pidamos.
 3. **Ganancias:** cada acción se mide por cuánto nos acerca a clientes que pagan.
 
