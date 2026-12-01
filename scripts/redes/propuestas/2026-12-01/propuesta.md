@@ -18,23 +18,29 @@ Un estafador llama 4 veces en un día haciéndose pasar por Andreani. Te dice qu
 - Giro a los 3,0 s: sello rojo **"NO ERA ANDREANI."**
 - `hookscore.py`: **62,6 (OK)**. Variantes: "Andreani te llamó 4 veces hoy. No era Andreani: quieren tu..." 61,2 · "Tu pedido de Mercado Libre está en camino..." 52,6 · "4 llamadas de Andreani en un día. Ninguna era de Andreani." 50,6 · "Si Andreani te pide este código, perdés tu WhatsApp." 39,2.
 
-## Guion cronometrado (30 s, regla 1)
-| Tiempo | Pantalla | Texto a leer (en pantalla) | Sonido |
-|---|---|---|---|
-| 0,0 – 3,0 | Negro. Caen 4 notificaciones de WhatsApp: "Andreani · Llamada de voz perdida" (10:12, 11:40, 13:05, 16:58); en lugar del avatar va el sticker rojo "LOGO COPIADO" (sin el logo real). Texto gigante desde el cuadro 0 | **ANDREANI LLAMÓ 4 VECES EN UN DÍA.** (3,0 s) | Un timbre de teléfono genérico sintetizado por notificación, sobre el compás |
-| 3,0 – 6,0 | Entra el sello rojo con sombra amarilla, con un golpe | **NO ERA ANDREANI.** (3,0 s) | Bombo y corte |
-| 6,0 – 6,6 | Barrido lento a negro (0,6 s) | — | Riser corto |
-| 6,6 – 10,6 | Mano con el celular: chat con **Vera AI Antiestafas** (12:09). Sale el mensaje real enviado por Germán, con el número tapado (bloque negro). Título arriba | **ANTES DE DICTAR EL CÓDIGO, LE PREGUNTÉ A VERA.** + mensaje (4,0 s) | Entra el beat |
-| 10,6 – 11,1 | "escribiendo…" | — | Filtro |
-| 11,1 – 16,6 | **Respuesta REAL de Vera (01/12, 12:09)**, textual y resumida a lo legible: sello rojo "🔴 Es una estafa." + "No, bajo ningún concepto le pases ese código." + "Andreani y Mercado Libre nunca te van a pedir un código de verificación por WhatsApp para entregarte un paquete." Resaltador amarillo y círculo rojo a mano en "nunca te van a pedir un código" | 5,5 s | Golpe en el resaltado |
-| 16,6 – 17,2 | El chat sube solo (0,6 s) | — | Whoosh |
-| 17,2 – 21,2 | Llega lo que Vera manda después: "🛡️ Ayudá a frenar esta estafa: reenviale la tarjeta a tu familia o a tus grupos" + la **tarjeta real "ESTAFA DETECTADA · Te piden el código para robarte el WhatsApp"**. Zoom lento a la tarjeta. Título: **"Y TE DA EL AVISO PARA TU FAMILIA."** | 4,0 s | Groove |
-| 21,2 – 21,8 | El fondo se llena de rojo (0,6 s) | — | Riser |
-| 21,8 – 24,3 | Semáforo en franjas con el **rojo** encendido (el que dio Vera). Sello a pantalla completa **"ES ESTAFA."** | 2,5 s | Drop |
-| 24,3 – 24,9 | Barrido amarillo (0,6 s) | — | — |
-| 24,9 – 30,0 | **Entrega:** "3 SEÑALES DE QUE NO ES EL CORREO". Las 3 señales entran a 24,9 / 25,5 / 26,1 y quedan fijas. Franja negra: **"NINGÚN REPARTIDOR NECESITA TU CÓDIGO."** + `cybermobile.com.ar/vera · 7 días gratis` | Placa completa 5,1 s (la última señal queda 3,9 s) | Último golpe y corte seco en 30,0 |
+## Guion PRODUCIDO y cronometrado (aprobado por Germán el 01/12: "si animalo siempre mostremos el chat real con vera")
+Reel final: `redes/2026-12-01/no-era-andreani/reel.mp4` (30,0 s, 1080x1920, 30 fps). Música: afro house a 120 BPM (1 tiempo = 0,5 s), así que los golpes caen en tiempos enteros. Tiempos medidos sobre el render cuadro por cuadro (`fuente/reel.html`, función `render(t)`).
 
-Ningún texto queda menos de 2,5 s, los mensajes de chat duran 4,0 s o más y las transiciones son de 0,6 s. La escena aparte del código de WhatsApp (la notificación "No compartas este código") se sacó para hacerle lugar a la tarjeta real de Vera, porque Vera ya explica el código en su respuesta. Si al animar algo no entra, se saca el zoom a la tarjeta (17,2 a 21,2) antes que acelerar.
+| Tiempo | Pantalla | Texto a leer | En pantalla | Sonido |
+|---|---|---|---|---|
+| 0,0 – 3,0 | Negro. Caen 4 notificaciones recreadas "Andreani · Llamada de voz perdida", una por tiempo (0,0 / 0,5 / 1,0 / 1,5), con el sticker "LOGO COPIADO". Subrayado ondulado (1,5 – 2,1) | **ANDREANI LLAMÓ 4 VECES EN UN DÍA.** (desde el cuadro 0) | 6,0 s (sigue con el sello) | Timbre genérico de 2 tonos en cada notificación |
+| 3,0 – 6,0 | Golpe del sello rojo | **NO ERA ANDREANI.** | 3,0 s | Boom en 3,0 + groove completo |
+| 6,0 – 6,6 | Barrido crema de abajo hacia arriba con la mano y el celular | — | 0,6 s | Riser |
+| 6,6 – 10,6 | **CAPTURA REAL** (recortes de `vera-respuesta-real-tapada.png`, ×3,2): el mensaje de Germán, número tapado con un bloque negro. Sticker "NÚMERO TAPADO" (7,0 – 10,6). Zoom lento | **ANTES DE DICTAR EL CÓDIGO, LE PREGUNTÉ A VERA.** + mensaje | 4,0 s | Groove |
+| 10,6 – 11,2 | Paneo del chat hasta la respuesta, cambia el título | — | 0,6 s | — |
+| 11,2 – 16,7 | **RESPUESTA REAL DE VERA** (recortes de la captura): "🔴 Es una estafa. No, bajo ningún concepto le pases ese código. / Andreani y Mercado Libre nunca te van a pedir un código de verificación por WhatsApp para entregarte un paquete." Subrayado amarillo (12,0 – 12,5) y círculo rojo (12,5 – 13,1) en "nunca te van a pedir un código" | **LA RESPUESTA REAL DE VERA.** | 5,5 s (6,1 s contando la entrada) | Break: pad suave y bombo a medio tiempo |
+| 16,7 – 17,3 | Paneo hasta la tarjeta | — | 0,6 s | — |
+| 17,3 – 21,3 | **TARJETA REAL "ESTAFA DETECTADA"** y su texto ("ALERTA DE LA RED CYBER MOBILE… es una ESTAFA… No respondas, no toques links y no transfieras"). Paneo lento de 18,4 a 20,9 para leer el texto | **Y TE MANDA EL AVISO PARA TU FAMILIA.** | 4,0 s | Groove |
+| 21,3 – 21,9 | Círculo rojo que se abre desde el centro | — | 0,6 s | Riser |
+| 21,9 – 24,4 | Recorte real "🔴 Es una estafa." con el rótulo "VERA, TEXTUAL:" y sello **"ES ESTAFA."** (golpe en 21,9) | ES ESTAFA. · NO ERA ANDREANI. NO ERA EL CORREO. | 2,5 s (sigue a la vista durante el barrido, hasta 25,0) | Boom |
+| 24,4 – 25,0 | Barrido amarillo de derecha a izquierda | — | 0,6 s | — |
+| 25,0 – 30,0 | Placa **"3 SEÑALES DE QUE NO ES EL CORREO."** Señales en 25,0 / 25,5 / 26,0; franja negra "NINGÚN REPARTIDOR NECESITA TU CÓDIGO." + `cybermobile.com.ar/vera · 7 días gratis` en 26,5 | Placa completa | Título 5,0 s · señal 3: 4,0 s · franja: 3,5 s | Golpe de conga en cada entrada; boom en 29,5; corte en 30,0 |
+
+Control: las capturas y los mensajes quedan 4,0 s o más, cada placa 2,5 s o más y las transiciones duran 0,6 s. Ningún elemento se aceleró. La escena aparte del código de WhatsApp se sacó para que entre la tarjeta real.
+
+**Regla nueva (Germán, 01/12):** todo lo que se ve de Vera sale de la captura real (`vera-respuesta-real-tapada.png`): la respuesta, el semáforo 🔴, la tarjeta y el encabezado "Cyber Mobile" (este último, del original, sin datos personales). Solo se recortó por líneas para que entre en el celular vertical, se amplió con zoom y se sumaron encima las marcas a mano. No se reescribió ni se redibujó nada de Vera. El número del estafador aparece únicamente como un bloque negro pintado.
+**Zona segura:** todo lo que hay que leer queda entre y=140 y y=1480, y entre x=60 y x=950. Por eso el mismo archivo sirve para IG y TikTok y no hizo falta un `reel-tiktok.mp4`.
+
 
 ## La entrega (cuadro 3, para guardar y mandar)
 1. **TE LLAMAN POR WHATSAPP.** El aviso real llega por mail, con tu número de seguimiento.
@@ -55,7 +61,7 @@ Desde su WhatsApp, mandarle a Vera este mensaje (con el número que difundieron 
 Si puede, que sume la foto de la nota (el perfil falso de Andreani en WhatsApp): https://www.laopinionsemanario.com.ar/noticia/alertan-por-una-estafa-virtual-se-hacen-pasar-por-andreani-para-robar-cuentas-de-whatsapp (la imagen no se pudo bajar desde acá porque el proxy bloquea el CDN del diario). Después devuelve la captura de la respuesta.
 
 ## Música (nueva, no repite)
-**Afro house a 120 BPM, en La menor**, sintetizada con un `musica_afro.py` nuevo, sin derechos. El motivo es un timbre de teléfono genérico de dos tonos, hecho a mano y sin samplear el de WhatsApp, que marca las 4 llamadas del gancho. El drop cae en el sello. No repite ninguna anterior: pop-electrónico 106, techno 126, thriller 90, garage 132, lo-fi house 118, synthwave 100 y DnB 172 (propuesto).
+**Afro house a 120 BPM, en La menor**, sintetizada con `redes/2026-12-01/no-era-andreani/fuente/musica_afro.py` (numpy), sin derechos. **USADA en el reel final del 01/12: la próxima pieza tiene que cambiar de estilo.** El motivo es un timbre de teléfono genérico de dos tonos, hecho a mano y sin samplear el de WhatsApp, que marca las 4 llamadas del gancho. El drop cae en el sello. No repite ninguna anterior: pop-electrónico 106, techno 126, thriller 90, garage 132, lo-fi house 118, synthwave 100 y DnB 172 (propuesto).
 
 ## Texto de Instagram
 ```
