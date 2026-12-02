@@ -1,0 +1,148 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+@font-face{font-family:AN;src:url(../../../../tarjetas/fuentes/Anton-Regular.ttf)}
+@font-face{font-family:SG;font-weight:700;src:url(../../../../tarjetas/fuentes/SpaceGrotesk-Bold.ttf)}
+@font-face{font-family:JB;src:url(../../../../tarjetas/fuentes/JetBrainsMono-Medium.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:3240px;height:1920px;overflow:hidden;background:#0b0b0b}
+.f{position:absolute;top:0;width:1080px;height:1920px;overflow:hidden}
+.top{position:absolute;top:110px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;z-index:9}
+.top b{font-family:SG;font-size:28px;letter-spacing:.22em}.mono{font-family:JB;letter-spacing:.12em;font-size:25px}
+.an{font-family:AN;font-weight:400;text-transform:uppercase;line-height:1.0}
+.lab{position:absolute;font-family:JB;font-size:22px;letter-spacing:.1em;background:#0b0b0b;color:#f1ebdf;padding:9px 16px;z-index:9}
+.st{position:absolute;font-family:JB;font-size:30px;letter-spacing:.05em;background:#ff2d1f;color:#fff;padding:12px 20px;border-radius:6px;box-shadow:6px 6px 0 #0b0b0b;white-space:nowrap;z-index:9}
+
+/* ---------- CUADRO 1: el gancho ---------- */
+#f1{left:0;background:#0b0b0b;color:#f1ebdf}
+#f1 .dom{position:absolute;left:70px;top:235px;font-family:JB;font-size:46px;color:#f1ebdf}
+#f1 .dom i{font-style:normal;color:#ffd400}
+#f1 .grid{position:absolute;left:70px;top:350px;width:940px;display:grid;grid-template-columns:repeat(12,1fr);gap:11px}
+#f1 .grid span{height:46px;border-radius:10px;background:#19e66b;display:flex;align-items:center;justify-content:center;font-family:SG;font-size:30px;color:#0b0b0b}
+#f1 .grid span.r{background:#ff2d1f;color:#fff}
+#f1 .grid span.v{background:transparent}
+#f1 .cnt{position:absolute;left:70px;top:860px;font-family:JB;font-size:27px;letter-spacing:.14em;color:#19e66b}
+#f1 .cnt b{color:#ff2d1f;font-weight:400}
+#f1 h1{position:absolute;left:64px;top:950px;font-size:158px;line-height:.98}
+#f1 h1 .g{color:#19e66b}
+#f1 .sello{position:absolute;left:80px;top:1500px;background:#ff2d1f;color:#f1ebdf;padding:20px 34px 14px;transform:rotate(-3deg);box-shadow:12px 12px 0 #ffd400}
+#f1 .sello .an{font-size:104px}
+#f1 svg{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:6;pointer-events:none}
+#f1 .pie{position:absolute;left:70px;bottom:80px;font-family:JB;font-size:24px;letter-spacing:.1em;color:#ffd400}
+
+/* ---------- CUADRO 2: Vera en el celular ---------- */
+#f2{left:1080px;background:#f1ebdf;color:#0b0b0b}
+#f2 h1{position:absolute;left:62px;top:170px;font-size:104px;z-index:5;line-height:1.04}
+#f2 h1 .k{display:inline-block;background:#ffd400;padding:0 14px;transform:rotate(-2deg)}
+#ph{position:absolute;left:0;top:0;transform-origin:0 0}
+#scr{position:absolute;overflow:hidden;background:#efe7dd;z-index:3}
+.sb{height:62px;background:#f7f5f2;display:flex;align-items:flex-end;justify-content:space-between;padding:0 44px 6px;font-weight:700;font-size:21px;font-family:system-ui,sans-serif}
+.hd{height:92px;background:#f7f5f2;border-bottom:1px solid #dcd6cd;display:flex;align-items:center;gap:14px;padding:0 18px;font-family:system-ui,sans-serif}
+.hd .bk{font-size:38px;color:#128c7e;line-height:1}.hd img{width:66px;height:66px;border-radius:50%;object-fit:cover}
+.hd b{font-size:27px;display:block;line-height:1.15}.hd small{font-size:20px;color:#128c7e}
+.chat{padding:14px 16px;font-family:system-ui,sans-serif;display:flex;flex-direction:column;gap:12px;background-color:#efe7dd;background-image:radial-gradient(rgba(120,100,70,.08) 2px,transparent 2.4px);background-size:30px 30px;height:100%}
+.b{position:relative;max-width:570px;padding:10px 12px 8px;border-radius:18px;font-size:24.5px;line-height:1.27;box-shadow:0 2px 3px rgba(0,0,0,.14)}
+.b.out{background:#d9fdd3;align-self:flex-end;border-top-right-radius:5px}
+.b.in{background:#fff;align-self:flex-start;border-top-left-radius:5px}
+.b time{display:block;text-align:right;font-size:16px;color:#7b8389;margin-top:2px}
+.lnk{color:#027eb5;text-decoration:underline}
+.hl{background:#ffd400;padding:0 4px}
+.tag{display:inline-block;background:#ffd400;color:#0b0b0b;font-weight:800;font-size:25px;padding:5px 12px;border-radius:8px;margin-bottom:6px}
+.in p{margin-top:5px}.in .do{margin-top:8px;padding-top:8px;border-top:1px solid #e6e2dc;font-weight:700}
+.cap{display:flex;gap:12px;align-items:flex-start;margin-bottom:6px}
+.cap img{width:170px;height:303px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid #c9d8c4}
+.cap .pv{flex:1;background:#cfeec8;border-radius:10px;padding:10px 12px;font-size:19px;line-height:1.25;color:#33413a}
+.cap .pv b{display:block;font-size:21px;color:#0b0b0b}
+svg.ink{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:4;pointer-events:none}
+.inp{position:absolute;left:0;right:0;bottom:0;height:90px;background:#f7f5f2;display:flex;align-items:center;gap:14px;padding:0 20px 12px;font-family:system-ui}
+.inp div{flex:1;height:56px;border-radius:30px;background:#fff;border:1px solid #e2ddd5;font-size:23px;color:#9aa1a6;display:flex;align-items:center;padding-left:24px}
+.inp span{width:58px;height:58px;border-radius:50%;background:#128c7e}
+#cam{position:absolute;width:24px;height:24px;border-radius:50%;background:#050505;z-index:4}
+#glare{position:absolute;z-index:4;pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.16) 0,rgba(255,255,255,0) 24%)}
+
+/* ---------- CUADRO 3: veredicto amarillo ---------- */
+#f3{left:2160px;background:#ffd400;color:#0b0b0b}
+#f3 .sem{position:absolute;left:70px;top:230px;width:940px;height:170px;background:#0b0b0b;border-radius:90px;display:flex;justify-content:space-around;align-items:center}
+#f3 .sem i{width:112px;height:112px;border-radius:50%;display:block}
+#f3 .sello{position:absolute;left:62px;top:470px;width:956px;border:16px solid #0b0b0b;padding:26px 26px 18px;transform:rotate(-4deg);text-align:center}
+#f3 .sello .an{font-size:210px;line-height:.92}
+#f3 .sello small{display:block;font-family:JB;font-size:29px;letter-spacing:.16em;margin-top:14px}
+#f3 .ofi{position:absolute;left:70px;top:1090px;font-family:SG;font-size:46px;line-height:1.25}
+#f3 .ofi .x{font-family:JB;font-size:40px;text-decoration:line-through;text-decoration-color:#ff2d1f;text-decoration-thickness:6px}
+#f3 .ofi .ok{font-family:JB;font-size:40px;background:#0b0b0b;color:#19e66b;padding:2px 12px}
+#f3 .cierre{position:absolute;left:0;right:0;top:1350px;background:#0b0b0b;color:#f1ebdf;padding:56px 70px 60px}
+#f3 .cierre .an{font-size:88px;line-height:1.02}
+#f3 .cierre .an span{color:#ffd400}
+#f3 .url{position:absolute;left:70px;bottom:60px;font-family:JB;font-size:28px;color:#0b0b0b;z-index:3}
+</style></head><body>
+
+<!-- CUADRO 1 -->
+<section class="f" id="f1">
+ <div class="top"><b>CYBER MOBILE</b><span class="mono" style="color:#ffd400">CUADRO 1 · 0 – 7 s</span></div>
+ <div class="dom">🔒 <i>ar.topperoutlet.shop</i></div>
+ <div class="grid" id="grid"></div>
+ <div class="cnt">93 ANTIVIRUS · <span style="color:#19e66b">92 SIN ALERTA</span> · <b>1 LA MARCA</b></div>
+ <h1 class="an">92 ANTIVIRUS<br>NO VIERON<br><span class="g">NADA.</span></h1>
+ <div class="sello"><div class="an">IGUAL, NO ES<br>DE TOPPER.</div></div>
+ <svg fill="none" stroke="#ff2d1f" stroke-width="10" stroke-linecap="round" id="ink1"></svg>
+ <div class="pie">CASO REAL · TIENDA ACTIVA AL 30/11</div>
+</section>
+
+<!-- CUADRO 2 -->
+<section class="f" id="f2">
+ <div class="top"><b>CYBER MOBILE</b><span class="mono">CUADRO 2 · 12 – 22 s</span></div>
+ <h1 class="an">¿Es de Topper?<br><span class="k">Se lo mandé a Vera.</span></h1>
+ <canvas id="ph"></canvas>
+ <div id="scr">
+  <div class="sb"><span>19:12</span><span>5G ▮</span></div>
+  <div class="hd"><span class="bk">‹</span><img src="vera-perfil.png"><div><b>Vera AI Antiestafas</b><small>en línea</small></div></div>
+  <div class="chat">
+   <div class="b out">
+    <div class="cap"><img src="captura-tienda.png"><div class="pv"><b>Black Friday sale</b>ar.topperoutlet.shop</div></div>
+    <span class="lnk">ar.topperoutlet.shop</span><br>¿Es de Topper? Está <span class="hl">todo en oferta</span><time>19:12 ✓✓</time>
+   </div>
+   <div class="b in"><span class="tag">🟡 DUDOSA</span><br>No compres todavía. Lo que veo:
+    <p>🚩 Solo <span class="hl">1 de 93</span> antivirus la marca. Que no la detecten no la vuelve segura</p>
+    <p>🚩 El dominio <span class="hl">no es el oficial</span> de la marca</p>
+    <p>🚩 Tienda ".ar" con precios <span class="hl">en dólares</span> y en inglés</p>
+    <div class="do">✋ Comprá solo desde la tienda oficial.</div><time>19:12</time></div>
+  </div>
+  <div class="inp"><div>Mensaje</div><span></span></div>
+ </div>
+ <div id="cam"></div><div id="glare"></div>
+ <span class="lab" style="left:70px;top:1830px">MOCK: RESPUESTA DE VERA RECREADA · AL PRODUCIR, CAPTURA REAL</span>
+ <span class="st" style="left:560px;top:1560px;transform:rotate(-4deg);background:#0b0b0b;color:#ffd400">$ 21.77 · ¿DÓLARES?</span>
+</section>
+
+<!-- CUADRO 3 -->
+<section class="f" id="f3">
+ <div class="top"><b style="color:#0b0b0b">CYBER MOBILE</b><span class="mono" style="color:#0b0b0b">CUADRO 3 · 23 – 30 s</span></div>
+ <div class="sem"><i style="background:#ff2d1f;opacity:.22"></i><i style="background:#ffd400;box-shadow:0 0 0 8px #f1ebdf,0 0 46px #ffd400"></i><i style="background:#19e66b;opacity:.22"></i></div>
+ <div class="sello"><div class="an">NO ES TOPPER.</div><small>AMARILLO = NO COMPRES HASTA VERIFICAR</small></div>
+ <div class="ofi">Este: <span class="x">ar.topperoutlet.shop</span><br>La oficial: <span class="ok">topper.com.ar</span></div>
+ <div class="cierre"><div class="an">UN ANTIVIRUS<br>MIRA EL LINK.<br><span>VERA MIRA LAS SEÑALES.</span></div></div>
+ <div class="url">cybermobile.com.ar/vera · 7 días gratis</div>
+</section>
+
+<script>
+// grilla de 93 antivirus: 92 limpios, 1 lo marca
+const g=document.getElementById('grid'); let h='';
+for(let i=0;i<96;i++){ if(i>=93){h+='<span class="v"></span>';continue;} h+= i===40?'<span class="r">✕</span>':'<span>✓</span>'; }
+g.innerHTML=h;
+// círculo a mano alrededor del único rojo + subrayado del dominio
+requestAnimationFrame(()=>{
+ const r=g.children[40].getBoundingClientRect(); const cx=r.left+r.width/2, cy=r.top+r.height/2;
+ document.getElementById('ink1').innerHTML=
+  `<path d="M${cx-70},${cy-18} C${cx-80},${cy-70} ${cx+60},${cy-72} ${cx+74},${cy-10} C${cx+86},${cy+50} ${cx-40},${cy+66} ${cx-72},${cy+22} C${cx-80},${cy+6} ${cx-76},${cy-8} ${cx-60},${cy-30}"/>`+
+  `<path d="M128,300 q14,-12 28,0 t28,0 t28,0 t28,0 t28,0 t28,0 t28,0 t28,0 t28,0 t28,0 t28,0 t28,0 t28,0 t28,0 t28,0 t28,0 t28,0 t28,0 t28,0" stroke-width="7"/>`;
+});
+// celular: mano real con la pantalla reemplazada por el chat
+const im=new Image(); im.onload=()=>{
+ const c=document.getElementById('ph'); c.width=im.width; c.height=im.height; const x=c.getContext('2d'); x.drawImage(im,0,0);
+ const d=x.getImageData(0,0,c.width,c.height), p=d.data; let x0=1e9,y0=1e9,x1=0,y1=0;
+ for(let j=0;j<c.height;j++)for(let i=0;i<c.width;i++){const k=(j*c.width+i)*4; if(p[k+1]>110&&p[k+1]>p[k]*1.35&&p[k+1]>p[k+2]*1.35){ if(i<x0)x0=i;if(i>x1)x1=i;if(j<y0)y0=j;if(j>y1)y1=j; p[k]=6;p[k+1]=6;p[k+2]=8; } }
+ x.putImageData(d,0,0);
+ x0-=3;y0-=3;x1+=3;y1+=3; const TW=680, sc=TW/(x1-x0), TL=200, TT=440; c.style.transform=`translate(${TL-x0*sc}px,${TT-y0*sc}px) scale(${sc})`;
+ const s=document.getElementById('scr'), H=(y1-y0)*sc; for(const el of [s,document.getElementById('glare')]){el.style.left=TL+'px'; el.style.top=TT+'px'; el.style.width=TW+'px'; el.style.height=H+'px'; el.style.borderRadius=(TW*.085)+'px';}
+ const cm=document.getElementById('cam'); cm.style.left=(TL+TW/2-12)+'px'; cm.style.top=(TT+20)+'px';
+ setTimeout(()=>document.documentElement.setAttribute('data-listo','1'),300);
+}; im.src='mano.jpg';
+</script></body></html>

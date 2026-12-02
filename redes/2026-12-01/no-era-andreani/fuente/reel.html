@@ -1,0 +1,210 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+@font-face{font-family:AN;src:url(../../../../tarjetas/fuentes/Anton-Regular.ttf)}
+@font-face{font-family:SG;font-weight:700;src:url(../../../../tarjetas/fuentes/SpaceGrotesk-Bold.ttf)}
+@font-face{font-family:JB;src:url(../../../../tarjetas/fuentes/JetBrainsMono-Medium.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0b0b0b}
+.L{position:absolute;inset:0;overflow:hidden}
+.an{font-family:AN;font-weight:400;text-transform:uppercase;line-height:1.0}
+.brand{position:absolute;top:150px;left:70px;font-family:SG;font-size:26px;letter-spacing:.22em;z-index:20}
+.mono{font-family:JB;letter-spacing:.08em}
+
+/* escena 1 */
+#A{background:#0b0b0b;color:#f1ebdf}
+#nots{position:absolute;left:70px;top:215px;width:940px}
+.nt{position:absolute;left:0;width:940px;background:#222;border:1px solid #3a3a3a;border-radius:30px;padding:18px 26px;display:flex;gap:22px;align-items:center;font-family:system-ui,sans-serif}
+.av{width:90px;height:90px;border-radius:50%;background:#333;flex:none;position:relative}
+.av:after{content:"LOGO COPIADO";position:absolute;left:2px;top:31px;width:86px;background:#ff2d1f;color:#fff;font:700 12px/1.2 JB,monospace;text-align:center;padding:4px 2px;transform:rotate(-8deg)}
+.nt .tx{flex:1}.nt .tx b{display:block;font-size:32px;color:#fff}.nt .tx span{font-size:26px;color:#ff6a5e}
+.nt time{font-size:23px;color:#bdb6aa;align-self:flex-start}
+#h1a{position:absolute;left:62px;top:705px;font-size:160px;line-height:.97;transform-origin:0 50%}
+#h1a .r{color:#ff2d1f}
+#wave{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#s1{position:absolute;left:84px;top:1215px;background:#ff2d1f;color:#f1ebdf;padding:18px 34px 12px;box-shadow:12px 12px 0 #ffd400;transform-origin:50% 50%}
+#s1 .an{font-size:112px}
+#pie1{position:absolute;left:70px;top:1420px;font-size:22px;color:#ffd400}
+
+/* escena 2: celular */
+#B{background:#f1ebdf;color:#0b0b0b}
+.tt{position:absolute;left:62px;top:205px;font-size:96px;line-height:1.04;z-index:12}
+.tt .k{display:inline-block;background:#ffd400;padding:0 14px;transform:rotate(-2deg)}
+#phone{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 900px}
+#mano{position:absolute;transform-origin:0 0}
+#scr{position:absolute;overflow:hidden;background:#1f2020;z-index:3}
+#hdr{position:absolute;left:0;top:0;right:0;height:92px;background:#161717;z-index:5;overflow:hidden}
+#hdr img{height:92px;display:block}
+#feed{position:absolute;left:0;right:0;top:92px;padding:26px 18px}
+.bub{position:relative;border-radius:18px;padding:14px 16px 10px;margin-bottom:26px;width:max-content;max-width:780px}
+.bub img{display:block}
+.out{background:#144d37;margin-left:auto}
+.vin{background:#242626}
+.gap{height:22px}
+.tm{display:flex;justify-content:flex-end;margin-top:2px}
+.card{background:#242626;padding:8px}
+.card img{width:600px}
+#marks{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:4}
+.st{position:absolute;font-family:JB;font-size:27px;background:#ff2d1f;color:#fff;padding:10px 18px;border-radius:6px;box-shadow:6px 6px 0 #0b0b0b;white-space:nowrap;z-index:14}
+#lab2{position:absolute;right:70px;top:142px;font-family:JB;font-size:22px;letter-spacing:.06em;background:#0b0b0b;color:#f1ebdf;padding:9px 16px;z-index:14}
+
+/* escena 3: rojo */
+#C{background:#ff2d1f;color:#0b0b0b}
+#lab3{position:absolute;left:70px;top:330px;font-family:JB;font-size:30px;letter-spacing:.1em;color:#0b0b0b}
+#vs{position:absolute;left:70px;top:390px;background:#242626;border-radius:18px;padding:16px 22px;box-shadow:10px 10px 0 #0b0b0b}
+#vs img{display:block;width:560px}
+#s2{position:absolute;left:52px;top:700px;width:976px;background:#0b0b0b;color:#f1ebdf;padding:34px 20px 22px;text-align:center;transform-origin:50% 50%}
+#s2 .an{font-size:250px;line-height:.92}
+#s2 small{display:block;font-family:JB;font-size:28px;letter-spacing:.14em;color:#ffd400;margin-top:14px}
+
+/* escena 4: placa */
+#D{background:#ffd400;color:#0b0b0b}
+#kick{position:absolute;left:70px;top:205px;font-family:JB;font-size:27px;letter-spacing:.1em;background:#0b0b0b;color:#ffd400;padding:10px 16px}
+#h1d{position:absolute;left:64px;top:270px;font-size:128px;line-height:.95}
+#ol{position:absolute;left:70px;right:150px;top:690px}
+.it{position:absolute;left:0;right:0;display:flex;gap:24px}
+.it .n{font-family:AN;font-size:96px;line-height:.86;color:#ff2d1f;width:80px;flex:none}
+.it .an{font-size:56px}
+.it p{font-family:SG;font-size:31px;line-height:1.22;margin-top:6px}
+#band{position:absolute;left:0;right:0;top:1180px;background:#0b0b0b;color:#f1ebdf;padding:40px 70px 34px}
+#band .an{font-size:80px;line-height:1.02}#band .an span{color:#ffd400}
+#band .u{font-family:JB;font-size:27px;color:#f1ebdf;margin-top:18px}
+#ink4{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
+</style></head><body>
+
+<section class="L" id="A">
+ <div class="brand">CYBER MOBILE</div>
+ <div id="nots">
+  <div class="nt"><div class="av"></div><div class="tx"><b>Andreani</b><span>📞 Llamada de voz perdida</span></div><time>10:12</time></div>
+  <div class="nt"><div class="av"></div><div class="tx"><b>Andreani</b><span>📞 Llamada de voz perdida</span></div><time>11:40</time></div>
+  <div class="nt"><div class="av"></div><div class="tx"><b>Andreani</b><span>📞 Llamada de voz perdida</span></div><time>13:05</time></div>
+  <div class="nt"><div class="av"></div><div class="tx"><b>Andreani</b><span>📞 Llamada de voz perdida</span></div><time>16:58</time></div>
+ </div>
+ <h1 class="an" id="h1a">ANDREANI<br>LLAMÓ 4 VECES<br><span class="r">EN UN DÍA.</span></h1>
+ <svg id="wave" fill="none" stroke="#ffd400" stroke-width="9" stroke-linecap="round"><path id="wv" d="M70,1185 q18,-14 36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0"/></svg>
+ <div id="s1"><div class="an">NO ERA ANDREANI.</div></div>
+ <div class="mono" id="pie1">CASO REAL · SAN PEDRO, BS. AS. · 30/11 · PANTALLA RECREADA</div>
+</section>
+
+<section class="L" id="B">
+ <div class="brand">CYBER MOBILE</div>
+ <h1 class="an tt" id="t1">Antes de dictar<br>el código,<br><span class="k">le pregunté a Vera.</span></h1>
+ <h1 class="an tt" id="t2">La respuesta<br><span class="k">real de Vera.</span></h1>
+ <h1 class="an tt" id="t3">Y te manda<br><span class="k">el aviso para</span><br><span class="k">tu familia.</span></h1>
+ <div id="phone">
+  <img id="mano" src="mano-negra.jpg">
+  <div id="scr">
+   <div id="hdr"><img src="hdr.png"></div>
+   <div id="feed">
+    <div class="bub out" id="bo"><img src="o1.png"><img src="o2.png" id="o2"><img src="o3.png"><img src="o4.png"><img src="o5.png"><div class="tm"><img src="ot.png"></div></div>
+    <div class="bub vin" id="bv"><img src="v1.png"><img src="v2.png"><div class="gap"></div><img src="v3.png"><img src="v4.png" id="v4"><img src="v5.png"><img src="v6.png"><div class="tm"><img src="vt.png"></div></div>
+    <div class="bub card" id="bc"><img src="card.png"></div>
+    <svg id="marks" fill="none" stroke-linecap="round"><path id="ul" stroke="#ffd400" stroke-width="10"/><path id="ci" stroke="#ff2d1f" stroke-width="7"/></svg>
+   </div>
+  </div>
+ </div>
+ <span class="st" id="stk">NÚMERO TAPADO</span>
+ <div id="lab2">CHAT REAL · 01/12</div>
+</section>
+
+<section class="L" id="C">
+ <div class="brand">CYBER MOBILE</div>
+ <div id="lab3">VERA, TEXTUAL:</div>
+ <div id="vs"><img src="vs.png"></div>
+ <div id="s2"><div class="an">ES ESTAFA.</div><small>NO ERA ANDREANI. NO ERA EL CORREO.</small></div>
+</section>
+
+<section class="L" id="D">
+ <div class="brand" style="top:150px">CYBER MOBILE</div>
+ <div id="kick">MANDÁSELO A QUIEN ESPERA UN PEDIDO</div>
+ <h1 class="an" id="h1d">3 SEÑALES DE<br>QUE NO ES<br><span id="u4">EL CORREO.</span></h1>
+ <div id="ol">
+  <div class="it" style="top:0"><span class="n">1</span><div><div class="an">TE LLAMAN POR WHATSAPP.</div><p>El aviso real llega por mail, con tu número de seguimiento.</p></div></div>
+  <div class="it" style="top:165px"><span class="n">2</span><div><div class="an">TE PIDEN UN CÓDIGO.</div><p>Ese código no entrega nada: abre tu WhatsApp en otro celular.</p></div></div>
+  <div class="it" style="top:330px"><span class="n">3</span><div><div class="an">DESPUÉS, EL DE TU MAIL.</div><p>Así no podés recuperar la cuenta.</p></div></div>
+ </div>
+ <div id="band"><div class="an">NINGÚN REPARTIDOR<br><span>NECESITA TU CÓDIGO.</span></div><div class="u">cybermobile.com.ar/vera · 7 días gratis</div></div>
+ <svg id="ink4" fill="none" stroke="#ff2d1f" stroke-width="10" stroke-linecap="round"><path id="u4p"/></svg>
+</section>
+
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const out=x=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const seg=(t,a,b)=>cl((t-a)/(b-a));
+let G={};
+function setup(){
+ // celular: pantalla de la foto escalada
+ const SX0=314,SY0=460,SX1=775,SY1=1454, TW=820, sc=TW/(SX1-SX0), TL=130, TT=520;
+ const m=$('mano'); m.style.transform=`translate(${TL-SX0*sc}px,${TT-SY0*sc}px) scale(${sc})`;
+ const s=$('scr'); Object.assign(s.style,{left:TL+'px',top:TT+'px',width:TW+'px',height:((SY1-SY0)*sc)+'px',borderRadius:(TW*.085)+'px'});
+ // marcas sobre "nunca te van a pedir un código"
+ const v4=$('v4'), f=$('feed');
+ const x=v4.offsetLeft+$('bv').offsetLeft, y=v4.offsetTop+$('bv').offsetTop, w=v4.width, h=v4.height;
+ $('ul').setAttribute('d',`M${x+4},${y+h+6} C${x+w*.3},${y+h+12} ${x+w*.7},${y+h+2} ${x+w-2},${y+h+8}`);
+ const cx=x+w/2, cy=y+h/2, rx=w/2+22, ry=h/2+4;
+ $('ci').setAttribute('d',`M${cx-rx*.9},${cy-ry*.6} C${cx-rx*.6},${cy-ry*1.5} ${cx+rx*.9},${cy-ry*1.4} ${cx+rx*1.02},${cy-ry*.1} C${cx+rx*1.08},${cy+ry*1.1} ${cx-rx*.7},${cy+ry*1.35} ${cx-rx*1.03},${cy+ry*.2} C${cx-rx*1.06},${cy-ry*.3} ${cx-rx*.95},${cy-ry*.7} ${cx-rx*.7},${cy-ry*1.0}`);
+ for(const p of ['ul','ci']){const L=$(p).getTotalLength(); $(p).style.strokeDasharray=L; G[p]=L;}
+ G.bv=$('bv').offsetTop; G.bc=$('bc').offsetTop; G.TT=TT; G.TL=TL;
+ // sticker al lado del número tapado
+ const bo=$('bo'); G.o2x=TL+bo.offsetLeft+bo.offsetWidth-300; G.o2y=TT+92+26+bo.offsetTop+bo.offsetHeight+18;
+ // subrayado de la placa
+ const u=$('u4').getBoundingClientRect(); const L=u.left,R=u.right,Y=u.bottom+4;
+ $('u4p').setAttribute('d',`M${L-6},${Y} C${L+u.width*.3},${Y+10} ${L+u.width*.7},${Y-8} ${R+10},${Y+6}`);
+ G.u4=$('u4p').getTotalLength(); $('u4p').style.strokeDasharray=G.u4;
+ const wv=$('wv'); G.wv=wv.getTotalLength(); wv.style.strokeDasharray=G.wv;
+}
+function render(t){
+ // capas
+ $('A').style.display=t<6.6?'block':'none';
+ $('B').style.display=(t>=6.0&&t<21.9)?'block':'none';
+ $('C').style.display=(t>=21.3&&t<25.0)?'block':'none';
+ $('D').style.display=t>=24.4?'block':'none';
+ // ---- escena 1 (0-6)
+ const nts=document.querySelectorAll('.nt'); const NT=[0,.5,1,1.5];
+ nts.forEach((n,i)=>{ const p=out(seg(t,NT[i],NT[i]+.3)); const slot=3-i; // la última queda arriba
+   const y=slot*112; n.style.transform=`translateY(${(y-80)+80*p}px)`; n.style.opacity=p; n.style.zIndex=10+i;});
+ $('nots').style.transform=`translateY(${0}px)`;
+ // apilado: las nuevas arriba
+ nts.forEach((n,i)=>{ const p=out(seg(t,NT[i],NT[i]+.3)); const newer=NT.filter(v=>t>=v).length-1-i; const y=Math.max(0,newer)*112;
+   n.style.transform=`translateY(${y-60*(1-p)}px) scale(${1-Math.max(0,newer)*.015})`; n.style.opacity=p*(1-Math.max(0,newer)*.12);});
+ $('h1a').style.transform=`scale(${1+.035*(1-out(seg(t,0,.25)))})`;
+ $('h1a').style.opacity=t<3?1:.9;
+ $('wv').style.strokeDashoffset=G.wv*(1-ease(seg(t,1.5,2.1)));
+ const p1=seg(t,3.0,3.22); $('s1').style.opacity=t>=3.0?1:0;
+ $('s1').style.transform=`rotate(-3deg) scale(${1.6-.6*out(p1)}) translate(${t>3.22&&t<3.42?Math.sin(t*90)*5:0}px,0)`;
+ // ---- escena 2 (6-21.9)
+ const w=ease(seg(t,6.0,6.6)); $('B').style.transform=`translateY(${(1-w)*1920}px)`;
+ // títulos: cambian durante los paneos
+ const f2=ease(seg(t,10.6,11.2)), f3=ease(seg(t,16.7,17.3));
+ $('t1').style.opacity=1-f2; $('t2').style.opacity=f2*(1-f3); $('t3').style.opacity=f3;
+ $('t1').style.transform=`translateY(${-30*f2}px)`; $('t2').style.transform=`translateY(${30*(1-f2)-30*f3}px)`; $('t3').style.transform=`translateY(${30*(1-f3)}px)`;
+ // burbujas
+ $('bo').style.opacity=out(seg(t,6.6,6.9)); $('bo').style.transform=`translateY(${20*(1-out(seg(t,6.6,6.9)))}px)`;
+ $('bv').style.opacity=ease(seg(t,10.6,11.2));
+ $('bc').style.opacity=ease(seg(t,16.7,17.3));
+ // paneo del feed
+ let fy=0; fy-= (G.bv-30)*f2; fy-= (G.bc-G.bv)*f3; fy-= 330*ease(seg(t,18.4,20.9));
+ $('feed').style.transform=`translateY(${fy}px)`;
+ // zoom lento de cámara
+ const z=1+.025*seg(t,6.6,10.6)*(1-f2)+.03*seg(t,11.2,16.7)*(1-f3)+.025*seg(t,17.3,21.3);
+ $('phone').style.transform=`scale(${z})`;
+ // marcas
+ $('ul').style.strokeDashoffset=G.ul*(1-ease(seg(t,12.0,12.5)));
+ $('ci').style.strokeDashoffset=G.ci*(1-ease(seg(t,12.5,13.1)));
+ // sticker
+ const sv=out(seg(t,7.0,7.25))*(1-ease(seg(t,10.6,11.0)));
+ const stk=$('stk'); stk.style.opacity=sv; stk.style.left=G.o2x+'px'; stk.style.top=G.o2y+'px'; stk.style.transform=`rotate(-4deg) scale(${.8+.2*sv})`;
+ // ---- escena 3 (21.3-25)
+ const r=ease(seg(t,21.3,21.9)); $('C').style.clipPath=`circle(${r*1300}px at 540px 900px)`;
+ $('vs').style.opacity=out(seg(t,21.9,22.1));
+ const p2=seg(t,21.9,22.12); $('s2').style.opacity=t>=21.9?1:0;
+ $('s2').style.transform=`rotate(-3deg) scale(${1.5-.5*out(p2)}) translate(${t>22.12&&t<22.32?Math.sin(t*90)*6:0}px,0)`;
+ // ---- escena 4 (24.4-30)
+ const y4=ease(seg(t,24.4,25.0)); $('D').style.transform=`translateX(${(1-y4)*1080}px)`;
+ document.querySelectorAll('.it').forEach((n,i)=>{const p=out(seg(t,25.0+i*.5,25.3+i*.5)); n.style.opacity=p; n.style.transform=`translateX(${(1-p)*60}px)`;});
+ $('u4p').style.strokeDashoffset=G.u4*(1-ease(seg(t,25.0,25.5)));
+ const bb=out(seg(t,26.5,26.8)); $('band').style.transform=`translateY(${(1-bb)*120}px)`; $('band').style.opacity=bb;
+}
+window.addEventListener('load',async()=>{await document.fonts.ready; setup(); render(0); document.documentElement.setAttribute('data-listo','1');});
+</script></body></html>
