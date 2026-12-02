@@ -74,16 +74,35 @@ Dato de contexto: en Córdoba el 50,2% de las startups obtuvo financiamiento y, 
 |---|---|---|---|
 | 03/12 al 12/12 | Piloto B2B: primera tanda de mails (aprobación pendiente en el panel) | `comercial` | Reuniones y pilotos aceptados |
 | Antes del 15/12 | Contar respuestas de los 10 mails del 22/10 y cerrar si el enfoque sirve | `analista` | Respuestas sobre enviados |
-| Antes del 15/12 | Confirmar radicación de la empresa y forma societaria; revisión legal de privacidad | Germán | Datos para presentar a programas |
+| Antes del 15/12 | Consulta con un contador: constituir una SAS, factura C frente a entidades, alta en Economía del Conocimiento; revisión legal de privacidad | Germán | Sociedad en trámite |
 | Diciembre | Vigilar la 3.ª convocatoria de Innova CFI y la edición 2027 de Triple F y Semilla | `estrategia` | Fechas de apertura |
 | 15/01 | Reunir resultados del piloto, métricas del embudo y armar la presentación para ángeles y CFI | `estrategia` + `analista` | Primer contrato o piloto aceptado |
 | Enero a febrero | Consultas a 3 o 4 ángeles o fondos de la lista, con datos | Germán | Reuniones |
 
-## 5. Qué necesito de Germán
+## 5. Forma legal: monotributista en servicios de tecnología (dato de Germán, 02/12)
 
-1. ¿La empresa está radicada en Córdoba u otra provincia, y está constituida (SAS, SRL u otra)? Define a qué programas se puede presentar.
-2. ¿Cuántos de los 10 mails a PyMEs atacadas del 22/10 se enviaron y cuántas respuestas hubo?
-3. ¿Querés que prepare el borrador de presentación para Innova CFI, para tenerlo listo antes de la 3.ª convocatoria?
+Germán está inscripto como monotributista, actividad "servicios de tecnología". No hay sociedad constituida. Consecuencias, verificadas el 02/12:
+
+| Tema | Qué pasa | Fuente / grado |
+|---|---|---|
+| **Economía del Conocimiento** | No se puede acceder: el régimen es solo para personas jurídicas | Tres sitios contables coinciden (contablix, thorque, contaonline). *Confirmar con un contador;* la página oficial no lo dice en el fragmento leído |
+| **Innova CFI** | Pide empresas constituidas o en trámite, con antigüedad máxima de siete años | La Gran Capital, 11/06/2026 (cita las bases oficiales). Un monotributista no encaja; una SAS en trámite, sí |
+| **Triple F y Semilla de Córdoba** | Hablan de "emprendimientos" y "startups". *No verifiqué si aceptan personas humanas.* Semilla implica inversión privada y, por tanto, una sociedad en la que invertir | Gobierno de Córdoba. Pendiente confirmar en las bases |
+| **Capital de un ángel o fondo** | Para que alguien invierta, o convierta deuda en acciones, hace falta una sociedad | *Inferencia* |
+| **Tope de facturación** | Servicios: categoría H, $81.924.660 por año (desde 01/08/2026), unos $6,8 millones por mes | ARCA/AFIP. Plan Empresas a $60.000 por mes: caben unos 114 contratos; a $125.000 por mes, unos 55. No es un freno en diciembre, sí para la meta de 100 contratos si se cobran los planes más grandes |
+| **Factura C** | El monotributista emite factura C, que no discrimina IVA. *Inferencia:* una entidad que toma IVA como crédito fiscal lo paga como un costo más, a diferencia de un proveedor responsable inscripto. Cooperativas y mutuales pueden tener un tratamiento distinto: preguntar | Sin verificar |
+| **Responsabilidad** | Como persona humana, el patrimonio personal responde por los contratos. Con bancos y cooperativas, y con datos de sus asociados de por medio, pesa | *Inferencia* |
+
+**Recomendación:** constituir una **SAS** (sociedad por acciones simplificada) antes del primer contrato pago y antes de presentarse a cualquier programa o fondo. Hacerlo no frena el piloto: el piloto de 30 días es sin costo y no requiere factura. *Supuesto:* se puede hacer online y rápido en la IPJ de la provincia. Hay que confirmarlo con un contador, junto con el momento de pasar la actividad desde el monotributo y el alta en Economía del Conocimiento después de constituirla.
+
+Con esto, el cronograma de la sección 4 cambia: la constitución de la sociedad pasa a ser el primer paso para todo lo que sea financiamiento.
+
+## 6. Qué necesito de Germán
+
+1. ¿En qué provincia está la actividad (Córdoba u otra)? Define qué programa provincial corresponde.
+2. ¿Querés avanzar con la SAS? Si sí, conviene hablar con un contador esta semana. Puedo dejarte la lista de preguntas para esa consulta.
+3. ¿Cuántos de los 10 mails a PyMEs atacadas del 22/10 se enviaron y cuántas respuestas hubo?
+4. ¿Querés que prepare el borrador de presentación para Innova CFI cuando la sociedad esté en trámite?
 
 ## Fuentes (consultadas el 02/12/2026)
 
@@ -95,4 +114,7 @@ Dato de contexto: en Córdoba el 50,2% de las startups obtuvo financiamiento y, 
 - Fondos de ciberseguridad de LatAm (directorio): https://gatsbie.net/investors/cybersecurity/latam
 - Financiamiento global en ciberseguridad, 3.er trimestre de 2026: https://news.crunchbase.com/cybersecurity/q3-2026-large-venture-investments-ai-defense-startups/
 - Ransomware en LatAm y Argentina: https://latam.kaspersky.com/about/press-releases/america-latina-supera-el-millon-de-ataques-de-ransomware-en-solo-12-meses-alerta-kaspersky ; https://ciberlatam.com/reportes/informe-ar-2026-06 ; https://www.bdoargentina.com/es-ar/publicaciones/categoria-de-publicaciones/grupo-de-publicaciones/ciberseguridad-2026
+- Monotributo, valores desde 01/08/2026: https://www.afip.gob.ar/monotributo/categorias.asp
+- Economía del Conocimiento solo para personas jurídicas: https://contablix.ar/blog/economia-del-conocimiento-argentina-2026 ; https://wade.thorque.com.ar/blog/economia-del-conocimiento-2026
+- Requisitos de Innova CFI (empresas constituidas o en trámite, hasta siete años): https://lagrancapital.com/2026/06/11/innova-cfi-startups-bonaerenses/
 - Campaña previa: `scripts/campanas/2026-10-22-pymes-atacadas.md`. Piloto B2B: `scripts/comercial/piloto-b2b/`.
