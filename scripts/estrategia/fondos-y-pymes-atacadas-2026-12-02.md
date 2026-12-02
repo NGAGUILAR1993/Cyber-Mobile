@@ -97,9 +97,23 @@ Germán está inscripto como monotributista, actividad "servicios de tecnología
 
 Con esto, el cronograma de la sección 4 cambia: la constitución de la sociedad pasa a ser el primer paso para todo lo que sea financiamiento.
 
+## 5 bis. Actividad en Buenos Aires (dato de Germán, 02/12)
+
+Cambia el cuadro de la sección 2.1: **Triple F y Semilla son de Córdoba y no corresponden.** Queda Innova CFI (federal, abierto a todas las provincias) y lo que ofrezca Buenos Aires. Falta saber si es **Ciudad (CABA)** o **Provincia**, porque cambia el registro de la SAS y los programas.
+
+| Opción | Qué es | Encaje | Fuente |
+|---|---|---|---|
+| **Innova CFI** | Federal. Convocatoria continua; la 2.ª cerró el 04/11/2026 | Igual que antes: necesita sociedad constituida o en trámite | CFI |
+| **FITBA** (Provincia de Buenos Aires) | Aportes no reembolsables de hasta 80% del proyecto (hasta $46 millones en la línea para mipymes y cooperativas), pero **los fondos los recibe la institución científica**, no la empresa; la empresa o cooperativa "adoptante" aporta al menos 20% y recibe una solución a medida. Edición 2026 cerró el 20/07/2026 | **No es para nosotros como beneficiarios.** Sí sirve como herramienta para una cooperativa o mipyme del piloto: podría presentarse con una universidad bonaerense. *Idea a explorar, no verificada* | gba.gob.ar, 26/06/2026 |
+| **Ciudad de Buenos Aires** (Distrito Tecnológico, concursos como Makers in BA) | Beneficios y concursos para empresas de base tecnológica | *No verifiqué condiciones, montos ni vigencia 2026.* Hay que consultar | Gobierno de la Ciudad |
+| **Constituir la SAS en CABA** | Online ante la IGJ; capital mínimo de 2 salarios mínimos ($797.600 según un estudio contable); inscripción en 2 a 4 semanas según ese estudio; tasa de constitución informada por la IGJ de $191.900 a septiembre de 2026 | Camino rápido | IGJ y estudios contables (no oficial en plazos y capital) |
+| **Constituir la SAS en la Provincia** | Ante la DPPJ, con formularios digitales desde el 24/06/2024 y certificación de firmas con turno | Requisitos distintos de CABA | DPPJ |
+
+Plazos de ambos registros: los dan estudios contables, no la fuente oficial. Confirmar con un contador.
+
 ## 6. Qué necesito de Germán
 
-1. ¿En qué provincia está la actividad (Córdoba u otra)? Define qué programa provincial corresponde.
+1. ¿El domicilio de la actividad es la **Ciudad** de Buenos Aires o la **Provincia**? Define el registro de la SAS (IGJ o DPPJ) y qué programas locales corresponden.
 2. ¿Querés avanzar con la SAS? Si sí, conviene hablar con un contador esta semana. Puedo dejarte la lista de preguntas para esa consulta.
 3. ¿Cuántos de los 10 mails a PyMEs atacadas del 22/10 se enviaron y cuántas respuestas hubo?
 4. ¿Querés que prepare el borrador de presentación para Innova CFI cuando la sociedad esté en trámite?
@@ -118,3 +132,6 @@ Con esto, el cronograma de la sección 4 cambia: la constitución de la sociedad
 - Economía del Conocimiento solo para personas jurídicas: https://contablix.ar/blog/economia-del-conocimiento-argentina-2026 ; https://wade.thorque.com.ar/blog/economia-del-conocimiento-2026
 - Requisitos de Innova CFI (empresas constituidas o en trámite, hasta siete años): https://lagrancapital.com/2026/06/11/innova-cfi-startups-bonaerenses/
 - Campaña previa: `scripts/campanas/2026-10-22-pymes-atacadas.md`. Piloto B2B: `scripts/comercial/piloto-b2b/`.
+- FITBA 2026 (Provincia de Buenos Aires): https://www.gba.gob.ar/ciencia/noticias/la_provincia_lanz%C3%B3_la_quinta_edici%C3%B3n_de_fitba
+- SAS en CABA (IGJ): https://www.argentina.gob.ar/justicia/igj/sociedad-por-acciones-simplificada ; tasa y capital: https://consultorazenda.com/cuanto-cuesta-crear-sas-argentina/ ; plazos: https://www.contaonline.com.ar/blog/cuanto-cuesta-mantener-una-sas-2026/
+- SAS en la Provincia (DPPJ): https://www.gba.gob.ar/dppj/sociedades_por_acciones_simplificadas_sas
