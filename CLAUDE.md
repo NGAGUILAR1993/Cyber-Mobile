@@ -26,7 +26,7 @@ Todo lo que sigue es un resumen vigente. El texto completo, con fechas, versione
 
 - **Arquitectura** → `scripts/memoria/01-arquitectura-detalle.md`
   - Web estática en Vercel con funciones en `api/` (ESM) y Redis. **Límite: 12 funciones** (hoy hay 12: para sumar una, juntarla con otra y usar un rewrite).
-  - n8n en Railway. Flujo principal `fFoGJZEQRy0g6Dt1`, **publicado V50b** (versionId `db693246-aa4a-4aed-8834-5d053248407e`; revertir a V50 `f4e68899-6860-4f10-9871-adf5c0afa202`). Otros flujos: Agente Web `0aS6mTcVuymtAtmp`, Observatorio `Gx0TbShbtwlKauw1`, Search Console `YqLyvQ9Lu0Asqu5H`, Notificaciones MercadoPago `SYGmCSiIzwn9CeQr`. El conector de n8n edita y publica directo.
+  - n8n en Railway. Flujo principal `fFoGJZEQRy0g6Dt1`, **publicado V51** (02/12, versionId `196b4cd9-f411-4610-9920-bd655d062c46`; revertir a V50b `db693246-aa4a-4aed-8834-5d053248407e`, y de ahí a V50 `f4e68899-6860-4f10-9871-adf5c0afa202`). Otros flujos: Agente Web `0aS6mTcVuymtAtmp`, Observatorio `Gx0TbShbtwlKauw1`, Search Console `YqLyvQ9Lu0Asqu5H`, Notificaciones MercadoPago `SYGmCSiIzwn9CeQr`. El conector de n8n edita y publica directo.
   - WhatsApp por Evolution API (API oficial de Meta): mensajes libres solo a quien escribió en las últimas 24 h; sin plantillas pagas.
   - **Mails de n8n caídos desde el 09/11** (Railway bloquea SMTP): solución pendiente con OAuth de Zoho.
   - `ignoreCommand` evita deploys si el commit solo toca `scripts/`, `app/`, `docs/`, `.github/`, `.claude/`, `extension/`, `redes/`, `CLAUDE.md` o `README.md`. `redes/` no se despliega: los videos se linkean por raw de GitHub.
