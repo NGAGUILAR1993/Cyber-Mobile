@@ -237,7 +237,7 @@ function pasoMuro(){
       <div class="fila-b"><a class="btn btn-p" href="${waLink('Quiero suscribirme')}" target="_blank" rel="noopener">Suscribirme por WhatsApp</a><button type="button" class="btn btn-s" id="yaPague">Ya pagué, actualizar</button></div>`;
     $('#yaPague').onclick = async () => { await cargarEstado(); if (est.suscripto) { cerrarMuro(); aviso('Listo: tu plan Protección está activo.'); } else aviso('Todavía no vemos el pago. Si ya pagaste, mandale el comprobante a Vera por WhatsApp.'); };
   } else {
-    p.innerHTML = `<div class="fila-b"><button type="button" class="btn btn-p" id="empezarVinc">Suscribirme</button><a class="btn btn-s" href="${WA_URL}" target="_blank" rel="noopener">Probar 7 días en WhatsApp</a></div>
+    p.innerHTML = `<div class="fila-b"><button type="button" class="btn btn-p" id="empezarVinc">Suscribirme</button><a class="btn btn-s" href="${WA_URL}" target="_blank" rel="noopener">Probar en WhatsApp</a></div>
       <p class="aviso">¿Ya sos suscriptor? <button type="button" class="link-btn" id="soySus">Vinculá tu WhatsApp</button> y seguí sin límite acá.</p>`;
     $('#empezarVinc').onclick = iniciarVinculo; $('#soySus').onclick = iniciarVinculo;
   }
