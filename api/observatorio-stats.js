@@ -45,6 +45,36 @@ function agrupar(historia, periodo) {
   }).sort((a, z) => a.periodo < z.periodo ? 1 : -1);
 }
 
+// ---------- Clics del link corto /vera (vista=vera) ----------
+const CLICS_DIAS = 14;
+// Fechas AAAA-MM-DD de Buenos Aires, de hoy hacia atrás.
+export function ultimosDias(n, ahora = Date.now()) {
+  const fmt = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Argentina/Buenos_Aires' });
+  const dias = [];
+  for (let i = 0; i < n; i++) dias.push(fmt.format(new Date(ahora - i * 86400000)));
+  return dias;
+}
+// dias: fechas (hoy primero); filas: el HGETALL de cada día ({origen: conteo}). Devuelve solo conteos:
+// { dias, origenes (por total desc), totales, porDia: [{dia, clics:{origen:n}, total}] } con todos los días, también los de 0.
+export function armarClicsVera(dias, filas) {
+  const totales = {};
+  const porDia = dias.map((d, i) => {
+    const clics = {};
+    let total = 0;
+    for (const [k, v] of Object.entries(filas[i] || {})) {
+      const n = Math.max(0, Math.floor(Number(v)) || 0);
+      const origen = /^[a-z0-9_-]{1,24}$/.test(k) ? k : 'otro';
+      if (!n) continue;
+      clics[origen] = (clics[origen] || 0) + n;
+      totales[origen] = (totales[origen] || 0) + n;
+      total += n;
+    }
+    return { dia: d, clics, total };
+  });
+  const origenes = Object.keys(totales).sort((a, z) => totales[z] - totales[a] || (a < z ? -1 : 1));
+  return { dias, origenes, totales, porDia };
+}
+
 export default async function handler(req, res) {
   // Auth server-side (mismo token que el admin ya obtiene tras login)
   const auth = req.headers.authorization || '';
@@ -66,21 +96,14 @@ export default async function handler(req, res) {
     }
   }
 
-  // ?vista=vera: clics del link corto /vera?o=<origen> de los últimos 30 días (HGETALL cm:vera:clics:<fecha>).
+  // ?vista=vera (también GET /api/stats?vista=vera, por rewrite): clics del link corto /vera?o=<origen> de los
+  // últimos 14 días, por origen y por día (HGETALL cm:vera:clics:<fecha>, fecha de Buenos Aires). Solo conteos.
   if (req.query && req.query.vista === 'vera') {
     try {
       const r = getRedisClient();
-      const fmt = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Argentina/Buenos_Aires' });
-      const dias = [];
-      for (let i = 0; i < 30; i++) dias.push(fmt.format(new Date(Date.now() - i * 86400000)));
+      const dias = ultimosDias(CLICS_DIAS);
       const filas = await Promise.all(dias.map(d => r.hgetall(`cm:vera:clics:${d}`)));
-      const totales = {};
-      const porDia = dias.map((d, i) => {
-        const o = {};
-        for (const [k, v] of Object.entries(filas[i] || {})) { o[k] = Number(v) || 0; totales[k] = (totales[k] || 0) + o[k]; }
-        return { dia: d, clics: o };
-      }).filter(x => Object.keys(x.clics).length);
-      return res.status(200).json({ totales, porDia });
+      return res.status(200).json(armarClicsVera(dias, filas));
     } catch (error) {
       console.error('observatorio-stats (vera):', error.message);
       return res.status(500).json({ error: 'Error leyendo clics' });
