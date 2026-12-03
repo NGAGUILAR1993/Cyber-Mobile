@@ -7,12 +7,12 @@
    "canal": "TELEFONO",
    "riesgo": "alto",
    "act": 92,
-   "como": "Los estafadores se comunican con la víctima haciéndose pasar por representantes de entidades o empresas. Mediante engaños, la convencen de descargar una aplicación de acceso remoto y compartir la pantalla de su celular, lo que les permite tomar el control del dispositivo y robarle todo su dinero de las cuentas bancarias en cuestión de minutos.",
-   "detectar": "Desconfiá siempre si te contactan por teléfono y te piden instalar aplicaciones para compartir la pantalla o ver el contenido de tu celular. Ninguna entidad oficial pide esto.",
+   "como": "Los estafadores se comunican con la victima fingiendo ser representantes de una empresa o banco y la convencen de instalar una aplicacion para compartir la pantalla del celular. De esta manera, observan sus claves y movimientos bancarios para vaciarle las cuentas.",
+   "detectar": "Desconfiá si alguien te pide que descargues aplicaciones para compartir la pantalla de tu dispositivo o te solicita contraseñas y códigos de validación.",
    "provincias": [
     {
      "nombre": "Buenos Aires",
-     "n": 388
+     "n": 391
     },
     {
      "nombre": "Córdoba",
@@ -130,7 +130,7 @@
    "seccion": "top",
    "pos": 1,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-03T01:00:31.263Z"
+   "visto": "2026-12-03T15:00:32.163Z"
   },
   "alquiler-inexistente": {
    "key": "alquiler_inexistente",
@@ -185,6 +185,32 @@
    "mes": "octubre de 2026",
    "visto": "2026-10-05T00:00:20.818Z"
   },
+  "cripto-automatica": {
+   "key": "cripto_automatica",
+   "nombre": "Criptoinversion con sistema automatico",
+   "canal": "REDES",
+   "riesgo": "alto",
+   "act": 37,
+   "como": "Los estafadores usan falsas noticias en redes sociales, simulando ser medios como La Nación, para promocionar supuestas inversiones en criptomonedas utilizando la imagen de famosos como Gabriel Batistuta con el fin de robar dinero a las víctimas.",
+   "detectar": "Notas periodísticas falsas sobre famosos que promocionan inversiones milagrosas en criptomonedas y derivan a plataformas de dudosa procedencia.",
+   "provincias": [],
+   "evidencias": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFR0Y0FLb0xGc0VNYktXbmNMLUdqSjAzbmFrV1ZidmlTN3F2Z3AwS01TSHlER1hfTV9GcV82QlUzVEtrYzRvbldQdjlfVGxpNms5VF9LN1NDdFBxU0luWG5nVV9QS1JQN2QtT2dueXF6djctWGJiREVNdFJ6cXJTbW90bEplbjVVaFFyMlExM3REWGt0SnY2QlQtUHJHX2E5cWFaTGVobVpxdjAwS0F1ajR3NW1oMHRTS2w0b3BnSmdSRUptY2JraHAzYmlJREhBdmJCcVdRNA?oc=5",
+     "medio": "Chequeado",
+     "pais": "Argentina",
+     "titulo": "Es falso que La Nación publicó que emboscaron a Gabriel Batistuta: es una estafa con una criptomoneda - Chequeado",
+     "anillo": 2,
+     "fecha": "2026-12-03T15:00:32.104Z"
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFR0Y0FLb0xGc0VNYktXbmNMLUdqSjAzbmFrV1ZidmlTN3F2Z3AwS01TSHlER1hfTV9GcV82QlUzVEtrYzRvbldQdjlfVGxpNms5VF9LN1NDdFBxU0luWG5nVV9QS1JQN2QtT2dueXF6djctWGJiREVNdFJ6cXJTbW90bEplbjVVaFFyMlExM3REWGt0SnY2QlQtUHJHX2E5cWFaTGVobVpxdjAwS0F1ajR3NW1oMHRTS2w0b3BnSmdSRUptY2JraHAzYmlJREhBdmJCcVdRNA?oc=5",
+   "fuente": "Chequeado",
+   "seccion": "watch",
+   "pos": 16,
+   "mes": "diciembre de 2026",
+   "visto": "2026-12-03T15:00:32.163Z"
+  },
   "deepfake-inversion": {
    "key": "deepfake_inversion",
    "nombre": "Deepfake de inversion con figuras publicas",
@@ -214,11 +240,11 @@
   "ecommerce-falso": {
    "key": "ecommerce_falso",
    "nombre": "Tienda online falsa",
-   "canal": "REDES",
+   "canal": "MARKETPLACE",
    "riesgo": "medio",
-   "act": 81,
-   "como": "Los estafadores aprovechan eventos como el Black Friday para crear tiendas online falsas o anuncios engañosos en redes sociales, ofreciendo productos a precios irrisorios. El objetivo es robar datos bancarios o hacer que la víctima pague por un producto que nunca recibirá. Es clave verificar la URL, buscar reseñas y desconfiar de ofertas demasiado buenas.",
-   "detectar": "Alertas sobre sitios web falsos, ofertas de productos con descuentos exagerados, y la necesidad de verificar la autenticidad de las tiendas online antes de realizar compras.",
+   "act": 83,
+   "como": "Un estafador simuló la compra de productos por 96.000 pesos utilizando comprobantes de transferencia bancaria apócrifos. La víctima entregó la mercadería creyendo que el dinero había ingresado a su cuenta, pero al verificar la transacción descubrió que se trataba de un fraude y realizó la denuncia policial correspondiente.",
+   "detectar": "Desconfiar de comprobantes de transferencia enviados por compradores sin chequear en el momento el saldo y los movimientos reales de la cuenta bancaria o billetera virtual.",
    "provincias": [
     {
      "nombre": "Mendoza",
@@ -226,7 +252,7 @@
     },
     {
      "nombre": "Catamarca",
-     "n": 2
+     "n": 3
     }
    ],
    "evidencias": [
@@ -276,7 +302,7 @@
    "seccion": "top",
    "pos": 6,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-02T01:00:18.355Z"
+   "visto": "2026-12-03T15:00:32.163Z"
   },
   "encomienda-correo": {
    "key": "encomienda_correo",
@@ -392,8 +418,8 @@
    "canal": "REDES",
    "riesgo": "alto",
    "act": 91,
-   "como": "Los estafadores contactaron a la víctima para ofrecerle una oportunidad de inversión altamente rentable gestionada a través de la aplicación Telegram. Tras convencerlo de transferir importantes sumas de dinero bajo la falsa promesa de grandes ganancias, los delincuentes cortaron todo contacto, consumando el robo de casi seis millones de pesos.",
-   "detectar": "Ganancias garantizadas, presión para invertir rápido, pagos extra para poder retirar y ofertas para recuperar dinero perdido a cambio de una comisión.",
+   "como": "Los estafadores contactaron a la víctima a través de redes sociales y la convencieron para sumarse a un supuesto negocio de inversiones muy rentable operado mediante Telegram. Tras realizar múltiples transferencias por una cifra cercana a los seis millones de pesos, el damnificado notó que no podía recuperar su dinero ni obtener ganancias.",
+   "detectar": "Promesas de ganancias extraordinarias y rápidas en poco tiempo mediante plataformas de mensajería como Telegram, operando con supuestas inversiones financieras no reguladas.",
    "provincias": [
     {
      "nombre": "Buenos Aires",
@@ -417,7 +443,7 @@
     },
     {
      "nombre": "Santiago del Estero",
-     "n": 2
+     "n": 3
     },
     {
      "nombre": "San Juan",
@@ -475,7 +501,7 @@
    "seccion": "top",
    "pos": 2,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-03T01:00:31.263Z"
+   "visto": "2026-12-03T15:00:32.163Z"
   },
   "marketplace-falso": {
    "key": "marketplace_falso",
@@ -539,11 +565,11 @@
   "oferta-laboral-falsa": {
    "key": "oferta_laboral_falsa",
    "nombre": "Falsa oferta laboral",
-   "canal": "WHATSAPP",
+   "canal": "REDES",
    "riesgo": "medio",
    "act": 80,
-   "como": "Los estafadores contactan a las víctimas por WhatsApp con ofertas de empleo falsas, prometiendo altos ingresos por tareas sencillas como dar 'me gusta' a videos. Luego, solicitan una inversión inicial para supuestas 'tareas de alto rendimiento', que nunca se recupera. El objetivo es robar dinero a través de engaños laborales.",
-   "detectar": "Ofertas de trabajo con salarios muy altos por tareas mínimas, solicitud de dinero para 'capacitación' o 'inversión' inicial, y comunicación exclusiva por WhatsApp con números desconocidos.",
+   "como": "Una persona fue contactada a través de TikTok con una supuesta oferta de trabajo remunerada por realizar tareas simples. Para avanzar, los estafadores le pidieron que realizara transferencias de dinero bajo la falsa promesa de obtener mayores ganancias, haciéndole perder más de 7 millones de pesos.",
+   "detectar": "Prometen altos ingresos por tareas sencillas en redes sociales y exigen depósitos previos de dinero para poder cobrar comisiones o destrabar supuestas ganancias.",
    "provincias": [
     {
      "nombre": "Catamarca",
@@ -552,6 +578,10 @@
     {
      "nombre": "Santa Fe",
      "n": 58
+    },
+    {
+     "nombre": "Jujuy",
+     "n": 1
     }
    ],
    "evidencias": [
@@ -599,9 +629,9 @@
    "url": "https://chequeado.com/el-explicador/estafas-virtuales-como-pueden-enganarte-con-mensajes-del-extranjero-que-ofrecen-trabajo-y-que-podes-hacer-para-evitar-caer-en-el-engano/",
    "fuente": "Chequeado",
    "seccion": "top",
-   "pos": 6,
+   "pos": 7,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-01T01:00:22.330Z"
+   "visto": "2026-12-03T15:00:32.163Z"
   },
   "paqueteria-falsa": {
    "key": "paqueteria_falsa",
@@ -634,9 +664,9 @@
    "nombre": "Phishing de ANSES",
    "canal": "SMS",
    "riesgo": "medio",
-   "act": 41,
-   "como": "Los estafadores envían mensajes de texto haciéndose pasar por ANSES para alertar sobre supuestos beneficios o trámites pendientes. Incluyen un enlace web falso que imita al organismo oficial para robar datos personales y credenciales bancarias, buscando acceder a las cuentas y vaciarlas.",
-   "detectar": "Mensajes que dicen ser de ANSES y piden datos personales, bancarios o códigos, o llevan a links que no son de anses.gob.ar. ANSES no pide claves ni datos bancarios por WhatsApp ni por redes sociales.",
+   "act": 43,
+   "como": "Los ciberdelincuentes mandan mensajes de texto haciéndose pasar por ANSES para prometer beneficios, bonos o supuestos pagos retenidos. Te mandan un link trucho que imita a la página oficial para que pongas tus datos personales y las claves bancarias, logrando vaciarte la cuenta en un toque.",
+   "detectar": "Mensajes masivos desde números desconocidos que ofrecen plata o trámites de ANSES y te apuran a entrar a un enlace web que no termina en .gob.ar.",
    "provincias": [],
    "evidencias": [
     {
@@ -653,7 +683,7 @@
    "seccion": "watch",
    "pos": 13,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-03T01:00:31.263Z"
+   "visto": "2026-12-03T15:00:32.163Z"
   },
   "phishing-arca": {
    "key": "phishing_arca",
@@ -661,7 +691,7 @@
    "canal": "MAIL",
    "riesgo": "medio",
    "act": 85,
-   "como": "Los estafadores envían correos electrónicos falsos haciéndose pasar por el organismo ARCA. En estos mensajes informan sobre supuestos problemas fiscales o deudas pendientes, incluyendo enlaces maliciosos que redirigen a sitios web apócrifos para robar credenciales de acceso y datos personales de las víctimas.",
+   "como": "Los estafadores envían correos electrónicos falsos haciéndose pasar por el organismo ARCA. En los mensajes advierten sobre supuestas deudas, retenciones o la necesidad de actualizar datos, incluyendo enlaces maliciosos que llevan a sitios web apócrifos para robar credenciales y datos bancarios.",
    "detectar": "Correos de remitentes que no son de arca.gob.ar ni afip.gob.ar, con urgencia, amenazas de sanción y links o adjuntos para \"regularizar\" la situación. ARCA no pide la clave fiscal ni datos de la tarjeta por correo.",
    "provincias": [
     {
@@ -670,7 +700,7 @@
     },
     {
      "nombre": "Mendoza",
-     "n": 17
+     "n": 18
     },
     {
      "nombre": "Jujuy",
@@ -732,20 +762,20 @@
    "seccion": "top",
    "pos": 5,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-03T01:00:31.263Z"
+   "visto": "2026-12-03T15:00:32.163Z"
   },
   "phishing-banco": {
    "key": "phishing_banco",
    "nombre": "Phishing bancario",
-   "canal": "APP",
+   "canal": "REDES",
    "riesgo": "alto",
    "act": 87,
-   "como": "Los estafadores se contactan con la víctima haciéndose pasar por agentes bancarios para engañarla y lograr que le otorguen acceso a sus cuentas o realicen transferencias no deseadas. La justicia confirmó multas a entidades por no prevenir este tipo de fraudes virtuales que afectan a los clientes.",
-   "detectar": "Llamadas o mensajes inesperados de supuestos empleados bancarios solicitando claves, datos personales o acciones en el home banking.",
+   "como": "Se emiten alertas sobre las estafas virtuales más frecuentes en la ciudad para concientizar a los ciudadanos. Los delincuentes suelen utilizar engaños mediante llamados telefónicos, mensajes falsos o suplantación de identidad de entidades bancarias y organismos para robar credenciales y vaciar cuentas.",
+   "detectar": "Desconfiá de comunicaciones que urjan a realizar transferencias, pidan claves personales o datos sensibles bajo cualquier excusa de seguridad o premios.",
    "provincias": [
     {
      "nombre": "Buenos Aires",
-     "n": 103
+     "n": 104
     },
     {
      "nombre": "Santiago del Estero",
@@ -753,7 +783,7 @@
     },
     {
      "nombre": "La Pampa",
-     "n": 13
+     "n": 14
     },
     {
      "nombre": "Entre Ríos",
@@ -839,7 +869,7 @@
    "seccion": "top",
    "pos": 4,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-03T01:00:31.263Z"
+   "visto": "2026-12-03T15:00:32.163Z"
   },
   "phishing-mercadopago": {
    "key": "phishing_mercadopago",
@@ -931,7 +961,7 @@
     },
     {
      "nombre": "Buenos Aires",
-     "n": 44
+     "n": 45
     },
     {
      "nombre": "Catamarca",
@@ -974,6 +1004,14 @@
      "titulo": "PAMI, una fiscal de La Plata y dos expertos brindaron claves para evitar estafas virtuales - 0221",
      "anillo": 1,
      "fecha": "2026-10-04T14:00:22.198Z"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTEt5aDNTNms2VVNleW5uME5OeFF2U1lRYkJVNkVWWUJyemlzWTYyeHE2VDN4Vk10NW9QRUNiUXI1andHc0I3X2VDUDBRQXFtdFRfSUR3ZWs5MndEU3lhTWQ4Ujh2aFl1SjBqMWZwNTFteHgzRFQ3R0NCeDFVNTlZQ1ZoVDlLQlhHSUFmUXQyeEZVeERWdWZMS2pYRTQ2dzJIRy0tTTJkN25PVk9qTGhwSzBmeDBsVG9qZVMwQzBtQ2ZiWTM3T2FfLXpnc0d3SG1fYmc?oc=5",
+     "medio": "Diario El Día de La Plata",
+     "pais": "Argentina",
+     "titulo": "¡Alerta estafas! Falsos promotores de una conocida obra social engañan por WhatsApp - Diario El Día de La Plata",
+     "anillo": 3,
+     "fecha": "2026-12-03T15:00:32.104Z"
     }
    ],
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMUNWTkpxSXJnRGlKWTlPN0JwbS1aeUlBX3RybERGV0VZUGthTFpVRWNzU3BzNDZfcUxDMU53eHZOR3NWVjlSVGlUSk00QXB1eDhlUU9KZTFDbVRvVlpvLWtGcFNQTzRCbHlPNlVsTDZKUXB1QTJLTDBhdktxeEdsbDM1THRyZWQxUy1kR2dQaDlxa1hDdDVrY2FuVGdKNGpGYXR1X3FFclVVZkt4MGlwTmpsVDA0amxReFJMemtkaDZMZkM3NlNjaU5QT2xlUnh5RDFlT2RwVGNYcGN2SDBuUEoxR240SE91dEYzYzZxMEpIOFN1aV9zbmRKUWZYdWxlSVpDSm1KdHhpbnPSAZACQVVfeXFMUDFURFlReVNjX3plWDNYd1psRHRsS0lpZmxuVlpDdlZHR2phaHlwWHJSQmVXeXQyazg4MmlCbGRnSnd4VUlQMC1VZEhKU1VBbG9nbFlCZzQxdjVaSmxqcU91N3YydFhBTWktMENodWRZc3dNU0FTNHN3OVE4R0hzeFpvWHBJY0ZFNGF6S2VDNXRlQmRYdnAtLURXOUMydkZlZGgtRk5JdFNiNktKOTZTMVA4OVhkc21XcUxFTGhxRDJJN05KaFJkbHpNX3BtVkc5bzlwb19PbVRYZGplSU5mbk1fcVNMMmxMSHpVSm1NVmliM2xMVTU0aVFlWkdNeXY1NzZRR3ZKTkFtX1ZLWGVUTWE?oc=5",
@@ -981,14 +1019,14 @@
    "seccion": "top",
    "pos": 3,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-01T01:00:22.330Z"
+   "visto": "2026-12-03T15:00:32.163Z"
   },
   "phishing-servicios": {
    "key": "phishing_servicios",
    "nombre": "Phishing de servicios (luz, gas, agua)",
    "canal": "TELEFONO",
    "riesgo": "medio",
-   "act": 56,
+   "act": 58,
    "como": "Los estafadores se hacen pasar por empresas de luz, gas o agua y ofrecen descuentos o bonificaciones (por ejemplo, para jubilados), o avisan de cortes y deudas. Por llamada, WhatsApp o redes sociales piden datos personales y bancarios, o mandan un link para \"pagar\" o \"adherirse\". Con eso se quedan con el dinero o toman el control de las cuentas.",
    "detectar": "Avisos de corte inminente, deudas o descuentos que llegan por canales no oficiales, con links o números que no son los de la factura, y pedidos de datos bancarios, claves o códigos. Verificá siempre con el número que figura en tu factura.",
    "provincias": [
@@ -1006,7 +1044,7 @@
     },
     {
      "nombre": "La Rioja",
-     "n": 7
+     "n": 8
     },
     {
      "nombre": "Jujuy",
@@ -1044,7 +1082,7 @@
    "seccion": "top",
    "pos": 10,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-03T01:00:31.263Z"
+   "visto": "2026-12-03T15:00:32.163Z"
   },
   "phishing-telepase": {
    "key": "phishing_telepase",
@@ -1266,7 +1304,7 @@
   "secuestro-whatsapp": {
    "key": "secuestro_whatsapp",
    "nombre": "Secuestro de cuenta de WhatsApp",
-   "canal": "TELEFONO",
+   "canal": "REDES",
    "riesgo": "alto",
    "act": 78,
    "como": "Los estafadores secuestran cuentas de WhatsApp, generalmente a través de un engaño para obtener el código de verificación. Una vez que tienen el control, se hacen pasar por la víctima y contactan a sus familiares y amigos pidiéndoles dinero con alguna excusa urgente, como una emergencia o la necesidad de realizar una transferencia rápida.",
@@ -1294,7 +1332,7 @@
     },
     {
      "nombre": "Buenos Aires",
-     "n": 11
+     "n": 12
     },
     {
      "nombre": "Santiago del Estero",
@@ -1348,7 +1386,7 @@
    "seccion": "top",
    "pos": 8,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-02T01:00:18.355Z"
+   "visto": "2026-12-03T15:00:32.163Z"
   },
   "sextorsion": {
    "key": "sextorsion",
@@ -1472,8 +1510,8 @@
    "canal": "WHATSAPP",
    "riesgo": "alto",
    "act": 78,
-   "como": "Los estafadores se comunicaron por WhatsApp con una pareja de jubilados haciéndose pasar por soporte de Mercado Pago. Con la excusa de solucionar un problema o cancelar una supuesta operación fraudulenta, los engañaron para que accedieran a controles remotos o revelaran sus credenciales, vaciando sus cuentas bancarias.",
-   "detectar": "Llamadas o mensajes por WhatsApp de supuestos soportes técnicos de billeteras virtuales alertando sobre compras que no hiciste para robarte datos.",
+   "como": "Los estafadores se comunicaron por WhatsApp con una pareja de jubilados haciéndose pasar por soporte de Mercado Pago. Con la excusa de solucionar un problema o cancelar una supuesta operación fraudulenta, los engañaron para que ingresaran a un enlace o brindaran datos clave, logrando vaciarles las cuentas bancarias asociadas.",
+   "detectar": "Llamadas o mensajes por WhatsApp de supuestos soportes técnicos de billeteras virtuales alertando sobre problemas urgentes o compras que no realizaste para robarte las claves.",
    "provincias": [
     {
      "nombre": "Jujuy",
@@ -1485,7 +1523,7 @@
     },
     {
      "nombre": "Buenos Aires",
-     "n": 18
+     "n": 20
     },
     {
      "nombre": "Santa Fe",
@@ -1551,7 +1589,7 @@
    "seccion": "top",
    "pos": 9,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-03T01:00:31.263Z"
+   "visto": "2026-12-03T15:00:32.163Z"
   },
   "suplantacion-contacto": {
    "key": "suplantacion_contacto",
