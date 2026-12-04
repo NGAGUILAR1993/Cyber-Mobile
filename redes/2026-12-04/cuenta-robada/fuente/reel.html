@@ -1,0 +1,213 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+@font-face{font-family:AN;src:url(../../../../tarjetas/fuentes/Anton-Regular.ttf)}
+@font-face{font-family:SG;font-weight:700;src:url(../../../../tarjetas/fuentes/SpaceGrotesk-Bold.ttf)}
+@font-face{font-family:SG;font-weight:400;src:url(../../../../tarjetas/fuentes/SpaceGrotesk-Regular.ttf)}
+@font-face{font-family:JB;src:url(../../../../tarjetas/fuentes/JetBrainsMono-Medium.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#f1ebdf}
+.L{position:absolute;inset:0;overflow:hidden}
+.an{font-family:AN;font-weight:400;text-transform:uppercase;line-height:1}
+.brand{position:absolute;top:140px;left:70px;font-family:SG;font-weight:700;font-size:26px;letter-spacing:.22em;z-index:30}
+.mono{font-family:JB;letter-spacing:.08em}
+
+/* A: el mensaje */
+#A{background:#f1ebdf;color:#0b0b0b}
+#Ain{position:absolute;inset:0;transform-origin:540px 700px}
+#hd{position:absolute;left:70px;top:290px;display:flex;align-items:center;gap:34px}
+#av{width:140px;height:140px;border-radius:50%;background:#cfc6b6;position:relative;overflow:hidden;flex:none}
+#av:before{content:"";position:absolute;left:43px;top:26px;width:54px;height:54px;border-radius:50%;background:#f1ebdf}
+#av:after{content:"";position:absolute;left:22px;top:90px;width:96px;height:80px;border-radius:50% 50% 0 0;background:#f1ebdf}
+#nm{position:relative}
+#nm .an{font-size:150px;line-height:.95}
+#nm .ol{font-family:JB;font-size:28px;color:#0f8a52;margin-top:8px;letter-spacing:.04em}
+#strike{position:absolute;left:-14px;top:0;width:620px;height:150px;overflow:visible}
+.bb{position:absolute;left:70px;background:#fff;border-radius:0 44px 44px 44px;padding:34px 48px 22px 46px;box-shadow:0 18px 40px rgba(11,11,11,.12);font-family:SG;font-weight:700;color:#0b0b0b;transform-origin:0 0}
+.bb:before{content:"";position:absolute;left:-26px;top:0;border-top:34px solid #fff;border-left:30px solid transparent}
+.bb .tm{font-family:SG;font-weight:400;font-size:28px;color:#8a8478;text-align:right;margin-top:6px}
+#b1{top:610px;font-size:96px;line-height:1.02}
+#b2{top:890px;font-size:84px;line-height:1.06;max-width:920px}
+#stk{position:absolute;left:62px;top:1260px;background:#ff2d1f;color:#f1ebdf;padding:26px 40px 18px;box-shadow:14px 14px 0 #0b0b0b;transform-origin:30% 50%}
+#stk .an{font-size:120px;line-height:.98}
+#pieA{position:absolute;left:70px;top:1590px;font-size:23px;color:#0b0b0b;opacity:.75}
+
+/* P: celular */
+#P{background:#19e6c4;color:#0b0b0b}
+.tt{position:absolute;left:66px;top:200px;font-size:104px;line-height:1.02;z-index:12}
+.tt .k{display:inline-block;background:#0b0b0b;color:#f1ebdf;padding:4px 18px 0;transform:rotate(-1.5deg)}
+#lab{position:absolute;left:70px;top:430px;font-family:JB;font-size:24px;letter-spacing:.06em;background:#0b0b0b;color:#19e6c4;padding:9px 16px;z-index:14;white-space:nowrap}
+#lab2{left:70px}
+#phone{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#mano{position:absolute;transform-origin:0 0}
+#scr{position:absolute;overflow:hidden;background:#0b141a;z-index:3}
+.pane{position:absolute;inset:0;overflow:hidden}
+.cw{position:absolute;left:0;top:0;transform-origin:0 0}
+.cw > img{display:block}
+.hl{position:absolute;overflow:hidden;isolation:isolate;width:0}
+.hl img{position:absolute;filter:invert(1)}
+.hl i{position:absolute;inset:0;background:#ffd400;mix-blend-mode:multiply}
+#hdr4{position:absolute;left:0;top:0;width:100%;z-index:5}
+#hdr4 img{width:100%;display:block}
+.svgm{position:absolute;left:0;top:0;overflow:visible}
+.sk{position:absolute;font-family:JB;font-size:27px;background:#ff2d1f;color:#fff;padding:10px 18px;border-radius:6px;box-shadow:6px 6px 0 #0b0b0b;white-space:nowrap;z-index:14}
+
+/* K: tarjeta */
+#K{background:#ffd400;color:#0b0b0b}
+#kt{position:absolute;left:66px;top:200px;font-size:100px;line-height:1}
+#kt .r{color:#ff2d1f}
+#cardw{position:absolute;left:120px;top:470px;width:840px;transform-origin:50% 40%;box-shadow:18px 18px 0 #0b0b0b;border-radius:14px;overflow:hidden}
+#cardw img{width:100%;display:block}
+#klab{position:absolute;left:640px;top:440px;z-index:5;transform:rotate(4deg)}
+
+/* N: dato */
+#N{background:#0b0b0b;color:#f1ebdf}
+#nk{position:absolute;left:70px;top:330px;font-size:30px;color:#19e6c4;letter-spacing:.1em}
+#num{position:absolute;left:58px;top:380px;font-size:360px;line-height:1;color:#ffd400}
+#nt{position:absolute;left:70px;top:790px;width:940px;font-size:84px;line-height:1.04}
+#nt span{color:#19e6c4}
+#ns{position:absolute;left:70px;top:1260px;width:900px;font-family:SG;font-weight:700;font-size:40px;line-height:1.25}
+#ns b{background:#ff2d1f;padding:0 10px}
+#nf{position:absolute;left:70px;top:1440px;font-size:23px;color:#bdb6aa;line-height:1.5}
+
+/* F: cierre */
+#F{background:#ff2d1f;color:#0b0b0b}
+#f1{position:absolute;left:66px;top:220px;font-size:110px;line-height:.98;color:#f1ebdf}
+#f2{position:absolute;left:66px;top:350px;font-size:250px;line-height:1;color:#0b0b0b}
+#f3{position:absolute;left:50px;top:640px;background:#0b0b0b;color:#ffd400;padding:26px 30px 18px;transform:rotate(-2deg);transform-origin:0 50%}
+#f3 .an{font-size:84px;line-height:1.02}
+#sg{position:absolute;left:70px;top:930px;width:940px}
+#sg .mono{font-size:26px;color:#f1ebdf;letter-spacing:.12em;margin-bottom:22px}
+.ch{display:block;width:max-content;max-width:940px;background:#f1ebdf;color:#0b0b0b;font-family:SG;font-weight:700;font-size:44px;padding:16px 26px 14px;margin-bottom:20px;border-left:16px solid #0b0b0b}
+#fb{position:absolute;left:70px;top:1400px;font-size:25px;color:#f1ebdf}
+</style></head><body>
+
+<section class="L" id="A"><div id="Ain">
+ <div class="brand">CYBER MOBILE</div>
+ <div id="hd"><div id="av"></div><div id="nm"><div class="an" id="nmt">TU AMIGA</div><div class="ol">en línea</div>
+  <svg id="strike" fill="none" stroke="#ff2d1f" stroke-width="16" stroke-linecap="round"><path id="stp" d="M0,92 C150,78 330,96 600,70"/></svg></div></div>
+ <div class="bb" id="b1">¿Estás ocupada?<div class="tm">10:15</div></div>
+ <div class="bb" id="b2">Necesito pedirte un favor<div class="tm">10:18</div></div>
+ <div id="stk"><div class="an">LE ROBARON<br>EL WHATSAPP.</div></div>
+ <div class="mono" id="pieA">MENSAJES DE UN CASO REAL · INFORME UFECI 2024 (MPF)</div>
+</div></section>
+
+<section class="L" id="P">
+ <div class="brand">CYBER MOBILE</div>
+ <h1 class="an tt" id="t3">Así sigue<br><span class="k">la charla real.</span></h1>
+ <h1 class="an tt" id="t4">Se lo mandé<br><span class="k">a Vera.</span></h1>
+ <div id="lab" class="lab">CAPTURA REAL · UFECI 2024 · NOMBRES TAPADOS</div>
+ <div id="lab2" class="lab" style="position:absolute;top:430px;font-family:JB;font-size:24px;letter-spacing:.06em;background:#0b0b0b;color:#19e6c4;padding:9px 16px;z-index:14">RESPUESTA REAL DE VERA · 04/12</div>
+ <div id="phone">
+  <img id="mano" src="mano-recorte.png">
+  <div id="scr">
+   <div class="pane" id="p3"><div class="cw" id="c3"><img src="chat.png" id="i3">
+     <div class="hl" data-r="297,926,149,38"><img src="chat.png"><i></i></div>
+     <div class="hl" data-r="55,968,258,38"><img src="chat.png"><i></i></div>
+     <div class="hl" data-r="55,1108,332,39"><img src="chat.png"><i></i></div>
+     <div class="hl" data-r="55,1149,146,38"><img src="chat.png"><i></i></div>
+     <span class="sk" id="sk3" style="font-size:19px;padding:7px 13px;box-shadow:4px 4px 0 #0b0b0b">2 FRASES QUE LO DELATAN</span>
+   </div></div>
+   <div class="pane" id="p4"><div class="cw" id="c4"><img src="vera1.png">
+     <svg class="svgm" width="720" height="1600" fill="none" stroke-linecap="round"><path id="ci" stroke="#ff2d1f" stroke-width="6"/></svg>
+   </div><div id="hdr4"><img src="hdr.png"></div></div>
+  </div>
+ </div>
+ </section>
+
+<section class="L" id="K">
+ <div class="brand">CYBER MOBILE</div>
+ <h1 class="an" id="kt">Reenviala al grupo<br><span class="r">de la familia.</span></h1>
+ <div id="cardw"><img src="card.png"></div>
+ <span class="sk" id="klab">TARJETA REAL DE VERA</span>
+</section>
+
+<section class="L" id="N">
+ <div class="brand" style="color:#f1ebdf">CYBER MOBILE</div>
+ <div class="mono" id="nk">ARGENTINA · 2024</div>
+ <div class="an" id="num">4.637</div>
+ <div class="an" id="nt">reportes de<br>cuentas robadas<br><span>usadas para pedirles<br>plata a sus contactos.</span></div>
+ <div id="ns">WhatsApp fue la plataforma con más accesos ilegítimos: <b>30 %</b>.</div>
+ <div class="mono" id="nf">FUENTE: UFECI · MINISTERIO PÚBLICO FISCAL,<br>INFORME 2024.</div>
+</section>
+
+<section class="L" id="F">
+ <div class="brand" style="color:#0b0b0b">CYBER MOBILE</div>
+ <h1 class="an" id="f1">Antes de transferir,</h1>
+ <h1 class="an" id="f2">llamalo.</h1>
+ <div id="f3"><div class="an">Por teléfono,<br>no por WhatsApp.</div></div>
+ <div id="sg"><div class="mono">SEÑALES DE CUENTA ROBADA</div>
+  <span class="ch">Te escribe apurado</span>
+  <span class="ch">“Mi cuenta está con demora”</span>
+  <span class="ch">“En dos horas te devuelvo”</span></div>
+ <div class="mono" id="fb">VERA · ANTIESTAFAS POR WHATSAPP · cybermobile.com.ar/vera</div>
+</section>
+
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const out=x=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const seg=(t,a,b)=>cl((t-a)/(b-a));
+const G={};
+// tiempos (s)
+const T={A0:0,b2:1.2,st:3.8,sk:4.1,AP:6.8,P3:7.4,h1:8.0,h2:8.35,h3:9.0,h4:9.4,sw:11.8,P4:12.4,ci:12.9,PK:16.8,K:17.4,KN:21.6,N:22.2,NF:25.6,F:26.2};
+function setup(){
+ const SX0=314,SY0=460,SX1=775,SY1=1454, TW=820, sc=TW/(SX1-SX0), TL=130, TT=520;
+ const m=$('mano'); m.style.transform=`translate(${TL-SX0*sc}px,${TT-SY0*sc}px) scale(${sc})`;
+ Object.assign($('scr').style,{left:TL+'px',top:TT+'px',width:TW+'px',height:((SY1-SY0)*sc)+'px',borderRadius:(TW*.085)+'px'});
+ G.TW=TW;
+ document.querySelectorAll('.hl').forEach(h=>{const [x,y,w,hh]=h.dataset.r.split(',').map(Number);
+  Object.assign(h.style,{left:x+'px',top:y+'px',height:hh+'px'}); h.dataset.w=w; const im=h.querySelector('img'); im.style.left=(-x)+'px'; im.style.top=(-y)+'px';});
+ // circulo sobre "Es una estafa."
+ const x0=30,x1=270,y0=858,y1=910, cx=(x0+x1)/2, cy=(y0+y1)/2, rx=(x1-x0)/2+14, ry=(y1-y0)/2+10;
+ $('ci').setAttribute('d',`M${cx-rx*.9},${cy-ry*.7} C${cx-rx*.5},${cy-ry*1.45} ${cx+rx*.9},${cy-ry*1.35} ${cx+rx*1.03},${cy-ry*.05} C${cx+rx*1.08},${cy+ry*1.15} ${cx-rx*.7},${cy+ry*1.35} ${cx-rx*1.04},${cy+ry*.2} C${cx-rx*1.08},${cy-ry*.35} ${cx-rx*.9},${cy-ry*.8} ${cx-rx*.6},${cy-ry*1.05}`);
+ G.ci=$('ci').getTotalLength(); $('ci').style.strokeDasharray=G.ci;
+ G.st=$('stp').getTotalLength(); $('stp').style.strokeDasharray=G.st;
+}
+function show(id,on){$(id).style.display=on?'block':'none'}
+function render(t){
+ show('A',t<T.AP+.6); show('P',t>=T.AP&&t<T.K); show('K',t>=T.PK&&t<T.N); show('N',t>=T.KN&&t<T.F); show('F',t>=T.NF);
+ // ---- A
+ $('Ain').style.transform=`scale(${1+.025*t/7})`;
+ const p1=out(seg(t,0,.5)); $('b1').style.transform=`scale(${1.03-.03*p1})`;
+ const p2=out(seg(t,T.b2,T.b2+.4)); $('b2').style.opacity=p2; $('b2').style.transform=`translateY(${50*(1-p2)}px)`;
+ $('stp').style.strokeDashoffset=G.st*(1-ease(seg(t,T.st,T.st+.45)));
+ const dim=seg(t,T.st,T.st+.4); $('nmt').style.opacity=1-.45*dim; $('av').style.opacity=1-.45*dim;
+ const ps=out(seg(t,T.sk,T.sk+.3)); $('stk').style.opacity=ps>0?1:0;
+ $('stk').style.transform=`rotate(-3deg) scale(${1.5-.5*ps}) translate(${t>T.sk+.3&&t<T.sk+.5?Math.sin(t*90)*6:0}px,0)`;
+ // ---- P (entrada: barrido diagonal turquesa)
+ const w=ease(seg(t,T.AP,T.AP+.6)); const yy=1920*(1-w)*1.15;
+ $('P').style.clipPath=w<1?`polygon(0 ${yy+200}px,100% ${yy-80}px,100% 100%,0 100%)`:'none';
+ $('phone').style.transform=`translateY(${(1-out(seg(t,T.AP,T.AP+.9)))*380 + Math.sin(t*.9)*6}px) rotate(${-.6+Math.sin(t*.5)*.4}deg)`;
+ // titulos
+ const sw=ease(seg(t,T.sw,T.sw+.6));
+ const so=ease(seg(t,T.sw,T.sw+.3)), si=ease(seg(t,T.sw+.3,T.sw+.6));
+ $('t3').style.opacity=1-so; $('t3').style.transform=`translateX(${-80*so}px)`;
+ $('t4').style.opacity=si; $('t4').style.transform=`translateX(${80*(1-si)}px)`;
+ $('lab').style.opacity=1-so; $('lab2').style.opacity=si;
+ // pantalla 3: chat real
+ const s3=820/600; const pan=230+150*ease(seg(t,T.P3,T.sw));
+ $('c3').style.transform=`scale(${s3}) translate(${-28}px,${-pan}px)`;
+ document.querySelectorAll('#c3 .hl').forEach((h,i)=>{const a=[T.h1,T.h2,T.h3,T.h4][i]; h.style.width=(h.dataset.w*ease(seg(t,a,a+.35)))+'px';});
+ // sticker 3
+ const k3=out(seg(t,T.h4+.4,T.h4+.7))*(1-seg(t,T.sw,T.sw+.3)); $('sk3').style.opacity=k3; $('sk3').style.left='330px'; $('sk3').style.top='1012px';
+ $('sk3').style.transform=`rotate(-4deg) scale(${.85+.15*k3})`;
+ // cambio de pantalla: Vera entra desde la derecha
+ $('p4').style.transform=`translateX(${(1-sw)*820}px)`; $('p3').style.transform=`translateX(${-sw*260}px)`;
+ const s4=820/620; const pan4=600+40*ease(seg(t,T.P4,T.PK));
+ $('c4').style.transform=`translate(0,${-0}px) scale(${s4}) translate(${-28}px,${-pan4+ (108*820/720)/s4}px)`;
+ $('ci').style.strokeDashoffset=G.ci*(1-ease(seg(t,T.ci,T.ci+.6)));
+ // ---- K
+ const k=ease(seg(t,T.PK,T.PK+.6)); $('K').style.clipPath=k<1?`inset(0 0 0 ${(1-k)*100}%)`:'none';
+ const kc=out(seg(t,T.PK+.2,T.PK+.9)); $('cardw').style.transform=`translateY(${(1-kc)*160}px) rotate(${-2.2+ (1-kc)*-3}deg) scale(${1+.03*seg(t,T.K,T.KN)})`;
+ const kl=out(seg(t,T.K+.3,T.K+.6)); $('klab').style.opacity=kl;
+ // ---- N (iris)
+ const n=ease(seg(t,T.KN,T.KN+.6)); $('N').style.clipPath=n<1?`circle(${n*1150}px at 540px 960px)`:'none';
+ const nn=out(seg(t,T.KN+.2,T.KN+.8)); $('num').style.transform=`scale(${1.12-.12*nn})`; $('num').style.transformOrigin='0 50%';
+ $('num').style.letterSpacing=`${(1-nn)*20}px`;
+ // ---- F (cae desde arriba)
+ const f=ease(seg(t,T.NF,T.NF+.6)); $('F').style.transform=`translateY(${-(1-f)*1920}px)`;
+ const f3=out(seg(t,T.NF+.4,T.NF+.7)); $('f3').style.transform=`rotate(-2deg) scale(${1.25-.25*f3})`; $('f3').style.opacity=f3>0?1:0;
+ const fs=out(seg(t,T.NF+.6,T.NF+.9)); $('sg').style.opacity=fs; $('sg').style.transform=`translateY(${30*(1-fs)}px)`;
+}
+Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode().catch(()=>{}))]).then(()=>{setup();render(0);document.documentElement.dataset.listo=1;});
+</script></body></html>
