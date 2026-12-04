@@ -315,3 +315,19 @@ Contexto: el único reel que despegó fue GTA 6 (22/11): noticia de la semana, m
 | 01/12 | Clonación de voz con IA para pedir plata a familiares | Reel | Da miedo y se comparte | Descartada (sin voz real no se puede mostrar; repetida en todas las cuentas) |
 | 01/12 | Historia: encuesta "¿Estás esperando un pedido?" Sí / No, antes del reel | Historia | 1 toque y segmenta | A usar como historia de apoyo |
 | 01/12 | Placa de 3 señales sola para el canal de WhatsApp y los estados | Repurposing | Se comparte por WhatsApp | A usar después de publicar el reel |
+
+## 2026-12-04 · viernes · PROPUESTA para aprobar (regla 12: solo preview)
+Contexto: el 03/12 el MPF alertó por falsos empleados de ANSES que se llevaron US$33.000 de 3 jubiladas, con una llamada de 2 horas a un fijo y un "contador" en la puerta (La Nación, Perfil, La Gaceta). La final Boca-Platense (entradas falsas) ya se jugó el 02/12. Gancho elegido: hookscore 63,4. La pieza sale sin música (regla del 01/12).
+
+| Fecha | Idea | Formato | Por qué podría funcionar | Estado |
+|---|---|---|---|---|
+| 04/12 | **"Esta llamada duró 2 horas"**: reloj de llamada gigante, sello "le costó US$8.000 a una jubilada", "Ellos necesitan 2 horas. Vos, un mensaje", chat real con Vera y un cartel para imprimir y pegar al lado del fijo | Reel 30 s, estilo estándar (negro → crema con Vera → rojo con la hoja) + cartel A4 | Noticia de la semana, marca conocida, el tiempo como arma (ángulo que nadie usó) y una entrega física que se comparte | **Elegida** (`scripts/redes/propuestas/2026-12-04/`) |
+| 04/12 | Entradas falsas para la final Boca-Platense (246 secuestradas en Santiago) | Reel noticia | Fútbol y un público joven | Descartada (la final se jugó el 02/12 y eran entradas de papel en la calle) |
+| 04/12 | "Ya no hay links": las 3 estafas de la semana fueron llamadas (ANSES, Andreani, bancos en San Juan) | Carrusel | Rompe la creencia de que "la estafa es un link" | Guardada (para la semana que viene, como repurposing) |
+| 04/12 | El "contador" de traje: retrato del cómplice que toca el timbre | Reel con persona IA | Muy visual | Descartada para orgánico (16/11); posible versión paga |
+| 04/12 | Falso llamado de la IGJ para robar claves (Ministerio de Justicia) | Reel noticia | Es oficial y actual | Descartada (la marca no la conoce casi nadie) |
+| 04/12 | "Seis detenidos por la estafa virtual de $8 millones a un jubilado santiagueño" | Reel caso | Local | Fusionada (refuerza el público de jubilados en el texto) |
+| 04/12 | Mensajes de "ANSES" que prometen bonos o reintegros por WhatsApp (Ámbito) | Reel | Semana del aguinaldo y el bono | Guardada (cuando haya una captura real de un mensaje) |
+| 04/12 | Cartel suelto para imprimir, para el canal y los estados | Repurposing | Se comparte por WhatsApp | A usar con el reel |
+| 04/12 | Historia con encuesta: "¿Tus viejos tienen teléfono fijo?" Sí / No | Historia | 1 toque y segmenta | Historia de apoyo |
+| 04/12 | Topper "92 antivirus" | Reel | Ya está diseñada | Sigue en cola para Navidad (falta la captura) |

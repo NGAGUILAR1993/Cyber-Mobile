@@ -1,0 +1,146 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+@font-face{font-family:AN;src:url(../../../../tarjetas/fuentes/Anton-Regular.ttf)}
+@font-face{font-family:SG;font-weight:700;src:url(../../../../tarjetas/fuentes/SpaceGrotesk-Bold.ttf)}
+@font-face{font-family:JB;src:url(../../../../tarjetas/fuentes/JetBrainsMono-Medium.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:3240px;height:1920px;overflow:hidden;background:#0b0b0b}
+.f{position:absolute;top:0;width:1080px;height:1920px;overflow:hidden}
+.top{position:absolute;top:110px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;z-index:9}
+.top b{font-family:SG;font-size:28px;letter-spacing:.22em}.mono{font-family:JB;letter-spacing:.12em;font-size:25px}
+.an{font-family:AN;font-weight:400;text-transform:uppercase;line-height:1.0}
+.lab{position:absolute;font-family:JB;font-size:22px;letter-spacing:.08em;background:#0b0b0b;color:#f1ebdf;padding:9px 16px;z-index:9}
+.st{position:absolute;font-family:JB;font-size:28px;letter-spacing:.04em;background:#ff2d1f;color:#fff;padding:10px 18px;border-radius:6px;box-shadow:6px 6px 0 #0b0b0b;white-space:nowrap;z-index:9}
+
+/* ---------- CUADRO 1: gancho ---------- */
+#f1{left:0;background:#0b0b0b;color:#f1ebdf}
+#f1 .call{position:absolute;left:70px;right:70px;top:215px;border:2px solid rgba(241,235,223,.22);border-radius:34px;padding:26px 30px;display:flex;align-items:center;gap:24px;background:rgba(241,235,223,.07)}
+#f1 .call .ic{width:92px;height:92px;border-radius:50%;background:#19e66b;display:flex;align-items:center;justify-content:center;font-size:48px;flex:none}
+#f1 .call b{display:block;font-family:SG;font-size:38px;letter-spacing:.02em}
+#f1 .call span{font-family:JB;font-size:24px;color:#bdb6aa}
+#f1 .call .rec{margin-left:auto;font-family:JB;font-size:22px;color:#ff2d1f}
+#f1 .timer{position:absolute;left:52px;top:380px;font-family:AN;font-size:330px;line-height:1;color:#ffd400;letter-spacing:.01em}
+#f1 .timer small{font-size:120px;color:#7a7368}
+#f1 h1{position:absolute;left:62px;top:800px;font-size:178px;line-height:.96}
+#f1 .sello{position:absolute;left:70px;right:70px;top:1215px;background:#ff2d1f;color:#f1ebdf;padding:26px 34px 18px;transform:rotate(-2.5deg);box-shadow:12px 12px 0 #ffd400}
+#f1 .sello .an{font-size:104px;line-height:1.0}
+#f1 .t{position:absolute;left:70px;top:1585px;font-family:JB;font-size:26px;color:#bdb6aa;line-height:1.5}
+#f1 .t b{color:#f1ebdf}
+#f1 .pie{position:absolute;left:70px;bottom:74px;font-family:JB;font-size:23px;letter-spacing:.08em;color:#ffd400}
+#f1 svg{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:6;pointer-events:none}
+/* ---------- CUADRO 2: Vera en el celular ---------- */
+#f2{left:1080px;background:#f1ebdf;color:#0b0b0b}
+#f2 h1{position:absolute;left:62px;top:170px;font-size:100px;z-index:5;line-height:1.04}
+#f2 h1 .k{display:inline-block;background:#ffd400;padding:0 14px;transform:rotate(-2deg)}
+#ph{position:absolute;left:0;top:0;transform-origin:0 0}
+#scr{position:absolute;overflow:hidden;background:#efe7dd;z-index:3}
+.sb{height:62px;background:#f7f5f2;display:flex;align-items:flex-end;justify-content:space-between;padding:0 44px 6px;font-weight:700;font-size:21px;font-family:system-ui,sans-serif}
+.hd{height:92px;background:#f7f5f2;border-bottom:1px solid #dcd6cd;display:flex;align-items:center;gap:14px;padding:0 18px;font-family:system-ui,sans-serif}
+.hd .bk{font-size:38px;color:#128c7e;line-height:1}.hd img{width:66px;height:66px;border-radius:50%;object-fit:cover}
+.hd b{font-size:27px;display:block;line-height:1.15}.hd small{font-size:20px;color:#128c7e}
+.chat{padding:14px 16px;font-family:system-ui,sans-serif;display:flex;flex-direction:column;gap:12px;background-color:#efe7dd;background-image:radial-gradient(rgba(120,100,70,.08) 2px,transparent 2.4px);background-size:30px 30px;height:100%}
+.b{position:relative;max-width:580px;padding:10px 12px 8px;border-radius:18px;font-size:24.5px;line-height:1.27;box-shadow:0 2px 3px rgba(0,0,0,.14)}
+.b.out{background:#d9fdd3;align-self:flex-end;border-top-right-radius:5px}
+.b time{display:block;text-align:right;font-size:16px;color:#7b8389;margin-top:2px}
+.fw{font-size:18px;color:#6b7177;font-style:italic;margin-bottom:4px}
+.hl{background:#ffd400;padding:0 4px}
+.ct{display:flex;gap:12px;align-items:center;background:#cfeec8;border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.ct i{width:52px;height:52px;border-radius:50%;background:#9aa69a;flex:none}
+.ct b{display:block;font-size:22px}.ct span{font-size:20px;color:#33413a;font-family:JB,monospace}
+.tap{background:#0b0b0b;color:#0b0b0b;border-radius:3px}
+.b.in{background:#fff;align-self:flex-start;border-top-left-radius:5px}
+.tag{display:inline-block;background:#ff2d1f;color:#fff;font-weight:800;font-size:26px;padding:5px 12px;border-radius:8px;margin-bottom:6px}
+.in p{margin-top:8px}
+.circ{display:inline;border:4px solid #ff2d1f;border-radius:40px;padding:2px 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.b.sm{font-size:21px}
+.b.im{padding:6px}.b.im img{display:block;width:250px;border-radius:12px}
+.pend{align-self:flex-start;width:560px;border:4px dashed #ff2d1f;border-radius:18px;background:rgba(255,255,255,.75);padding:22px 20px;font-family:JB,monospace;color:#0b0b0b}
+.pend b{display:block;font-family:AN;font-weight:400;font-size:44px;line-height:1.02;color:#ff2d1f;margin-bottom:10px}
+.pend p{font-size:19px;line-height:1.35}
+.pend .ln{height:16px;background:#ddd6cb;border-radius:8px;margin-top:12px}
+.inp{position:absolute;left:0;right:0;bottom:0;height:90px;background:#f7f5f2;display:flex;align-items:center;gap:14px;padding:0 20px 12px;font-family:system-ui}
+.inp div{flex:1;height:56px;border-radius:30px;background:#fff;border:1px solid #e2ddd5;font-size:23px;color:#9aa1a6;display:flex;align-items:center;padding-left:24px}
+.inp span{width:58px;height:58px;border-radius:50%;background:#128c7e}
+#cam{position:absolute;width:24px;height:24px;border-radius:50%;background:#050505;z-index:4}
+#glare{position:absolute;z-index:4;pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.16) 0,rgba(255,255,255,0) 24%)}
+
+/* ---------- CUADRO 3: el cartel para el fijo ---------- */
+#f3{left:2160px;background:#ff2d1f;color:#0b0b0b}
+#f3 .kick{position:absolute;left:70px;top:190px;right:70px;font-family:AN;font-size:76px;line-height:1.02;color:#f1ebdf}
+#f3 .kick span{color:#ffd400}
+#f3 .hoja{position:absolute;left:92px;top:470px;width:896px;height:1210px;background:#fbf8f1;transform:rotate(-2.2deg);box-shadow:0 30px 60px rgba(0,0,0,.35),14px 14px 0 #0b0b0b;padding:64px 60px}
+#f3 .cinta{position:absolute;width:210px;height:62px;background:rgba(255,212,0,.82);top:-26px}
+#f3 .hoja .q{font-family:JB;font-size:30px;letter-spacing:.06em}
+#f3 .hoja .corta{font-family:AN;font-size:250px;line-height:.9;color:#ff2d1f;margin:6px 0 20px}
+#f3 .hoja .es{font-family:AN;font-size:60px;background:#0b0b0b;color:#ffd400;display:inline-block;padding:4px 18px 0;margin-bottom:24px}
+#f3 .hoja ol{list-style:none;display:flex;flex-direction:column;gap:22px}
+#f3 .hoja li{display:flex;gap:22px;align-items:flex-start}
+#f3 .hoja li .n{font-family:AN;font-size:86px;line-height:.86;color:#ff2d1f;width:70px;flex:none}
+#f3 .hoja li .an{font-size:56px;line-height:1.02}
+#f3 .hoja .ll{position:absolute;left:60px;right:60px;bottom:58px;border-top:6px solid #0b0b0b;padding-top:22px;font-family:AN;font-size:78px;line-height:1}
+#f3 .hoja .ll span{background:#ffd400;padding:0 10px}
+#f3 .url{position:absolute;left:70px;bottom:70px;font-family:JB;font-size:28px;color:#f1ebdf;z-index:3}
+</style></head><body>
+
+<!-- CUADRO 1 · 0 a 6 s -->
+<section class="f" id="f1">
+ <div class="top"><b>CYBER MOBILE</b><span class="mono" style="color:#ffd400">CUADRO 1 · 0 – 6 s</span></div>
+ <div class="call"><div class="ic">📞</div><div><b>“ANSES”</b><span>Teléfono fijo · llamada en curso</span></div><div class="rec">● REC</div></div>
+ <div class="timer">1:59<small>:58</small></div>
+ <h1 class="an">ESTA LLAMADA<br>DURÓ 2 HORAS.</h1>
+ <div class="sello"><div class="an">Y LE COSTÓ US$8.000<br>A UNA JUBILADA.</div></div>
+ <div class="t">El reloj corre desde el cuadro 0 (1:59:50 → 2:00:00).<br><b>El sello cae en el segundo 3.</b></div>
+ <svg fill="none" stroke="#ffd400" stroke-width="9" stroke-linecap="round"><path d="M66,1158 C300,1172 620,1146 905,1166"/></svg>
+ <div class="pie">CASO REAL · MPF · NOTICIA DEL 03/12 · PANTALLA RECREADA</div>
+</section>
+
+<!-- CUADRO 2 · 7 a 23 s -->
+<section class="f" id="f2">
+ <div class="top"><b>CYBER MOBILE</b><span class="mono">CUADRO 2 · 7 – 23 s</span></div>
+ <h1 class="an">Ellos necesitan<br>2 horas.<br><span class="k">Vos, un mensaje.</span></h1>
+ <canvas id="ph"></canvas>
+ <div id="scr">
+  <div class="sb"><span>09:41</span><span>5G ▮</span></div>
+  <div class="hd"><span class="bk">‹</span><img src="vera-perfil.png"><div><b>Vera AI Antiestafas</b><small>en línea</small></div></div>
+  <div class="chat">
+   <div class="b out">Mirá lo que les pasó a 3 jubiladas: las llamaron al fijo de “ANSES” para <span class="hl">actualizar la fe de vida</span>, les ofrecieron <span class="hl">cambiarles los dólares</span> que tenían guardados y después <span class="hl">pasó un “contador” a buscarlos</span>. ¿Es estafa? ¿Qué le digo a mi abuela si la llaman?<time>✓✓</time></div>
+   <div class="pend"><b>RESPUESTA REAL<br>PENDIENTE</b><p>Acá va la captura verdadera de Vera, recortada y con las marcas a mano. No se redibuja ni se reescribe.</p><div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln" style="width:62%"></div></div>
+  </div>
+  <div class="inp"><div>Mensaje</div><span></span></div>
+ </div>
+ <div id="cam"></div><div id="glare"></div>
+ <span class="st" style="left:560px;top:1610px;transform:rotate(-4deg)">SIN DATOS: ERA UN FIJO</span>
+ <span class="lab" style="left:70px;top:1830px">CASO DE LA NOTICIA CONTADO A VERA · CAPTURA REAL PENDIENTE</span>
+</section>
+
+<!-- CUADRO 3 · 23,5 a 30 s -->
+<section class="f" id="f3">
+ <div class="top"><b style="color:#f1ebdf">CYBER MOBILE</b><span class="mono" style="color:#f1ebdf">CUADRO 3 · 23,5 – 30 s</span></div>
+ <div class="kick">IMPRIMILO Y PEGALO<br><span>AL LADO DEL FIJO DE TUS VIEJOS.</span></div>
+ <div class="hoja">
+  <div class="cinta" style="left:-40px;transform:rotate(-24deg)"></div><div class="cinta" style="right:-40px;transform:rotate(22deg)"></div>
+  <div class="q">SI TE LLAMAN “DE ANSES”:</div>
+  <div class="corta">CORTÁ.</div>
+  <div class="es">ES ESTAFA SI:</div>
+  <ol>
+   <li><span class="n">1</span><div class="an">TE PIDEN CLAVES O CÓDIGOS.</div></li>
+   <li><span class="n">2</span><div class="an">TE PREGUNTAN POR LA PLATA DE TU CASA.</div></li>
+   <li><span class="n">3</span><div class="an">TE DICEN QUE PASA ALGUIEN A BUSCARLA.</div></li>
+  </ol>
+  <div class="ll">LLAMÁ VOS AL <span>130</span>. ES GRATIS.</div>
+ </div>
+ <div class="url">cybermobile.com.ar/vera · 7 días gratis</div>
+</section>
+
+<script>
+// celular: mano real con la pantalla reemplazada por el chat
+const im=new Image(); im.onload=()=>{
+ const c=document.getElementById('ph'); c.width=im.width; c.height=im.height; const x=c.getContext('2d'); x.drawImage(im,0,0);
+ const d=x.getImageData(0,0,c.width,c.height), p=d.data; let x0=1e9,y0=1e9,x1=0,y1=0;
+ for(let j=0;j<c.height;j++)for(let i=0;i<c.width;i++){const k=(j*c.width+i)*4; if(p[k+1]>110&&p[k+1]>p[k]*1.35&&p[k+1]>p[k+2]*1.35){ if(i<x0)x0=i;if(i>x1)x1=i;if(j<y0)y0=j;if(j>y1)y1=j; p[k]=6;p[k+1]=6;p[k+2]=8; } }
+ x.putImageData(d,0,0);
+ x0-=3;y0-=3;x1+=3;y1+=3; const TW=680, sc=TW/(x1-x0), TL=200, TT=620; c.style.transform=`translate(${TL-x0*sc}px,${TT-y0*sc}px) scale(${sc})`;
+ const s=document.getElementById('scr'), H=(y1-y0)*sc; for(const el of [s,document.getElementById('glare')]){el.style.left=TL+'px'; el.style.top=TT+'px'; el.style.width=TW+'px'; el.style.height=H+'px'; el.style.borderRadius=(TW*.085)+'px';}
+ const cm=document.getElementById('cam'); cm.style.left=(TL+TW/2-12)+'px'; cm.style.top=(TT+20)+'px';
+ setTimeout(()=>document.documentElement.setAttribute('data-listo','1'),300);
+}; im.src='mano.jpg';
+</script></body></html>
