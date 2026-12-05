@@ -148,7 +148,7 @@ const ORG = { '@type': 'Organization', name: 'Cyber Mobile', url: SITIO + '/', l
 // Autor visible y en datos estructurados (E-E-A-T): el mismo responsable que firman las fichas del Observatorio.
 const AUTOR = { '@type': 'Person', name: 'Norberto Germán Aguilar', alternateName: 'Germán Aguilar', honorificPrefix: 'Mg.', worksFor: ORG, url: SITIO + '/' };
 const veraTop = () => `<div class="vera vera-top"><div><b>¿Te llegó algo así? Reenviáselo a Vera.</b><br><span>Por WhatsApp te dice en segundos si es estafa y qué hacer.</span></div><a class="btn btn-p" href="${VERA}" rel="nofollow">Probala gratis</a></div>`;
-const veraBox = (frase) => `<div class="vera"><b>${esc(frase)}</b><span>Reenviale el mensaje, el link, el número o la captura a Vera por WhatsApp. Te responde en segundos con un semáforo y qué hacer.</span><a class="btn btn-p" href="${VERA}" rel="nofollow">Probala 7 días gratis</a></div>`;
+const veraBox = (frase) => `<div class="vera"><b>${esc(frase)}</b><span>Reenviale el mensaje, el link, el número o la captura a Vera por WhatsApp. Te responde en segundos con un semáforo y qué hacer.</span><a class="btn btn-p" href="${VERA}" rel="nofollow">Probala por WhatsApp</a></div>`;
 
 function paginaGuia(g) {
     const url = `${SITIO}/guias/${g.slug}`;

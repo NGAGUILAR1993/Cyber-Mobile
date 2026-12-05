@@ -307,6 +307,11 @@
     },
     {
       "source": "/api/stats",
+      "has": [{ "type": "query", "key": "vista", "value": "vera" }],
+      "destination": "/api/observatorio-stats?vista=vera"
+    },
+    {
+      "source": "/api/stats",
       "destination": "/api/observatorio-stats?vista=eventos"
     }
   ],

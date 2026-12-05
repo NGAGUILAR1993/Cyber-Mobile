@@ -53,7 +53,7 @@ export function textoWhatsApp(a) {
         + `${recortar(a.como, 420)}\n\n`
         + `✅ *Cómo reconocerla:* ${a.clave}\n\n`
         + `*Si te llegó:*\n${pasos}\n\n`
-        + `📲 *¿Te llegó algo así? Verificalo con Vera, 7 días gratis:*\n${SITIO}/vera?o=alerta\n\n`
+        + `📲 *¿Te llegó algo así? Verificalo con Vera:*\n${SITIO}/vera?o=alerta\n\n`
         + `📊 *Ranking completo:* ${SITIO}/observatorio\n\n`
         + `Reenviá este mensaje a tu familia 🙏`;
 }

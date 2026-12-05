@@ -645,7 +645,7 @@
               </section>
 
               <section>
-                <h2 class="section-title">Clics a Vera por origen (30 días)</h2>
+                <h2 class="section-title">Clics a Vera por origen (últimos 14 días)</h2>
                 <div id="vera-clics" style="color:var(--text-muted);">Cargando...</div>
               </section>
 
@@ -938,17 +938,35 @@
             }
         }
 
+        let clicsVeraTs = 0;
         async function cargarClicsVera(){
             const el = document.getElementById('vera-clics');
+            if (Date.now()-clicsVeraTs < 60000) return; // nunca más seguido que cada 60 s
+            clicsVeraTs = Date.now();
             try {
-                const r = await fetch(OBS_ENDPOINT+'?vista=vera', { headers:{ 'Authorization':`Bearer ${SESSION_TOKEN}` }});
+                const r = await fetch('/api/stats?vista=vera', { headers:{ 'Authorization':`Bearer ${SESSION_TOKEN}` }});
                 if (!r.ok) throw new Error('HTTP '+r.status);
                 const d = await r.json();
-                const t = Object.entries(d.totales||{}).sort(function(a,b){return b[1]-a[1];});
-                const sum = t.reduce(function(a,x){return a+x[1];},0);
-                el.innerHTML = t.length ? '<div class="obs-row"><span></span><span><b>Total</b></span><span><b>'+sum+'</b></span></div>'+
-                  t.map(function(x){return '<div class="obs-row"><span></span><span>'+esc(x[0])+'</span><span>'+x[1]+'</span></div>';}).join('')
-                  : 'Todavía no hay clics registrados.';
+                const origenes = Array.isArray(d.origenes) ? d.origenes : [];
+                const porDia = Array.isArray(d.porDia) ? d.porDia : [];
+                if (!origenes.length){ el.textContent = 'Todavía no hay clics registrados en los últimos 14 días.'; return; }
+                const num = function(n){ return String(Number(n)||0); };
+                const cab = '<tr><th style="text-align:left;padding:6px 8px;">Día</th>'+
+                  origenes.map(function(o){return '<th style="text-align:right;padding:6px 8px;">'+esc(o)+'</th>';}).join('')+
+                  '<th style="text-align:right;padding:6px 8px;">Total</th></tr>';
+                const filas = porDia.map(function(x){
+                    const c = x.clics||{};
+                    return '<tr><td style="padding:6px 8px;">'+esc(x.dia)+'</td>'+
+                      origenes.map(function(o){return '<td style="text-align:right;padding:6px 8px;">'+(c[o]?num(c[o]):'·')+'</td>';}).join('')+
+                      '<td style="text-align:right;padding:6px 8px;font-weight:700;">'+num(x.total)+'</td></tr>';
+                }).join('');
+                const t = d.totales||{};
+                const sum = origenes.reduce(function(a,o){return a+(Number(t[o])||0);},0);
+                const pie = '<tr style="border-top:1px solid var(--border,#2a3a4a);font-weight:700;"><td style="padding:6px 8px;">Total</td>'+
+                  origenes.map(function(o){return '<td style="text-align:right;padding:6px 8px;">'+num(t[o])+'</td>';}).join('')+
+                  '<td style="text-align:right;padding:6px 8px;">'+num(sum)+'</td></tr>';
+                el.innerHTML = '<div style="overflow-x:auto;"><table style="border-collapse:collapse;width:100%;font-size:.85rem;">'+
+                  '<thead>'+cab+'</thead><tbody>'+filas+pie+'</tbody></table></div>';
             } catch(e){ el.textContent = 'No se pudieron cargar los clics ('+e.message+').'; }
         }
 

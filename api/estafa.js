@@ -318,7 +318,7 @@ export default function handler(req, res) {
 <aside>
  <div class="cta">
   <b>¿Te llegó un mensaje así?</b>
-  <span>Reenvialo a Cyber Mobile y te decimos si es la misma estafa. 7 días de prueba gratuita.</span>
+  <span>Reenvialo a Cyber Mobile y te decimos si es la misma estafa.</span>
   <a class="btn btn-p" href="${WA}${encodeURIComponent(consultar)}" target="_blank" rel="noopener noreferrer">${svg('chat', 18)}Verificar por WhatsApp</a>
  </div>
  <a class="btn btn-g" href="https://wa.me/?text=${encodeURIComponent(compartir)}" target="_blank" rel="noopener noreferrer">${svg('share', 16)}Avisar a mi familia</a>

@@ -93,7 +93,7 @@ function marco(r, chip, cuerpo, qrTitulo, qr) {
         img(qr, 158, 158, { borderRadius: 12 }),
         h('div', { flexDirection: 'column', marginLeft: 34 },
             h('div', { fontFamily: 'Anton', fontSize: 46, color: C.blanco }, qrTitulo),
-            h('div', { fontSize: 27, color: C.gris, marginTop: 4 }, 'Verificalo en segundos con Vera, 7 días gratis.'),
+            h('div', { fontSize: 27, color: C.gris, marginTop: 4 }, 'Verificalo en segundos con Vera.'),
             h('div', { fontFamily: 'Mono', fontSize: 28, color: C.cian, marginTop: 8 }, 'cybermobile.com.ar/vera'))));
 }
 
