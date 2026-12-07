@@ -1,18 +1,10 @@
 import Redis from 'ioredis';
-import crypto from 'crypto';
+import { safeEqual, adminConfigurado, emitirToken } from './_lib/admin.js';
 
 let redisClient;
 function getRedisClient() {
   if (!redisClient) redisClient = new Redis(process.env.REDIS_URL);
   return redisClient;
-}
-
-// Comparación en tiempo constante: evita filtrar la clave por diferencias de tiempo
-function safeEqual(a, b) {
-  const ba = Buffer.from(String(a));
-  const bb = Buffer.from(String(b));
-  if (ba.length !== bb.length) return false;
-  return crypto.timingSafeEqual(ba, bb);
 }
 
 export default async function handler(req, res) {
@@ -22,6 +14,11 @@ export default async function handler(req, res) {
   const origin = req.headers.origin || '';
   const ok = ['https://cybermobile.com.ar', 'https://www.cybermobile.com.ar'].includes(origin);
   if (origin && !ok) return res.status(403).json({ error: 'Origen no autorizado' });
+
+  if (!adminConfigurado() || !process.env.ADMIN_USER) {
+    console.error('login: ADMIN_USER/ADMIN_PASSWORD sin configurar: acceso cerrado');
+    return res.status(503).json({ error: 'Panel no disponible' });
+  }
 
   try {
     const redis = getRedisClient();
@@ -42,9 +39,8 @@ export default async function handler(req, res) {
 
     if (okUser && okPass) {
       await redis.del(key); // login correcto: limpia el contador
-      // Devuelve el token que /api/stats espera (el propio ADMIN_PASSWORD como Bearer),
-      // pero SOLO tras validar. El navegador nunca tuvo la clave escrita en el HTML.
-      return res.status(200).json({ success: true, token: process.env.ADMIN_PASSWORD });
+      // Token de sesión firmado (12 h): el navegador ya no recibe la contraseña.
+      return res.status(200).json({ success: true, token: emitirToken() });
     }
     return res.status(401).json({ error: 'Credenciales inválidas' });
   } catch (e) {

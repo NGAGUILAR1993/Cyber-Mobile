@@ -1,16 +1,10 @@
 import Redis from 'ioredis';
-import crypto from 'crypto';
+import { bearerValido } from './_lib/admin.js';
 
 let redisClient;
 function getRedisClient() {
   if (!redisClient) redisClient = new Redis(process.env.REDIS_URL);
   return redisClient;
-}
-
-function safeEqual(a, b) {
-  const ba = Buffer.from(String(a)), bb = Buffer.from(String(b));
-  if (ba.length !== bb.length) return false;
-  return crypto.timingSafeEqual(ba, bb);
 }
 
 // Agrega snapshots por período
@@ -76,10 +70,20 @@ export function armarClicsVera(dias, filas) {
 }
 
 export default async function handler(req, res) {
-  // Auth server-side (mismo token que el admin ya obtiene tras login)
-  const auth = req.headers.authorization || '';
-  const token = auth.startsWith('Bearer ') ? auth.slice(7) : '';
-  if (!safeEqual(token, process.env.ADMIN_PASSWORD || '')) {
+  // Auth server-side: token de sesión firmado (o la contraseña, solo servidor a servidor).
+  // Los intentos fallidos se cuentan por IP ANTES de comparar: 10 fallos cada 15 min y se bloquea.
+  const ipAuth = (req.headers['x-forwarded-for'] || 'unknown').split(',')[0].trim();
+  const kFail = `rl:statsfail:${ipAuth}`;
+  try {
+    const fallos = parseInt(await getRedisClient().get(kFail) || '0', 10);
+    if (fallos >= 10) return res.status(429).json({ error: 'Demasiados intentos. Esperá 15 minutos.' });
+  } catch (e) { /* si Redis no responde, la comparación sigue siendo la barrera */ }
+  if (!bearerValido(req.headers.authorization)) {
+    try {
+      const r = getRedisClient();
+      const n = await r.incr(kFail);
+      if (n === 1) await r.expire(kFail, 900);
+    } catch (e) { /* idem */ }
     return res.status(401).json({ error: 'Acceso denegado' });
   }
   if (req.method !== 'GET') return res.status(405).json({ error: 'Método no permitido' });
