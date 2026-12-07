@@ -10,7 +10,7 @@ Convención: **Hecho** (con fuente) · **Inferencia** · **Supuesto**. Solo fuen
 2. **Nicolás Boada** es el **responsable del área de Socios y Comercial**. Es la persona que capta y retiene agencias; su objetivo es que ser socio "valga la pena" (campaña "Asociate y beneficiate").
 3. **Aviabue está en plena transformación digital y de captación:** nueva imagen (20/10/2026), web renovada, portal "Mi Aviabue" para socios, comisión de mayoristas en armado (reunión de fines de noviembre).
 4. **Ya trabaja ciberseguridad e IA con sus socios:** taller de IA para agencias y charla "Ciberseguridad en Agencias de Viaje" (Pablo Masjoan). Hay precedente interno de que el tema les importa.
-5. **No encontré ninguna mención pública entre Cyber Mobile/Vera y Aviabue.** No sé por qué nos buscaron: ver sección 5 (hipótesis y qué preguntarle a Germán).
+5. **CORRECCIÓN (07/12, según el Centro de Mando):** el **04/12 el agente de marketing le envió a AVIABUE el portfolio "Vera para empresas" (PDF de 8 páginas) desde info@cybermobile.com.ar**, junto con otros 29 mails a cámaras y empresas (seguimiento previsto el 11/12). Es la explicación más probable de por qué nos buscan: **recibieron nuestro mail y están averiguando quiénes somos**. No hay mención pública previa; la primera versión de este informe no tenía este dato.
 6. Es un **comprador de "beneficio para socios"**, no de herramienta técnica: la venta es a la asociación (modelo B2B2C, como Háblalo), no a cada agencia.
 
 ## 2. Aviabue
@@ -59,16 +59,17 @@ Convención: **Hecho** (con fuente) · **Inferencia** · **Supuesto**. Solo fuen
 - **Falsos positivos de contacto:** el nombre "Nicolás Boada" es común; los datos de arriba corresponden a quien figura en la web oficial de Aviabue y en la prensa del sector. No se verificó identidad más allá de eso.
 
 ## 5. ¿Por qué nos buscarían? (no confirmado)
-No hay prueba pública de contacto. Hipótesis ordenadas por probabilidad:
-1. **Vienen de una conversación, mail o LinkedIn de Germán** (por ejemplo un contacto del piloto B2B o un comentario). *Pregunta a Germán: ¿de dónde sale el nombre de Boada? ¿Le escribió él o le escribimos nosotros?*
+No hay prueba pública de contacto, pero **sí hay un envío propio: el 04/12 se le mandó el portfolio a AVIABUE** (Centro de Mando, actividad `2026-12-04-portfolio-empresas`). Hipótesis ordenadas por probabilidad:
+0. **Recibieron el portfolio del 04/12 y nos están investigando (lo más probable).** Es una práctica normal antes de contestar. Que busquen a Cyber Mobile y a Germán es una buena señal. *Pendiente: confirmar a qué casilla de Aviabue llegó el mail (¿nboada@aviabue.org.ar u otra?) y si hubo respuesta.*
+1. **Vienen de otra conversación, mail o LinkedIn de Germán.** *Pregunta a Germán: ¿de dónde sale el nombre de Boada? ¿Le escribió él o le escribimos nosotros?*
 2. **Buscan beneficios para socios** ("Asociate y beneficiate"): un servicio de ciberseguridad con IA es un convenio fácil de comunicar.
 3. **Vienen trabajando IA y ciberseguridad con sus socios** (taller IA, charla de ciberseguridad) y buscan proveedores locales.
 4. **Les preocupa el fraude en turismo** (comunicados por estafas de agencias, temporada alta, fraudes con IA).
-5. **Están evaluando al proveedor** porque alguien de Cyber Mobile los contactó (por ejemplo la prensa o relaciones): ver `scripts/campanas/` y `entidades.md`: **Aviabue no figura en las 30 entidades del piloto ni en las campañas previas**.
+5. **Están evaluando al proveedor** porque alguien de Cyber Mobile los contactó: confirmado para el 04/12 (marketing, portfolio). **Aviabue no figura en las 30 entidades del piloto B2B (`entidades.md`)**: es otra tanda, así que no hay borrador de piloto armado para ellos.
 6. **Riesgo (baja probabilidad):** ingeniería social contra Cyber Mobile usando un nombre real de una asociación. Antes de enviar documentos, validar por un canal oficial (teléfono de la sede publicado en aviabue.org.ar o una casilla @aviabue.org.ar escrita por nosotros, no la de un mail entrante).
 
 ## 6. Recomendación
-- No contestar ni mandar documentos hasta saber **cómo llegó el contacto**. Si Boada escribió, responder desde info@cybermobile.com.ar con firma "Mg. Germán Aguilar".
+- Ya se les mandó el portfolio el 04/12. Si Boada o alguien de Aviabue escribió, responder desde info@cybermobile.com.ar con firma "Mg. Germán Aguilar". No mandar la oferta de piloto ni montos hasta tener la reunión de 20 minutos y el OK de Germán.
 - Proponer **una reunión de 20 minutos** y el **piloto de 30 días con 100 personas** (ya definido), no un contrato. Detalle de capacidad, montos y SLA: `capacidad-y-oferta-aviabue-2026-12-07.md`.
 - Hablarle a Boada de **beneficio para el socio** y de **datos comunicables**, no de tecnología.
 - Mirar Aviabue como **cuenta ancla**: una entidad con 619 agencias vale más que 30 mails sueltos.

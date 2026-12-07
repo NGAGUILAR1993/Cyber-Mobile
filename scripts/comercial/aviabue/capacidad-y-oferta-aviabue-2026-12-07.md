@@ -118,14 +118,14 @@ Que Vera detecte todas las estafas, cumplimiento de normas (Vera educa, no certi
 | 9 | Plan de continuidad: qué pasa si cae Meta o el número (segundo canal: web) | `vera-n8n` | A definir |
 
 ## 7. Camino sugerido con Aviabue
-1. Saber **cómo llegó el contacto** (ver OSINT).
+1. Confirmar si respondieron al portfolio enviado el 04/12 (ver OSINT, sección 5).
 2. Reunión de 20 minutos con Nicolás Boada: **beneficio para 619 socios**, piloto 30 días, 100 personas, sin costo.
 3. Preparar en paralelo los pre-requisitos 7 y 8 (código de entidad y acuerdo de piloto).
 4. A los 25 días: informe con datos reales y propuesta de convenio (tramo y SLA etapa 1).
 5. Etapa 2 del SLA solo si se cumplen los pre-requisitos.
 
 ## 8. Qué decidir de Germán
-1. ¿Mandamos oferta a Aviabue o esperamos a saber cómo llegó el contacto?
+1. ¿Mandamos oferta de piloto a Aviabue ahora (ya recibieron el portfolio el 04/12) o esperamos su respuesta?
 2. ¿Valen los tramos de precio de la sección 4 o se ajustan?
 3. ¿Contrato de asociación (opción A/B) o beneficio al socio (opción C)?
 4. ¿Se acepta SLA solo de objetivos (etapa 1) por 90 días?
