@@ -31,7 +31,7 @@ Todo lo que sigue es un resumen vigente. El texto completo, con fechas, versione
   - **Mails de n8n caídos desde el 09/11** (Railway bloquea SMTP): solución pendiente con OAuth de Zoho.
   - `ignoreCommand` evita deploys si el commit solo toca `scripts/`, `app/`, `docs/`, `.github/`, `.claude/`, `extension/`, `redes/`, `CLAUDE.md` o `README.md`. `redes/` no se despliega: los videos se linkean por raw de GitHub.
   - Link corto `/vera?o=<origen>` cuenta clics en Redis (`cm:vera:clics:<fecha>`).
-- **Automatizaciones** → `scripts/memoria/02-automatizaciones.md`: alerta del lunes 19:00 (n8n), monitor de caídas, controles de seguridad, TikTok automático (lun, mié, vie), tarea diaria del equipo (07:49 AR) y control de la alerta (martes). Los horarios de GitHub se atrasan: lo exacto va en n8n.
+- **Automatizaciones** → `scripts/memoria/02-automatizaciones.md`: alerta del lunes 19:00 (n8n), monitor de caídas, controles de seguridad, TikTok automático (**apagado desde el 30/10**: `enabled:false`, no falla; ver `scripts/memoria/04-tiktok.md`), tarea diaria del equipo (07:49 AR) y control de la alerta (martes). Los horarios de GitHub se atrasan: lo exacto va en n8n.
 - **Redes** → `scripts/memoria/03-redes-plan-y-grilla.md`: la propuesta diaria automática está apagada (regla 13); redes trabaja a pedido. Estilo y reglas en las reglas del dueño de abajo.
 - **TikTok** → `scripts/memoria/04-tiktok.md` y `scripts/redes/TIKTOK.md`.
 - **Extensión de Chrome** → `scripts/memoria/05-extension-chrome.md`: publicada, link corto `cybermobile.com.ar/chrome`, ID `djbbpjphdicakfckokaanmfghnbjmldh`, API cerrada a ese origen, solo computadora.

@@ -12,7 +12,7 @@
 | Controles de seguridad | `seguridad.yml` | Cada push a main y cada PR |
 | Mail a cybermobile.ai@gmail.com cada vez que sale una tarjeta de la red (tipo, señales, imagen; cliente con los últimos 4 dígitos) | n8n, "Preparar Mail Tarjeta" → "Mail Tarjeta Enviada" (SMTP de info@cybermobile.com.ar) | Cada tarjeta |
 | Mail con el resumen de la alerta del lunes (a cuántos salió, fallos, tarjeta) | n8n, "Preparar Mail Alerta" → "Mail Alerta Enviada" | Lunes, después del envío |
-| Video de TikTok "¿Estafa o real?" (genera, publica en la web, prepara la subida a TikTok y avisa por mail) | Tarea programada "TikTok automático", ligada a la sesión original (así tiene Gmail y Higgsfield) | Lun, mié y vie 18:10 AR |
+| Video de TikTok "¿Estafa o real?" (genera, publica en la web, prepara la subida a TikTok y avisa por mail) | Tarea programada "TikTok automático", ligada a la sesión original (así tiene Gmail y Higgsfield) | Lun, mié y vie 18:10 AR (**apagada desde el 30/10**, ver 04-tiktok.md) |
 | ~~"Redes diario" (06:40, producía y publicaba la pieza sola)~~ → **reemplazada el 09/11 por la "Propuesta diaria para aprobar"** (fila de arriba): redes propone, Germán aprueba, recién ahí se produce | — | — |
 | Equipo: UNA tarea por día con UN agente (mar y jue, la guía SEO), con registro en el Centro de Mando. Pedido del dueño 19/10: gastar poco y dejarle lugar | Tarea programada "Equipo: una tarea por día" (las de SEO, comercial y relaciones quedaron pausadas) | Lun a vie 08:10 AR |
 | Envío de la alerta por GitHub (solo respaldo **manual**) | `alerta-envio.yml` | A mano (requiere los secretos EVOLUTION_APIKEY y ALERTA_DESTINOS, hoy no cargados) |
