@@ -173,3 +173,12 @@ Arreglo: pasar las claves a credenciales de n8n o variables de entorno de Railwa
 3. Credencial OAuth de Zoho para que vuelvan los mails (H9) y credencial de Google para Search Console (H13).
 4. Corregir el regex de patrones y la copia de links (H5, H6) y el comportamiento de imagen en pendiente_pago (H1): quedan listos para que vera-n8n los aplique con la prueba de casos reales; ninguno se tocó.
 5. Aclarar la promo "7 días gratis hasta el 16/12" enviada hoy (otro flujo, manual).
+
+
+## Arreglos aplicados 09/12 (V54)
+Aplicados por la sesión principal a pedido de Germán (09/12), con verificación byte a byte del borrador contra el código esperado antes de publicar. Publicado `beda134f-c860-44b2-953b-04f5251e9396`. **Para revertir: publicar `8850a622-2c40-4db5-aa55-981aec8a2db6` (V53).**
+1. **`Preparar Caso`**: el patrón `suplantacion_organismo` pasó de `/suplantación de organismo|afip|anses|arca/i` a `/suplantación de organismo|\b(afip|anses|arca)\b/i`. Probado en local: coincide con arca, ARCA, ANSES, afip; no con "marcaron", "barca", "la marca". `Reportar al Observatorio` ya usaba `\b`.
+2. **`Solicitar Comprobante`**: si es el primer contacto (`fechaPrimerContacto` vacío), el mensaje explica qué hace Vera y que antes de pagar hay 5 análisis de prueba, y se quitó el cierre redundante "Mientras tanto podés probarme". Para quien ya tenía contacto, el texto es el de siempre.
+3. **Imagen de pago (nuevos nodos `¿Es otra imagen?` y `Volver al análisis`)**: si alguien en `pendiente_pago` (sin la prueba vencida) manda una imagen y Gemini responde `motivo = ilegible` por no ser un comprobante (no por falla técnica), la imagen vuelve al análisis normal, que ya cierra con el recordatorio del comprobante. Los demás motivos (monto, no_pago, falsa) y las fallas técnicas siguen con el mensaje de reintento de antes. **No se pudo probar de punta a punta** (ejecutarlo mandaría WhatsApp a personas reales): probar mandando una captura cualquiera desde un número en `pendiente_pago`.
+4. **`verificar_url_virustotal`**: toma la URL tal como llegó en `chatInput` (si coincide por los primeros 20 caracteres con la del modelo); si no hay coincidencia o falla, usa la del modelo como antes. Probado en local con 7 casos (URL larga alterada, dos URLs, sin URL, puntuación final, www/http, sin `Prepare Payload`).
+Sin cambios: cobros, estados, montos de Mercado Pago, claves y el pase de la prueba vieja a 5 casos (decisión de Germán pendiente).
