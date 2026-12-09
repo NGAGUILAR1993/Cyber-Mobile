@@ -10,7 +10,7 @@ Cyber Mobile · info@cybermobile.com.ar · www.cybermobile.com.ar
 
 **Asunto:** Charla gratuita para sus socios: cómo no caer en estafas
 
-Buenos días. Les escribo de Cyber Mobile, una empresa argentina de seguridad digital.
+Buenos días. Les escribo de Cyber Mobile, un proyecto argentino de seguridad digital.
 
 Creamos Vera, un contacto de WhatsApp que revisa por la persona un mensaje, un link o una captura que le da desconfianza y le dice con un semáforo (rojo, amarillo o verde) qué hacer. Es gratis para los socios de su centro: se usa agendando el contacto +54 9 11 7059-8505.
 
