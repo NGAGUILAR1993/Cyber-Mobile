@@ -4,7 +4,7 @@ Adaptado de `../2026-11-18-jubilados-caba/textos.md`. Desde info@cybermobile.com
 
 **Asunto:** Charla gratuita sobre estafas para personas mayores de [provincia/ciudad]
 
-Buenos días. Les escribo de Cyber Mobile, una empresa argentina de seguridad digital.
+Buenos días. Les escribo de Cyber Mobile, un proyecto argentino de seguridad digital.
 
 Creamos Vera, un contacto de WhatsApp que revisa por la persona un mensaje, un link o una captura que le da desconfianza y le dice con un semáforo (rojo, amarillo o verde) qué hacer. Es gratis para las personas mayores que atiende [organismo]: se usa agendando el contacto +54 9 11 7059-8505.
 
