@@ -1,5 +1,7 @@
 # Aviabue: oferta, capacidad, seguridad y guía para la charla con Nicolás Boada (09/12/2026)
 
+> **ACTUALIZACIÓN 09/12 (decisión de Germán): NO se da piloto gratis.** Si hay prueba, se cobra como mínimo el 50% (etapa de implementación de 30 días a mitad del valor del tramo, sin permanencia); si el cliente no la pide, se cobra el convenio a valor normal. Hay dos propuestas listas para Aviabue: `propuesta/Propuesta-Vera-para-AVIABUE-A-con-etapa-al-50-2026-12-09.pdf` y `propuesta/Propuesta-Vera-para-AVIABUE-B-convenio-valor-normal-2026-12-09.pdf`. Donde este informe habla de "piloto sin costo", rige esta decisión.
+
 Para: Germán. Reunión: mañana 10/12 (el horario propuesto en el mail a Aviabue era las 11:00; **confirmalo**).
 Convención: **Hecho** (con fuente) · **Supuesto** (mío, a validar) · **No medido**. Nada de esto se envió a Aviabue. Los montos son **propuestas para que decidas vos**.
 Complementa y reemplaza los montos de `capacidad-y-oferta-aviabue-2026-12-07.md` (misma lógica, ahora con los 5 tramos que pediste). Contexto de Aviabue y de Nicolás: `osint-aviabue-2026-12-07.md`.

@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Vera para AVIABUE: propuesta con etapa de implementación al 50%</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root { --av: #0F5BA7; --av-d: #0A3F78; --av-l: #E8F1FA; --cm: #05070D; --acc: #19A7C9; --ink: #1B2430; --mut: #5B6675; --line: #D8E0EA; --ok: #1E9E5A; --warn: #E0A100; --bad: #D93A2B; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; color: var(--ink); font-size: 9.4pt; line-height: 1.38; }
+  .pag { width: 210mm; height: 297mm; padding: 13mm 16mm 14mm; position: relative; page-break-after: always; overflow: hidden; background: #fff; }
+  .pag:last-child { page-break-after: auto; }
+  .cab { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--av); padding-bottom: 3.5mm; margin-bottom: 5mm; }
+  .cab img.a { height: 11mm; mix-blend-mode: multiply; } .cab img.c { height: 9mm; border-radius: 2mm; }
+  .pie { position: absolute; left: 16mm; right: 16mm; bottom: 7mm; display: flex; justify-content: space-between; font-size: 8pt; color: var(--mut); border-top: 1px solid var(--line); padding-top: 3mm; }
+  h1 { font-size: 26pt; line-height: 1.1; margin: 0 0 4mm; color: var(--av-d); letter-spacing: -.5px; }
+  h2 { font-size: 15pt; margin: 0 0 3mm; color: var(--av-d); }
+  h3 { font-size: 10.5pt; margin: 3.5mm 0 1.2mm; color: var(--av); }
+  p { margin: 0 0 2.2mm; }
+  .bajada { font-size: 13pt; color: var(--mut); margin-bottom: 6mm; }
+  .caja { background: var(--av-l); border-left: 4px solid var(--av); padding: 3mm 4mm; border-radius: 1.5mm; margin: 3mm 0; }
+  .caja.cm { background: #F2F5F8; border-left-color: var(--cm); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4mm; }
+  .card { border: 1px solid var(--line); border-radius: 2mm; padding: 3mm; }
+  .card b.t { display: block; color: var(--av-d); margin-bottom: 1mm; font-size: 10.5pt; }
+  .card p { font-size: 8.8pt; margin: 0; color: #38424F; }
+  ul { margin: 0 0 2.2mm; padding-left: 5mm; } li { margin-bottom: 0.9mm; }
+  table { width: 100%; border-collapse: collapse; font-size: 8.8pt; margin: 2mm 0; }
+  th { background: var(--av); color: #fff; text-align: left; padding: 1.6mm 2.6mm; font-weight: 600; }
+  td { padding: 1.5mm 2.6mm; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:nth-child(even) td { background: #F7FAFD; }
+  td.n, th.n { text-align: right; white-space: nowrap; }
+  .peq { font-size: 8.5pt; color: var(--mut); }
+  .sem { display: inline-block; width: 3.2mm; height: 3.2mm; border-radius: 50%; margin-right: 1mm; vertical-align: -0.4mm; }
+  .portada { background: linear-gradient(160deg, #fff 0%, var(--av-l) 100%); }
+  .portada .logos { display: flex; align-items: center; justify-content: space-between; margin-top: 8mm; }
+  .portada .logos img.a { height: 26mm; mix-blend-mode: multiply; } .portada .logos img.c { height: 19mm; border-radius: 3mm; }
+  .portada .x { font-size: 28pt; color: var(--mut); font-weight: 300; }
+  .portada h1 { font-size: 34pt; margin-top: 38mm; }
+  .tag { display: inline-block; background: var(--av); color: #fff; font-size: 9pt; letter-spacing: 1.5px; padding: 1.5mm 4mm; border-radius: 10mm; text-transform: uppercase; }
+  .pasos { counter-reset: p; list-style: none; padding: 0; }
+  .pasos li { counter-increment: p; position: relative; padding-left: 11mm; margin-bottom: 3.5mm; }
+  .pasos li::before { content: counter(p); position: absolute; left: 0; top: -0.5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--av); color: #fff; text-align: center; line-height: 7mm; font-weight: 700; font-size: 10pt; }
+  .fila-img { display: grid; grid-template-columns: 50mm 1fr; gap: 7mm; align-items: start; }
+  .fila-img img { width: 50mm; border-radius: 3mm; border: 1px solid var(--line); box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+</style>
+</head>
+<body>
+
+<!-- 1. PORTADA -->
+<section class="pag portada">
+  <div class="logos"><img class="a" src="assets/aviabue-logo.png" alt="AVIABUE"><span class="x">×</span><img class="c" src="assets/cyber-mobile.png" alt="Cyber Mobile"></div>
+  <h1>Vera para AVIABUE</h1>
+  <p class="bajada">Un beneficio nuevo para los socios: verificar mensajes, links y pagos sospechosos antes de actuar, directamente desde el teléfono.</p>
+  <p><span class="tag">Propuesta de beneficio para socios</span></p>
+  <div style="position:absolute; left:18mm; right:18mm; bottom:22mm;">
+    <p style="margin-bottom:1mm"><b>Preparada para:</b> Nicolás Boada, Socios y Comercial, AVIABUE</p>
+    <p style="margin-bottom:1mm"><b>Presenta:</b> Mg. Germán Aguilar, Cyber Mobile</p>
+    <p style="margin-bottom:1mm"><b>Fecha:</b> 9 de diciembre de 2026 &nbsp;·&nbsp; <b>Validez:</b> 30 días</p>
+    <p class="peq" style="margin-top:4mm">Documento confidencial, elaborado para AVIABUE. Los valores están expresados en pesos argentinos.</p>
+  </div>
+</section>
+
+<!-- 2. EL DESAFÍO + QUÉ PROPONEMOS -->
+<section class="pag">
+  <div class="cab"><img class="a" src="assets/aviabue-logo.png" alt="AVIABUE"><img class="c" src="assets/cyber-mobile.png" alt="Cyber Mobile"></div>
+  <h2>El desafío: las agencias trabajan por WhatsApp y el fraude también</h2>
+  <p>Una agencia de viajes recibe reservas, comprobantes, datos de pasajeros y pagos por mail y WhatsApp, todos los días y muchas veces a contrarreloj. Es el escenario que buscan los estafadores:</p>
+  <div class="grid2">
+    <div class="card"><b class="t">Comprobantes y pagos falsos</b><p>Transferencias “realizadas” que nunca llegaron, o pedidos de reenviar un pago a otra cuenta.</p></div>
+    <div class="card"><b class="t">Suplantación de mayoristas y de la propia agencia</b><p>Mensajes que imitan a un operador, a un proveedor o a un directivo para cambiar datos de pago.</p></div>
+    <div class="card"><b class="t">Sitios y links clonados</b><p>Páginas de reserva, de aerolíneas o de hoteles que copian el diseño y capturan datos o tarjetas.</p></div>
+    <div class="card"><b class="t">Cuentas de WhatsApp robadas</b><p>“Estás ocupada, necesito un favor”: pedidos urgentes de dinero desde la cuenta de alguien conocido.</p></div>
+  </div>
+  <p class="peq">AVIABUE ya advierte públicamente a pasajeros y agencias sobre estafas en el sector. Esta propuesta suma una herramienta práctica para que cada socio verifique en el momento, antes de pagar o de responder.</p>
+
+  <h2 style="margin-top:5mm">Lo que proponemos</h2>
+  <div class="caja">
+    <b>Vera, el agente antiestafas de Cyber Mobile, como beneficio de membresía.</b> Los socios la usan por WhatsApp, en la web (sin registrarse) o con una extensión de Chrome. AVIABUE contrata un cupo de personas y recibe informes del rubro; el socio no paga ni gestiona nada.
+  </div>
+  <div class="grid3">
+    <div class="card"><b class="t">1. Vera para socios</b><p>Acceso con un link o QR propio de AVIABUE. Verifican en segundos y reciben una respuesta clara con qué hacer.</p></div>
+    <div class="card"><b class="t">2. Informe mensual del rubro</b><p>Qué modalidades circulan contra agencias y pasajeros, con ejemplos reales y fuente, para comunicar a la comisión y a los socios.</p></div>
+    <div class="card"><b class="t">3. Alertas y capacitación</b><p>Aviso rápido cuando aparece una campaña contra agencias y talleres de 90 minutos con Vera en vivo (virtual o en su sede).</p></div>
+  </div>
+  <div class="pie"><span>Vera para AVIABUE · Propuesta 09/12/2026</span><span>2</span></div>
+</section>
+
+<!-- 3. QUÉ ES VERA Y CAPACIDADES -->
+<section class="pag">
+  <div class="cab"><img class="a" src="assets/aviabue-logo.png" alt="AVIABUE"><img class="c" src="assets/cyber-mobile.png" alt="Cyber Mobile"></div>
+  <h2>Qué es Vera y qué puede hacer</h2>
+  <div class="fila-img">
+    <img src="assets/vera-respuesta-real.png" alt="Respuesta real de Vera en WhatsApp">
+    <div>
+      <p>Vera es un agente de inteligencia artificial especializado en estafas digitales, desarrollado en Argentina por Cyber Mobile. La persona le manda lo que le genera dudas y Vera responde con un <b>semáforo</b> y una recomendación concreta.</p>
+      <p><span class="sem" style="background:var(--bad)"></span><b>Rojo:</b> es una estafa o es peligroso. <span class="sem" style="background:var(--warn)"></span><b>Amarillo:</b> hay señales de riesgo. <span class="sem" style="background:var(--ok)"></span><b>Verde:</b> no se encontraron señales de riesgo.</p>
+      <h3>Qué analiza</h3>
+      <ul>
+        <li>Links y sitios web</li>
+        <li>CBU, CVU y alias</li>
+        <li>Números de teléfono y mails</li>
+        <li>Capturas de pantalla, mensajes y conversaciones</li>
+        <li>Archivos (incluidos PDF y APK), perfiles y audios (en WhatsApp)</li>
+      </ul>
+      <h3>Cómo lo hace</h3>
+      <p>Combina inteligencia artificial con servicios especializados de seguridad: VirusTotal, el resolvedor de ciberseguridad de Cloudflare y PhishStats para los links, además de la base de casos del Observatorio de Fraude Digital de Cyber Mobile.</p>
+      <p class="peq">Captura real de una consulta a Vera por WhatsApp (datos de terceros tapados).</p>
+    </div>
+  </div>
+  <h3 style="margin-top:6mm">Canales</h3>
+  <table>
+    <tr><th>Canal</th><th>Cómo se usa</th></tr>
+    <tr><td><b>WhatsApp</b></td><td>+54 9 11 7059-8505. Se reenvía lo dudoso y Vera responde en el mismo chat. Sobre la API oficial de WhatsApp (Meta).</td></tr>
+    <tr><td><b>Web</b></td><td>cybermobile.com.ar/agente. Sin registrarse y sin instalar nada.</td></tr>
+    <tr><td><b>Extensión de Chrome</b></td><td>“Vera Antiestafas”, para verificar páginas y links desde la computadora.</td></tr>
+  </table>
+  <div class="caja cm"><b>Alcance:</b> Vera es una ayuda para decidir, no una garantía: puede equivocarse, no reemplaza el criterio de la persona ni la verificación con la entidad real, y no es asesoramiento legal ni financiero. Por eso cada respuesta explica el porqué y qué hacer.</div>
+  <div class="pie"><span>Vera para AVIABUE · Propuesta 09/12/2026</span><span>3</span></div>
+</section>
+
+<!-- 4. CÓMO FUNCIONA PARA LOS SOCIOS + INFORMES -->
+<section class="pag">
+  <div class="cab"><img class="a" src="assets/aviabue-logo.png" alt="AVIABUE"><img class="c" src="assets/cyber-mobile.png" alt="Cyber Mobile"></div>
+  <h2>Cómo funcionaría para AVIABUE y sus socios</h2>
+  <ol class="pasos">
+    <li><b>Acuerdo y configuración (semana 1).</b> Se firma el acuerdo de confidencialidad y de tratamiento de datos. Cyber Mobile crea el acceso propio de AVIABUE (link, QR y código de entidad). <b>AVIABUE no entrega lista de socios ni datos personales.</b></li>
+    <li><b>Comunicación a los socios (semana 1 y 2).</b> AVIABUE difunde el beneficio por los canales que ya usa (mail, WhatsApp, “Mi Aviabue”, redes). Cyber Mobile prepara el texto, el QR y una guía de uso de una página.</li>
+    <li><b>Uso (desde la semana 2).</b> Cada socio escribe a Vera o usa la web y verifica en el momento. No necesita cuenta ni capacitación previa.</li>
+    <li><b>Informe y seguimiento.</b> Informe semanal durante la implementación y mensual en el convenio, y reunión de cierre con resultados y ajustes.</li>
+  </ol>
+
+  <h3>Qué recibe AVIABUE</h3>
+  <table>
+    <tr><th>Entregable</th><th>Contenido</th><th>Frecuencia</th></tr>
+    <tr><td><b>Informe de uso (agregado y anónimo)</b></td><td>Cantidad de consultas, semáforo (rojo, amarillo, verde) y tipos de modalidad. Nunca el contenido de los mensajes ni quién consultó; no se informa ningún grupo de menos de 5 consultas.</td><td>Semanal en la implementación; mensual en el convenio</td></tr>
+    <tr><td><b>Informe de amenazas del rubro</b></td><td>Modalidades que circulan contra agencias y pasajeros, con ejemplos reales (datos tapados) y fuente pública.</td><td>Mensual</td></tr>
+    <tr><td><b>Alertas a socios</b></td><td>Aviso breve y reenviable cuando se detecta una campaña que apunta a agencias.</td><td>Cuando corresponda</td></tr>
+    <tr><td><b>Material de comunicación</b></td><td>Textos, QR y guía de una página para difundir el beneficio.</td><td>Al inicio</td></tr>
+    <tr><td><b>Taller de concientización</b></td><td>“Estafas en turismo y cómo verificar”, 60 a 90 minutos, con Vera en vivo.</td><td>A pedido (ver condiciones)</td></tr>
+  </table>
+  <h3>Qué NO hace Vera ni Cyber Mobile en este convenio</h3>
+  <ul>
+    <li>No accede a los sistemas, cuentas ni bases de datos de AVIABUE ni de sus socios.</li>
+    <li>No publica ni menciona a ninguna agencia ni persona. Los casos se muestran anonimizados.</li>
+    <li>No menciona a AVIABUE como cliente sin su autorización por escrito.</li>
+  </ul>
+  <div class="pie"><span>Vera para AVIABUE · Propuesta 09/12/2026</span><span>4</span></div>
+</section>
+
+<!-- 5. COSTOS -->
+<section class="pag">
+  <div class="cab"><img class="a" src="assets/aviabue-logo.png" alt="AVIABUE"><img class="c" src="assets/cyber-mobile.png" alt="Cyber Mobile"></div>
+  <h2>Propuesta económica</h2>
+  <p>Un solo contrato con AVIABUE. El socio usa Vera sin pagar. El valor depende de la cantidad de personas habilitadas (cupos) y se mantiene fijo, sin importar cuántas consultas haga cada una.</p>
+  <table>
+    <tr><th>Cupos (personas habilitadas)</th><th class="n">Por persona / mes</th><th class="n">Mensual</th><th class="n">Anual, pago adelantado (12% menos)</th></tr>
+    <tr><td><b>50</b></td><td class="n">$4.000</td><td class="n"><b>$200.000</b></td><td class="n">$2.112.000</td></tr>
+    <tr><td><b>100</b></td><td class="n">$3.500</td><td class="n"><b>$350.000</b></td><td class="n">$3.696.000</td></tr>
+    <tr><td><b>150</b></td><td class="n">$3.300</td><td class="n"><b>$495.000</b></td><td class="n">$5.227.200</td></tr>
+    <tr><td><b>200</b></td><td class="n">$3.100</td><td class="n"><b>$620.000</b></td><td class="n">$6.547.200</td></tr>
+    <tr><td><b>250</b></td><td class="n">$3.000</td><td class="n"><b>$750.000</b></td><td class="n">$7.920.000</td></tr>
+  </table>
+  <p class="peq">Para más de 250 cupos se presupuesta a medida. A modo de referencia, el plan individual de Vera cuesta $5.000 por persona por mes; el convenio equivale a un descuento del 20% al 40% según el tramo.</p>
+
+  <h3>Etapa de implementación y prueba (30 días) a mitad de precio</h3>
+  <table>
+    <tr><th>Cupos</th><th class="n">30 días de implementación (50% del mensual)</th></tr>
+    <tr><td>50</td><td class="n">$100.000</td></tr>
+    <tr><td>100</td><td class="n">$175.000</td></tr>
+    <tr><td>150</td><td class="n">$247.500</td></tr>
+    <tr><td>200</td><td class="n">$310.000</td></tr>
+    <tr><td>250</td><td class="n">$375.000</td></tr>
+  </table>
+  <ul>
+    <li>Incluye configuración, material de comunicación, soporte y un informe semanal.</li>
+    <li><b>Sin permanencia:</b> al cabo de los 30 días, AVIABUE decide si continúa con el convenio. Si continúa, el importe abonado se descuenta de la primera cuota.</li>
+    <li>Reunión de cierre con resultados reales antes de decidir.</li>
+  </ul>
+
+  <h3>Condiciones del convenio</h3>
+  <ul>
+    <li>Contrato mínimo de 3 meses desde el inicio del convenio; facturación mensual (o anual adelantada con 12% menos), por transferencia.</li>
+    <li>Ajuste trimestral por inflación, con índice a acordar. Se puede cambiar de tramo con aviso de 30 días.</li>
+    <li>Taller de concientización: $250.000 por taller de 90 minutos; <b>uno incluido</b> en el primer trimestre desde 100 cupos.</li>
+    <li>Revisión de seguridad del portal “Mi Aviabue” (opcional): se cotiza aparte tras una reunión técnica.</li>
+    <li>Valores en pesos argentinos; impuestos según corresponda a la facturación.</li>
+  </ul>
+  <div class="pie"><span>Vera para AVIABUE · Propuesta 09/12/2026</span><span>5</span></div>
+</section>
+
+<!-- 6. DISPONIBILIDAD Y SERVICIO -->
+<section class="pag">
+  <div class="cab"><img class="a" src="assets/aviabue-logo.png" alt="AVIABUE"><img class="c" src="assets/cyber-mobile.png" alt="Cyber Mobile"></div>
+  <h2>Disponibilidad y nivel de servicio</h2>
+  <p>Preferimos prometer solo lo que podemos medir y cumplir. El servicio se compromete en dos etapas:</p>
+  <h3>Etapa 1: objetivos de servicio (implementación y primeros 90 días)</h3>
+  <table>
+    <tr><th>Concepto</th><th>Objetivo</th></tr>
+    <tr><td><b>Disponibilidad mensual</b> de Vera (web y WhatsApp)</td><td>99% (hasta unas 7 horas de interrupción por mes)</td></tr>
+    <tr><td><b>Tiempo de respuesta</b></td><td>90% de las consultas respondidas en menos de 60 segundos</td></tr>
+    <tr><td><b>Soporte</b></td><td>Lunes a viernes de 9 a 18, con respuesta en 1 día hábil (info@cybermobile.com.ar)</td></tr>
+    <tr><td><b>Incidente crítico</b> (Vera fuera de servicio)</td><td>Reconocimiento en 4 horas hábiles; solución o alternativa (uso por la web) en 1 día hábil</td></tr>
+    <tr><td><b>Mantenimiento</b></td><td>Aviso previo de 48 horas, fuera del horario comercial</td></tr>
+    <tr><td><b>Informes</b></td><td>Semanal en la implementación; mensual dentro de los 5 días hábiles del cierre</td></tr>
+  </table>
+  <p class="peq">Durante la etapa 1 informamos la disponibilidad real medida, sin penalidades económicas.</p>
+  <h3>Etapa 2: acuerdo de nivel de servicio con créditos (desde el día 91)</h3>
+  <table>
+    <tr><th>Disponibilidad del mes</th><th class="n">Crédito sobre la cuota del mes</th></tr>
+    <tr><td>99,0% o más</td><td class="n">Sin crédito</td></tr>
+    <tr><td>97,0% a menos de 99,0%</td><td class="n">10%</td></tr>
+    <tr><td>Menos de 97,0%</td><td class="n">25% (tope)</td></tr>
+  </table>
+  <p>La etapa 2 se activa una vez medidos 30 días de disponibilidad y completada la prueba de carga y de continuidad que se informa a AVIABUE. Pedido de crédito dentro de los 15 días del cierre del mes.</p>
+  <h3>Qué no está incluido en el cálculo</h3>
+  <p class="peq">Fallas de terceros de los que depende el servicio (WhatsApp/Meta, proveedores de nube, de inteligencia artificial y de análisis de seguridad), fuerza mayor, mantenimiento avisado, uso fuera del tramo contratado y bloqueos del canal de WhatsApp ajenos a Cyber Mobile. Ante una caída de WhatsApp, Vera sigue disponible por la web.</p>
+  <h3>Capacidad</h3>
+  <p>El volumen previsto para los tramos de esta propuesta (hasta 250 personas, del orden de unas pocas consultas por persona activa por mes) es bajo en relación con la infraestructura. Antes de pasar a la etapa 2 se realiza una prueba de carga en un entorno aislado y se comparte el resultado con AVIABUE.</p>
+  <div class="pie"><span>Vera para AVIABUE · Propuesta 09/12/2026</span><span>6</span></div>
+</section>
+
+<!-- 7. SEGURIDAD, CONFIDENCIALIDAD, INTEGRIDAD -->
+<section class="pag">
+  <div class="cab"><img class="a" src="assets/aviabue-logo.png" alt="AVIABUE"><img class="c" src="assets/cyber-mobile.png" alt="Cyber Mobile"></div>
+  <h2>Seguridad de la información: confidencialidad, integridad y disponibilidad</h2>
+  <div class="grid3">
+    <div class="card"><b class="t">Confidencialidad</b><p>Los socios envían solo lo que quieren verificar. Vera no pide ni recopila contraseñas, claves bancarias ni códigos. AVIABUE nunca ve el contenido de las consultas ni quién las hizo.</p></div>
+    <div class="card"><b class="t">Integridad</b><p>Las comunicaciones entre los componentes del servicio viajan firmadas y cifradas. Cada cambio de software pasa controles de seguridad automáticos antes de publicarse. Los informes salen de datos agregados, sin edición manual de los resultados.</p></div>
+    <div class="card"><b class="t">Disponibilidad</b><p>Monitoreo automático del sitio, de Vera y de WhatsApp con aviso ante caídas, objetivos de servicio por escrito (página anterior) y la web como alternativa si WhatsApp no responde.</p></div>
+  </div>
+
+  <h3>Datos personales</h3>
+  <ul>
+    <li><b>Conservación máxima de 30 días</b> de los datos técnicos y de análisis; luego se eliminan o se anonimizan de forma irreversible (Política de Privacidad vigente: cybermobile.com.ar/privacidad.html). Antes del inicio se verifica y documenta el borrado.</li>
+    <li>Toda comunicación con los servidores viaja cifrada (HTTPS). Los registros técnicos no incluyen el dato que se verificó.</li>
+    <li>No se comercializan ni ceden datos a terceros con fines publicitarios. Para analizar un dato se consulta a servicios especializados de seguridad, enviando solo lo necesario.</li>
+    <li>Ley 25.326 de Protección de los Datos Personales: derechos de acceso, rectificación y supresión por info@cybermobile.com.ar. Responsable del tratamiento: Aguilar Norberto German (Cyber Mobile), CUIT 20-37474372-5.</li>
+    <li><b>AVIABUE no entrega lista de socios ni datos personales:</b> el acceso se activa con un código de entidad. Así AVIABUE no queda como titular ni encargada de datos personales de sus socios.</li>
+  </ul>
+  <h3>Compromisos para AVIABUE</h3>
+  <table>
+    <tr><th>Tema</th><th>Compromiso</th></tr>
+    <tr><td><b>Acuerdo de confidencialidad</b></td><td>Mutuo, de 2 años, firmado antes de compartir información no pública.</td></tr>
+    <tr><td><b>Acuerdo de tratamiento de datos</b></td><td>Una página con las reglas de esta sección, firmado antes de empezar.</td></tr>
+    <tr><td><b>Información de AVIABUE</b></td><td>Cantidad y composición de socios, cuotas y reuniones no se publican ni se usan en redes ni en el Observatorio.</td></tr>
+    <tr><td><b>Informes</b></td><td>Solo datos agregados y anónimos; ningún grupo de menos de 5 consultas.</td></tr>
+    <tr><td><b>Aviso de incidente</b></td><td>Si un incidente de seguridad afecta datos, aviso a AVIABUE dentro de las 72 horas desde que se detecta.</td></tr>
+    <tr><td><b>Fin del convenio</b></td><td>Eliminación de datos asociados a pedido de AVIABUE, con constancia.</td></tr>
+    <tr><td><b>Marca</b></td><td>No se menciona a AVIABUE como cliente ni se usa su logo sin autorización escrita.</td></tr>
+  </table>
+  <p class="peq">Servicios de terceros que participan del procesamiento: WhatsApp (Meta), servicios de inteligencia artificial, VirusTotal y Cloudflare (solo el dato a verificar) y proveedores de nube (Vercel y Railway). Se detallan en el acuerdo de tratamiento de datos.</p>
+  <div class="pie"><span>Vera para AVIABUE · Propuesta 09/12/2026</span><span>7</span></div>
+</section>
+
+<!-- 8. PRÓXIMOS PASOS + QUIÉNES SOMOS -->
+<section class="pag">
+  <div class="cab"><img class="a" src="assets/aviabue-logo.png" alt="AVIABUE"><img class="c" src="assets/cyber-mobile.png" alt="Cyber Mobile"></div>
+  <h2>Próximos pasos</h2>
+  <table>
+    <tr><th>Cuándo</th><th>Qué</th><th>Quién</th></tr>
+    <tr><td>Esta semana</td><td>Conversación para ajustar la propuesta y elegir el tramo de cupos</td><td>AVIABUE y Cyber Mobile</td></tr>
+    <tr><td>Semana 1</td><td>Firma de los acuerdos de confidencialidad y de tratamiento de datos; configuración del acceso de AVIABUE</td><td>Ambos</td></tr>
+    <tr><td>Semanas 1 y 2</td><td>Comunicación del beneficio a los socios con el material provisto</td><td>AVIABUE (con material de Cyber Mobile)</td></tr>
+    <tr><td>Semanas 2 a 4</td><td>Uso por los socios; informe semanal</td><td>Cyber Mobile</td></tr>
+    <tr><td>Día 30</td><td>Reunión de cierre: resultados, ajustes y decisión sobre el convenio</td><td>Ambos</td></tr>
+  </table>
+
+  <h3>Lo que necesitamos de AVIABUE para empezar</h3>
+  <ul>
+    <li>Tramo de cupos elegido y canales por los que comunicará a los socios.</li>
+    <li>Una persona de contacto para la implementación.</li>
+    <li>Confirmación del logo y los textos vigentes para el material de comunicación.</li>
+  </ul>
+
+  <h2 style="margin-top:5mm">Quiénes somos</h2>
+  <p><b>Cyber Mobile</b> es una empresa argentina de ciberseguridad, dirigida por el Mg. Germán Aguilar. Además de Vera, desarrolla el <b>Observatorio de Fraude Digital</b> (ranking mensual de estafas en Argentina, en cybermobile.com.ar/observatorio) y ofrece servicios profesionales: auditoría y asesoramiento en ciberseguridad, forensia digital, desarrollo web seguro y soluciones a medida.</p>
+  <div class="caja">
+    <b>Contacto</b><br>
+    Mg. Germán Aguilar · Cyber Mobile<br>
+    info@cybermobile.com.ar · WhatsApp +54 9 11 7059-8505 · www.cybermobile.com.ar
+  </div>
+  <p class="peq">Esta propuesta es confidencial y tiene validez de 30 días desde su fecha. Vera es una herramienta de ayuda para decidir; no garantiza la detección de todas las estafas. Los valores y condiciones pueden ajustarse de común acuerdo.</p>
+  <div class="pie"><span>Vera para AVIABUE · Propuesta 09/12/2026</span><span>8</span></div>
+</section>
+</body>
+</html>
