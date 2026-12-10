@@ -1,0 +1,72 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+@font-face{font-family:AN;src:url(../../../../tarjetas/fuentes/Anton-Regular.ttf)}
+@font-face{font-family:SG;font-weight:700;src:url(../../../../tarjetas/fuentes/SpaceGrotesk-Bold.ttf)}
+@font-face{font-family:JB;src:url(../../../../tarjetas/fuentes/JetBrainsMono-Medium.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:3240px;height:1920px;overflow:hidden;background:#0b0b0b}
+.f{position:absolute;top:0;width:1080px;height:1920px;overflow:hidden}
+.top{position:absolute;top:110px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;z-index:9}
+.top b{font-family:SG;font-size:28px;letter-spacing:.22em}.mono{font-family:JB;letter-spacing:.12em;font-size:25px}
+.an{font-family:AN;font-weight:400;text-transform:uppercase;line-height:1.0}
+.lab{position:absolute;font-family:JB;font-size:22px;letter-spacing:.06em;background:#0b0b0b;color:#f1ebdf;padding:9px 16px;z-index:9}
+.st{position:absolute;font-family:JB;font-size:27px;letter-spacing:.04em;background:#ff2d1f;color:#fff;padding:10px 18px;border-radius:6px;box-shadow:6px 6px 0 #0b0b0b;white-space:nowrap;z-index:9}
+#f1{left:0;background:#0b0b0b;color:#f1ebdf}
+#f1 .kick{position:absolute;left:70px;top:260px;font-family:JB;font-size:27px;letter-spacing:.12em;background:#19e66b;color:#0b0b0b;padding:10px 16px}
+#f1 h1{position:absolute;left:62px;top:360px;font-size:176px;line-height:.95}
+#f1 .sello{position:absolute;left:70px;top:1180px;background:#ffd400;color:#0b0b0b;padding:24px 36px 16px;transform:rotate(-3deg);box-shadow:12px 12px 0 #ff2d1f}
+#f1 .sello .an{font-size:104px;line-height:1}
+#f1 .q{position:absolute;left:70px;top:1560px;font-family:SG;font-size:46px;line-height:1.2;color:#f1ebdf;width:930px}
+#f1 .q span{color:#ff2d1f}
+#f1 .pie{position:absolute;left:70px;bottom:70px;font-family:JB;font-size:22px;letter-spacing:.06em;color:#9a9388}
+#f2{left:1080px;background:#f1ebdf;color:#0b0b0b}
+#f2 h1{position:absolute;left:62px;top:170px;font-size:96px;z-index:5;line-height:1.04}
+#f2 h1 .k{display:inline-block;background:#ffd400;padding:0 14px;transform:rotate(-2deg)}
+#ph{position:absolute;left:0;top:0;transform-origin:0 0}
+#scr{position:absolute;overflow:hidden;background:#0b141a;z-index:3}
+#scr img{width:100%;display:block}
+#cam{position:absolute;width:24px;height:24px;border-radius:50%;background:#050505;z-index:4}
+#glare{position:absolute;z-index:4;pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.14) 0,rgba(255,255,255,0) 24%)}
+#f3{left:2160px;background:#ff2d1f;color:#f1ebdf}
+#f3 .sello{position:absolute;left:62px;top:200px;font-size:230px;line-height:.9;color:#f1ebdf;transform:rotate(-4deg)}
+#f3 .card{position:absolute;left:130px;top:700px;width:820px;border-radius:26px;box-shadow:18px 18px 0 #0b0b0b;transform:rotate(2deg)}
+#f3 .cierre{position:absolute;left:0;right:0;top:1560px;background:#0b0b0b;color:#f1ebdf;padding:46px 70px 52px}
+#f3 .cierre .an{font-size:74px;line-height:1.04}
+#f3 .cierre .an span{color:#ffd400}
+#f3 .url{font-family:JB;font-size:30px;color:#19e66b;margin-top:18px}
+</style></head><body>
+<section class="f" id="f1">
+ <div class="top"><b>CYBER MOBILE</b><span class="mono" style="color:#ffd400">CUADRO 1 · 0 – 7 s</span></div>
+ <div class="kick">NOTICIA · 08/12</div>
+ <h1 class="an">WHATSAPP<br>LANZÓ SU<br>DETECTOR<br>DE ESTAFAS.</h1>
+ <div class="sello"><div class="an">EN ESPAÑOL<br>LLEGA EN 2027.</div></div>
+ <div class="q">Mientras tanto, <span>este mensaje ya circula.</span></div>
+ <div class="pie">FUENTES: INFOBAE · TN · IPROFESIONAL (08/12/2026)</div>
+</section>
+<section class="f" id="f2">
+ <div class="top"><b>CYBER MOBILE</b><span class="mono">CUADRO 2 · 8 – 23 s</span></div>
+ <h1 class="an">“¿Es real?”<br><span class="k">Se lo mandé a Vera.</span></h1>
+ <canvas id="ph"></canvas>
+ <div id="scr"><img src="chat-real-sin-verde.png"></div>
+ <div id="cam"></div><div id="glare"></div>
+ <span class="st" style="left:610px;top:640px;transform:rotate(4deg)">CUENTA “VERIFICADA” FALSA</span>
+ <span class="st" style="left:560px;top:1700px;transform:rotate(-3deg);background:#0b0b0b;box-shadow:6px 6px 0 #ff2d1f">🔴 RIESGO ALTO</span>
+ <span class="lab" style="left:70px;top:1840px">CHAT REAL CON VERA · 10/12 · NOMBRE DE LA VÍCTIMA TAPADO</span>
+</section>
+<section class="f" id="f3">
+ <div class="top"><b>CYBER MOBILE</b><span class="mono">CUADRO 3 · 24 – 30 s</span></div>
+ <div class="sello an">ES<br>ESTAFA.</div>
+ <img class="card" src="tarjeta-real.png">
+ <div class="cierre"><div class="an">NO ESPERES A 2027.<br><span>PREGUNTALE A VERA.</span></div><div class="url">cybermobile.com.ar/agente</div></div>
+</section>
+<script>
+const im=new Image(); im.onload=()=>{
+ const c=document.getElementById('ph'); c.width=im.width; c.height=im.height; const x=c.getContext('2d'); x.drawImage(im,0,0);
+ const d=x.getImageData(0,0,c.width,c.height), p=d.data; let x0=1e9,y0=1e9,x1=0,y1=0;
+ for(let j=0;j<c.height;j++)for(let i=0;i<c.width;i++){const k=(j*c.width+i)*4; if(p[k+1]>110&&p[k+1]>p[k]*1.35&&p[k+1]>p[k+2]*1.35){ if(i<x0)x0=i;if(i>x1)x1=i;if(j<y0)y0=j;if(j>y1)y1=j; p[k]=6;p[k+1]=6;p[k+2]=8; } }
+ x.putImageData(d,0,0);
+ x0-=3;y0-=3;x1+=3;y1+=3; const TW=700, sc=TW/(x1-x0), TL=190, TT=520; c.style.transform=`translate(${TL-x0*sc}px,${TT-y0*sc}px) scale(${sc})`;
+ const s=document.getElementById('scr'), H=(y1-y0)*sc; for(const el of [s,document.getElementById('glare')]){el.style.left=TL+'px'; el.style.top=TT+'px'; el.style.width=TW+'px'; el.style.height=H+'px'; el.style.borderRadius=(TW*.085)+'px';}
+ const cm=document.getElementById('cam'); cm.style.left=(TL+TW/2-12)+'px'; cm.style.top=(TT+20)+'px';
+ setTimeout(()=>document.documentElement.setAttribute('data-listo','1'),400);
+}; im.src='mano.jpg';
+</script></body></html>
