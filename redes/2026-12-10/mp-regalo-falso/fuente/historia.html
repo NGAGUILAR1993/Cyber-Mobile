@@ -1,0 +1,90 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+@font-face{font-family:AN;src:url(../../../../tarjetas/fuentes/Anton-Regular.ttf)}
+@font-face{font-family:SG;font-weight:700;src:url(../../../../tarjetas/fuentes/SpaceGrotesk-Bold.ttf)}
+@font-face{font-family:SGR;src:url(../../../../tarjetas/fuentes/SpaceGrotesk-Regular.ttf)}
+@font-face{font-family:JB;src:url(../../../../tarjetas/fuentes/JetBrainsMono-Medium.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:3240px;height:1920px;overflow:hidden;background:#0b0b0b}
+.f{position:absolute;top:0;width:1080px;height:1920px;overflow:hidden}
+.an{font-family:AN;font-weight:400;text-transform:uppercase;line-height:1.0}
+.brand{position:absolute;top:250px;left:70px;font-family:SG;font-size:26px;letter-spacing:.22em}
+.lab{position:absolute;font-family:JB;font-size:21px;letter-spacing:.06em;background:#0b0b0b;color:#f1ebdf;padding:9px 14px;white-space:nowrap}
+.st{position:absolute;font-family:JB;font-size:27px;background:#ff2d1f;color:#fff;padding:10px 18px;border-radius:6px;box-shadow:6px 6px 0 #0b0b0b;white-space:nowrap}
+.msg{position:absolute;border-radius:28px;overflow:hidden;box-shadow:16px 16px 0 #0b0b0b;background:#fff}
+.msg img{display:block;width:100%}
+.num{position:absolute;width:76px;height:76px;border-radius:50%;background:#ff2d1f;color:#fff;font-family:AN;font-size:50px;line-height:76px;text-align:center;box-shadow:5px 5px 0 #0b0b0b}
+
+/* 1: la pregunta */
+#h1{left:0;background:#f1ebdf;color:#0b0b0b}
+#h1 .t{position:absolute;left:62px;top:300px;font-size:118px;line-height:1.0}
+#h1 .t .k{display:inline-block;background:#ffd400;padding:0 16px;transform:rotate(-2deg)}
+#h1 .msg{left:150px;top:600px;width:660px;transform:rotate(-2deg)}
+#h1 .hint{position:absolute;left:0;right:0;text-align:center;top:1540px;font-family:JB;font-size:28px;letter-spacing:.1em;color:#0b0b0b}
+
+/* 2: las trampas */
+#h2{left:1080px;background:#ffd400;color:#0b0b0b}
+#h2 .t{position:absolute;left:62px;top:300px;font-size:150px;line-height:.95}
+#h2 .t span{color:#ff2d1f}
+#h2 .sub{position:absolute;left:70px;top:460px;font-family:SG;font-size:40px}
+#h2 .msg{left:70px;top:560px;width:560px;transform:rotate(-1.5deg)}
+#h2 .legend{position:absolute;left:660px;top:600px;width:360px}
+#h2 .it{margin-bottom:30px}
+#h2 .it .n{display:inline-block;width:58px;height:58px;border-radius:50%;background:#ff2d1f;color:#fff;font-family:AN;font-size:38px;line-height:58px;text-align:center;margin-bottom:10px}
+#h2 .it .an{font-size:50px;line-height:1.02}
+#h2 .it p{font-family:SGR;font-size:28px;line-height:1.25;margin-top:8px}
+#h2 .pie{position:absolute;left:70px;right:70px;top:1460px;background:#0b0b0b;color:#f1ebdf;padding:30px 36px;font-family:SG;font-size:36px;line-height:1.25}
+#h2 .pie b{color:#ffd400}
+
+/* 3: Vera */
+#h3{left:2160px;background:#0b0b0b;color:#f1ebdf}
+#h3 .t{position:absolute;left:62px;top:300px;font-size:110px;line-height:1.02}
+#h3 .t .k{display:inline-block;background:#19e66b;color:#0b0b0b;padding:0 16px;transform:rotate(-2deg)}
+#h3 .vr{position:absolute;left:80px;top:560px;width:920px;border-radius:24px;overflow:hidden;box-shadow:16px 16px 0 #ff2d1f}
+#h3 .vr img{display:block;width:100%}
+#h3 .cierre{position:absolute;left:0;right:0;top:1340px;background:#ff2d1f;color:#f1ebdf;padding:40px 70px 44px}
+#h3 .cierre .an{font-size:84px;line-height:1.05}
+#h3 .cierre .an span{color:#0b0b0b}
+#h3 .url{font-family:JB;font-size:34px;color:#0b0b0b;background:#f1ebdf;display:inline-block;padding:8px 14px;margin-top:20px}
+</style></head><body>
+
+<section class="f" id="h1">
+ <div class="brand">CYBER MOBILE</div>
+ <span class="lab" style="right:70px;top:244px">MENSAJE REAL DIFUNDIDO EN REDES</span>
+ <h1 class="an t">TIENE TILDE AZUL.<br><span class="k">¿LE DARÍAS CLICK?</span></h1>
+ <div class="msg"><img src="mensaje-real.png"></div>
+ <div class="hint">VOTÁ ACÁ ↓ · NOMBRE TAPADO</div>
+</section>
+
+<section class="f" id="h2">
+ <div class="brand">CYBER MOBILE</div>
+ <h1 class="an t">NO. <span>ES ESTAFA.</span></h1>
+ <div class="sub">3 trampas en un solo mensaje:</div>
+ <div class="msg"><img src="mensaje-real.png">
+  <svg viewBox="0 0 1080 1435" style="position:absolute;inset:0;width:100%;height:100%" fill="none" stroke-linecap="round">
+   <path d="M540,190 C820,184 990,250 975,330 C960,410 760,420 540,418 C300,416 110,392 108,318 C106,238 300,190 560,198" stroke="#ff2d1f" stroke-width="12"/>
+   <rect x="240" y="846" width="345" height="54" fill="#ffd400" style="mix-blend-mode:multiply" opacity=".9"/>
+   <rect x="62" y="1236" width="356" height="54" fill="#ffd400" style="mix-blend-mode:multiply" opacity=".9"/>
+   <path d="M250,1400 C380,1394 520,1398 660,1392" stroke="#ff2d1f" stroke-width="10"/>
+  </svg>
+ </div>
+ <div class="num" style="left:40px;top:540px">1</div>
+ <div class="num" style="left:22px;top:960px">2</div>
+ <div class="num" style="left:22px;top:1165px">3</div>
+ <div class="legend">
+  <div class="it"><span class="n">1</span><div class="an">CARA DE<br>MERCADO PAGO</div><p>Logo y tilde azul para que no dudes.</p></div>
+  <div class="it"><span class="n">2</span><div class="an">PLATA DE<br>REGALO</div><p>$5.000 por nada. Ese es el anzuelo.</p></div>
+  <div class="it"><span class="n">3</span><div class="an">APURO</div><p>“Válido solo por hoy” y un botón para tocar sin pensar.</p></div>
+ </div>
+ <div class="pie">Una tilde azul en un chat no te garantiza nada. <b>Si te apuran con un regalo, frená.</b></div>
+</section>
+
+<section class="f" id="h3">
+ <div class="brand">CYBER MOBILE</div>
+ <span class="lab" style="right:70px;top:244px;background:#f1ebdf;color:#0b0b0b">CHAT REAL CON VERA · 10/12</span>
+ <h1 class="an t">SE LO MANDÉ A VERA.<br><span class="k">ESTO CONTESTÓ:</span></h1>
+ <div class="vr"><img src="vera-resp.png"></div>
+ <div class="cierre"><div class="an">¿TE LLEGÓ ALGO ASÍ?<br><span>PREGUNTALE A VERA.</span></div><div class="url">cybermobile.com.ar/agente</div></div>
+ <div style="position:absolute;left:0;right:0;top:1700px;text-align:center;font-family:JB;font-size:26px;letter-spacing:.1em;color:#9a9388">ANTES DE TOCAR CUALQUIER BOTÓN</div>
+</section>
+<script>document.fonts.ready.then(()=>document.documentElement.setAttribute('data-listo','1'))</script>
+</body></html>
