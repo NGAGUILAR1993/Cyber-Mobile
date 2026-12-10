@@ -1,7 +1,7 @@
 {
   "meta": {
     "mes": "diciembre de 2026",
-    "actualizado": "2026-12-09T15:00:43.808Z",
+    "actualizado": "2026-12-10T01:00:18.085Z",
     "version_schema": 3,
     "generado_por": "n8n"
   },
@@ -71,7 +71,7 @@
       "nombre": "QR fraudulento en pagos",
       "canal": "REDES",
       "act": 84,
-      "delta": -2,
+      "delta": 0,
       "riesgo": "medio",
       "emergente": true,
       "como": "Los ciberdelincuentes utilizan códigos QR maliciosos impresos o digitales para redirigir a las víctimas a sitios web falsos que imitan plataformas legítimas. Al escanearlos, los usuarios ingresan credenciales o datos personales creyendo que acceden a un servicio real, permitiendo el robo de información.",
@@ -129,12 +129,12 @@
       "key": "suplantacion_banco@intl",
       "nombre": "Suplantacion de banco por telefono",
       "canal": "TELEFONO",
-      "act": 84,
-      "delta": -1,
+      "act": 85,
+      "delta": 1,
       "riesgo": "alto",
       "emergente": false,
-      "como": "Los estafadores llaman a las víctimas haciéndose pasar por el departamento antifraude de su banco. Les advierten sobre operaciones fraudulentas supuestamente detectadas en sus cuentas y, mediante engaños y manipulación, logran que revelen claves o autoricen transferencias para despojarles de su dinero.",
-      "detectar": "Llamadas inesperadas de supuestos empleados de seguridad bancaria alertando sobre urgencias y solicitando claves, datos personales o autorizaciones de transferencias.",
+      "como": "Los estafadores llaman a las víctimas haciéndose pasar por el departamento antifraude de su banco. Les advierten sobre operaciones fraudulentas supuestamente detectadas en sus cuentas para generar pánico, y bajo ese engaño logran que revelen datos sensibles o autoricen transferencias para desvalijarles.",
+      "detectar": "Llamadas inesperadas de supuestos empleados bancarios que alertan sobre urgencias de seguridad y presionan para obtener claves o transferir fondos.",
       "fuente": "El Sol de México (España)",
       "origen": "España",
       "pais": "España",
@@ -303,6 +303,57 @@
     },
     {
       "pos": 6,
+      "key": "romance_scam@intl",
+      "nombre": "Perfil romantico falso",
+      "canal": "REDES",
+      "act": 86,
+      "delta": 0,
+      "riesgo": "alto",
+      "emergente": false,
+      "como": "Los estafadores crearon perfiles falsos haciéndose pasar por allegados o parejas de famosos, en este caso la supuesta novia de un integrante de la banda BTS. Manipularon emocionalmente a la víctima durante meses mediante charlas virtuales hasta convencerla de transferir elevadas sumas de dinero bajo distintos pretextos.",
+      "detectar": "Contactos online de supuestas celebridades o personas muy famosas que demandan transferencias de dinero, inversiones o ayuda financiera sin haberse conocido personalmente.",
+      "fuente": "El Vocero de Puerto Rico (Corea del Sur)",
+      "origen": "Corea del Sur",
+      "pais": "Corea del Sur",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRmFxbFV0Ql95S2pQWDlXNk1PSnFjUkh3SWpPSU15WkliMl9jOEZTSWt3TXZLcklQeHBJY2FKcXNwNmEta05rb0phRWFoYjJub3gyR0k5akI2OTFfa1d0MlhWQk1BLTVwSXZNcG5BWFhuc2pQLWVNSlIzWHRSNXF2MWRuNTZSeWc4LUFVbUNIaHFYSG9uTGtucENFMDVmZlUwbzRYWTRCd0hwaF9aNGRDbmhhWWV5MTIyekNyZVRkdVJ5SHRjTUU3LWlFVWllektTRkRrYUo5WGpmOGV2M0N6Wl84R1VjcUItd2pOWFVXTGZ6NXR4WlJ5dWtJRU5lMDFIRnhFR9IBigJBVV95cUxPcFJBOW91VWV4akxhQTg3enozQU03a0pyX2ZnWF8wYzY2ZWY4NG9vN0RtT2taRnA4RF80bFJiaWhsVmlkQ05YblZKZlkxN09xZS1LWC1BWm5TQU4wanBBT0NKQVRLQ0tXN3VqWG80NU93Vzd5UUJnc0h4TTlCSHk4ZDVxU1pLMHZaVzJaOU1kQzRTWE1XVmdnWGJYcXFocVpuSWN1RHVfeUMzT295dk9zdy1jQnVHd2JfQU01Rkd4TkM2OTlIT3ZwS3FtOTI3Ymk0cWd0ZzNKNk9mc2FWRkxWbDE4TmdOd09Xc3ppdUcwNEpjQm9xVVpSSkdheXh0dm9SSFRFNm9RNmw0dw?oc=5",
+      "evidencias": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRmFxbFV0Ql95S2pQWDlXNk1PSnFjUkh3SWpPSU15WkliMl9jOEZTSWt3TXZLcklQeHBJY2FKcXNwNmEta05rb0phRWFoYjJub3gyR0k5akI2OTFfa1d0MlhWQk1BLTVwSXZNcG5BWFhuc2pQLWVNSlIzWHRSNXF2MWRuNTZSeWc4LUFVbUNIaHFYSG9uTGtucENFMDVmZlUwbzRYWTRCd0hwaF9aNGRDbmhhWWV5MTIyekNyZVRkdVJ5SHRjTUU3LWlFVWllektTRkRrYUo5WGpmOGV2M0N6Wl84R1VjcUItd2pOWFVXTGZ6NXR4WlJ5dWtJRU5lMDFIRnhFR9IBigJBVV95cUxPcFJBOW91VWV4akxhQTg3enozQU03a0pyX2ZnWF8wYzY2ZWY4NG9vN0RtT2taRnA4RF80bFJiaWhsVmlkQ05YblZKZlkxN09xZS1LWC1BWm5TQU4wanBBT0NKQVRLQ0tXN3VqWG80NU93Vzd5UUJnc0h4TTlCSHk4ZDVxU1pLMHZaVzJaOU1kQzRTWE1XVmdnWGJYcXFocVpuSWN1RHVfeUMzT295dk9zdy1jQnVHd2JfQU01Rkd4TkM2OTlIT3ZwS3FtOTI3Ymk0cWd0ZzNKNk9mc2FWRkxWbDE4TmdOd09Xc3ppdUcwNEpjQm9xVVpSSkdheXh0dm9SSFRFNm9RNmw0dw?oc=5",
+          "medio": "El Vocero de Puerto Rico",
+          "pais": "Corea del Sur",
+          "titulo": "DACO alerta sobre nueva modalidad de estafa romántica mediante Telegram: Así opera el fraude - El Vocero de Puerto Rico",
+          "anillo": 1,
+          "fecha": "2026-12-08T15:00:31.207Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdnlqckUwb3FwcFpuTm95WnVZbUZGR0lsclpiRlVQWlN6WThzR3E5VkpyQmRka1BuYVJnR0FnUnZwUkxRanFadnhDeDQyWGVIRTdEX3psc2NiWHFPOWh4V05mN2lzcjdaXzEyUVRyWkwxcFFlcUtLeDVfb0xXSWJBTFlTYVNMTllnRHU1MW9aUFJQWEk2QTlwR09YME9WTmdCbk9NUHprS0ZPekhYa1dvcjZIUkRKYUsxbFR0elhJSFZieS1PMDBuYVQxQzdma1dNVlU1OXdBc9IB8gFBVV95cUxQU3JveVdZcmcxNGVTMUF4MEtaWC0wS1pENDVYMEN0SjdQd2wyN3ZVeXY0NVk4REd0RWFOWWpVLUJXLTllZ18waGpvd1ZuR2hLYUZjTHRjcnN0STN0OEw1NnVwcHlYdjJZamlfbVlJSTZsVW5kaUUtQ2t2eTROWnlzbDdxM2kyYTc4N2VPSS1uSjZ2OHh0bHdFMFRmUnIySXlxemNBbUJMTWxKWFBXcWFLV1NWUmN1djdST2VUekdsNEpPb0xIenFGNVV1bUZkQmZEVTB6S0JOSzVNUFFIMG5sSmNsZ2VuNlV5UjR6dDRFYXNXUQ?oc=5",
+          "medio": "Infobae",
+          "pais": "Corea del Sur",
+          "titulo": "Creyó que era la novia de Jimin de BTS y perdió más de 50.000 dólares en una estafa virtual - Infobae",
+          "anillo": 3,
+          "fecha": "2026-11-12T01:00:22.865Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdnlqckUwb3FwcFpuTm95WnVZbUZGR0lsclpiRlVQWlN6WThzR3E5VkpyQmRka1BuYVJnR0FnUnZwUkxRanFadnhDeDQyWGVIRTdEX3psc2NiWHFPOWh4V05mN2lzcjdaXzEyUVRyWkwxcFFlcUtLeDVfb0xXSWJBTFlTYVNMTllnRHU1MW9aUFJQWEk2QTlwR09YME9WTmdCbk9NUHprS0ZPekhYa1dvcjZIUkRKYUsxbFR0elhJSFZieS1PMDBuYVQxQzdma1dNVlU1OXdBcw?oc=5",
+          "medio": "Infobae",
+          "pais": "Corea del Sur",
+          "titulo": "Creyó que era la novia de Jimin de BTS y perdió más de 50.000 dólares en una estafa virtual - Infobae",
+          "anillo": 3,
+          "fecha": "2026-11-24T01:00:18.229Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGx0SmtfeUY4OFJYbUhzY0xMQzR4aVZoSFhuSUl1SnpGc1daTnJGQWVVOVE2WTlIUHEzTTlwZHNFRXVxSWZXR1UxYmw5cTVOSnZHRU1EZDNyN2JVV2IyVUZrcm51OFdfNWpXekJyM0M2cWlIbUtqR19TZ1ZzbHZzanRMVGJoVFR2a2VUNWg4MzlsdHhJak9vTDZnTlVrVnZ1WVVDb2p5MEk2dXYyMjNJMERMTU5DdnRBS0VqOXFoenFGeGswaWplQ1BwbHBrVWpfMUpFWA?oc=5",
+          "medio": "Récord",
+          "pais": "Corea del Sur",
+          "titulo": "¿Tu artista favorito quiere hablar contigo? Podrías ser víctima de una estafa digital - Récord",
+          "anillo": 3,
+          "fecha": "2026-11-25T15:00:19.337Z"
+        }
+      ],
+      "provincias": []
+    },
+    {
+      "pos": 7,
       "key": "marketplace_falso@intl",
       "nombre": "Vendedor falso en marketplace",
       "canal": "MARKETPLACE",
@@ -337,7 +388,7 @@
       "provincias": []
     },
     {
-      "pos": 7,
+      "pos": 8,
       "key": "deepfake_inversion@intl",
       "nombre": "Deepfake de inversion con figuras publicas",
       "canal": "TELEFONO",
@@ -364,64 +415,40 @@
       "provincias": []
     },
     {
-      "pos": 8,
-      "key": "romance_scam@intl",
-      "nombre": "Perfil romantico falso",
-      "canal": "REDES",
-      "act": 86,
-      "delta": 0,
+      "pos": 9,
+      "key": "falso_reintegro@intl",
+      "nombre": "Falso reintegro estatal",
+      "canal": "MAIL",
+      "act": 54,
+      "delta": 2,
       "riesgo": "alto",
       "emergente": false,
-      "como": "Los estafadores contactan a la víctima a través de plataformas digitales y ganan su confianza fingiendo interés amoroso. Luego de entablar una relación virtual, manipulan emocionalmente a la persona para convencerla de transferir dinero o criptomonedas bajo diversos pretextos falsos.",
-      "detectar": "Desconfiá de personas que conocés por internet, se muestran muy interesadas rápidamente y te piden dinero, tarjetas o inversiones sin haberse visto en persona.",
-      "fuente": "El Vocero de Puerto Rico (Puerto Rico)",
-      "origen": "Puerto Rico",
-      "pais": "Puerto Rico",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRmFxbFV0Ql95S2pQWDlXNk1PSnFjUkh3SWpPSU15WkliMl9jOEZTSWt3TXZLcklQeHBJY2FKcXNwNmEta05rb0phRWFoYjJub3gyR0k5akI2OTFfa1d0MlhWQk1BLTVwSXZNcG5BWFhuc2pQLWVNSlIzWHRSNXF2MWRuNTZSeWc4LUFVbUNIaHFYSG9uTGtucENFMDVmZlUwbzRYWTRCd0hwaF9aNGRDbmhhWWV5MTIyekNyZVRkdVJ5SHRjTUU3LWlFVWllektTRkRrYUo5WGpmOGV2M0N6Wl84R1VjcUItd2pOWFVXTGZ6NXR4WlJ5dWtJRU5lMDFIRnhFR9IBigJBVV95cUxPcFJBOW91VWV4akxhQTg3enozQU03a0pyX2ZnWF8wYzY2ZWY4NG9vN0RtT2taRnA4RF80bFJiaWhsVmlkQ05YblZKZlkxN09xZS1LWC1BWm5TQU4wanBBT0NKQVRLQ0tXN3VqWG80NU93Vzd5UUJnc0h4TTlCSHk4ZDVxU1pLMHZaVzJaOU1kQzRTWE1XVmdnWGJYcXFocVpuSWN1RHVfeUMzT295dk9zdy1jQnVHd2JfQU01Rkd4TkM2OTlIT3ZwS3FtOTI3Ymk0cWd0ZzNKNk9mc2FWRkxWbDE4TmdOd09Xc3ppdUcwNEpjQm9xVVpSSkdheXh0dm9SSFRFNm9RNmw0dw?oc=5",
+      "como": "Los estafadores envian correos electronicos masivos suplantando al Fondo Nacional de Salud (Fonasa), notificando a las victimas sobre supuestos excedentes de dinero disponibles para cobro. El mensaje incluye enlaces maliciosos que redirigen a sitios web falsos diseñados para robar datos bancarios y credenciales personales.",
+      "detectar": "Recibir notificaciones por correo sobre devoluciones de dinero inesperadas, con enlaces externos que piden ingresar credenciales bancarias o datos personales.",
+      "fuente": "El Cronista (Chile)",
+      "origen": "Chile",
+      "pais": "Chile",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3l2R1dGLS03VFBTa0ltQXJHWjVFRVRxYUd3VTRDVmE1VWN0SU0yS1oxYWo2ZWsyNTJESmtDRkVpX0xrRkhyb2tIbmVzWW5GcHlUTkpZMTNMb0xpZ0t3TlNKajJ3b0hNRWJYRUk5T2d1dm5rZ2xZVVZPSkJjTjFBZVozdVdGWlBZYkJDT0tYd0xFY2p5Y1JLaXlUbGNHek9Sa2JHMzY3Y1c5cWp1eGc5TnV6MW5iVUhSU0ZWMUtNeGkxTEM4NW9OQtIB4wFBVV95cUxNeFFINDUzVWthaHZacWotR0V4clM1TTdFVTVmQXI5WEFzYjFKaWNBR0NhVXY2Y3Y4NnZFanFNbTJqdzZyR01qWDlURy1TTE9ReHk5VjM4QUh0akN5TEsyemtZU1ZRaGEyd2dRdTVUSFJHeXZIa2RqcThrUTJvUTlNU0RsNDNzX3Y2dnQ0TkZMYUVJamF1V0p5LXJTTTJpLTdNS3Y3T0UzMEVPOUtMMFdYZm9BZlpXMVFwZWhfYVRKVmdLc01OUmJ1QVNxLUlVMnVVdWgwWFdHellOZnc2dWtlemU3Yw?oc=5",
       "evidencias": [
         {
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRmFxbFV0Ql95S2pQWDlXNk1PSnFjUkh3SWpPSU15WkliMl9jOEZTSWt3TXZLcklQeHBJY2FKcXNwNmEta05rb0phRWFoYjJub3gyR0k5akI2OTFfa1d0MlhWQk1BLTVwSXZNcG5BWFhuc2pQLWVNSlIzWHRSNXF2MWRuNTZSeWc4LUFVbUNIaHFYSG9uTGtucENFMDVmZlUwbzRYWTRCd0hwaF9aNGRDbmhhWWV5MTIyekNyZVRkdVJ5SHRjTUU3LWlFVWllektTRkRrYUo5WGpmOGV2M0N6Wl84R1VjcUItd2pOWFVXTGZ6NXR4WlJ5dWtJRU5lMDFIRnhFR9IBigJBVV95cUxPcFJBOW91VWV4akxhQTg3enozQU03a0pyX2ZnWF8wYzY2ZWY4NG9vN0RtT2taRnA4RF80bFJiaWhsVmlkQ05YblZKZlkxN09xZS1LWC1BWm5TQU4wanBBT0NKQVRLQ0tXN3VqWG80NU93Vzd5UUJnc0h4TTlCSHk4ZDVxU1pLMHZaVzJaOU1kQzRTWE1XVmdnWGJYcXFocVpuSWN1RHVfeUMzT295dk9zdy1jQnVHd2JfQU01Rkd4TkM2OTlIT3ZwS3FtOTI3Ymk0cWd0ZzNKNk9mc2FWRkxWbDE4TmdOd09Xc3ppdUcwNEpjQm9xVVpSSkdheXh0dm9SSFRFNm9RNmw0dw?oc=5",
-          "medio": "El Vocero de Puerto Rico",
-          "pais": "Puerto Rico",
-          "titulo": "DACO alerta sobre nueva modalidad de estafa romántica mediante Telegram: Así opera el fraude - El Vocero de Puerto Rico",
-          "anillo": 1,
-          "fecha": "2026-12-08T15:00:31.207Z"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdnlqckUwb3FwcFpuTm95WnVZbUZGR0lsclpiRlVQWlN6WThzR3E5VkpyQmRka1BuYVJnR0FnUnZwUkxRanFadnhDeDQyWGVIRTdEX3psc2NiWHFPOWh4V05mN2lzcjdaXzEyUVRyWkwxcFFlcUtLeDVfb0xXSWJBTFlTYVNMTllnRHU1MW9aUFJQWEk2QTlwR09YME9WTmdCbk9NUHprS0ZPekhYa1dvcjZIUkRKYUsxbFR0elhJSFZieS1PMDBuYVQxQzdma1dNVlU1OXdBc9IB8gFBVV95cUxQU3JveVdZcmcxNGVTMUF4MEtaWC0wS1pENDVYMEN0SjdQd2wyN3ZVeXY0NVk4REd0RWFOWWpVLUJXLTllZ18waGpvd1ZuR2hLYUZjTHRjcnN0STN0OEw1NnVwcHlYdjJZamlfbVlJSTZsVW5kaUUtQ2t2eTROWnlzbDdxM2kyYTc4N2VPSS1uSjZ2OHh0bHdFMFRmUnIySXlxemNBbUJMTWxKWFBXcWFLV1NWUmN1djdST2VUekdsNEpPb0xIenFGNVV1bUZkQmZEVTB6S0JOSzVNUFFIMG5sSmNsZ2VuNlV5UjR6dDRFYXNXUQ?oc=5",
-          "medio": "Infobae",
-          "pais": "Puerto Rico",
-          "titulo": "Creyó que era la novia de Jimin de BTS y perdió más de 50.000 dólares en una estafa virtual - Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3l2R1dGLS03VFBTa0ltQXJHWjVFRVRxYUd3VTRDVmE1VWN0SU0yS1oxYWo2ZWsyNTJESmtDRkVpX0xrRkhyb2tIbmVzWW5GcHlUTkpZMTNMb0xpZ0t3TlNKajJ3b0hNRWJYRUk5T2d1dm5rZ2xZVVZPSkJjTjFBZVozdVdGWlBZYkJDT0tYd0xFY2p5Y1JLaXlUbGNHek9Sa2JHMzY3Y1c5cWp1eGc5TnV6MW5iVUhSU0ZWMUtNeGkxTEM4NW9OQtIB4wFBVV95cUxNeFFINDUzVWthaHZacWotR0V4clM1TTdFVTVmQXI5WEFzYjFKaWNBR0NhVXY2Y3Y4NnZFanFNbTJqdzZyR01qWDlURy1TTE9ReHk5VjM4QUh0akN5TEsyemtZU1ZRaGEyd2dRdTVUSFJHeXZIa2RqcThrUTJvUTlNU0RsNDNzX3Y2dnQ0TkZMYUVJamF1V0p5LXJTTTJpLTdNS3Y3T0UzMEVPOUtMMFdYZm9BZlpXMVFwZWhfYVRKVmdLc01OUmJ1QVNxLUlVMnVVdWgwWFdHellOZnc2dWtlemU3Yw?oc=5",
+          "medio": "El Cronista",
+          "pais": "Chile",
+          "titulo": "Advierten por estafa con correo electrónico sobre supuestos excedentes del Fonasa - El Cronista",
           "anillo": 3,
-          "fecha": "2026-11-12T01:00:22.865Z"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdnlqckUwb3FwcFpuTm95WnVZbUZGR0lsclpiRlVQWlN6WThzR3E5VkpyQmRka1BuYVJnR0FnUnZwUkxRanFadnhDeDQyWGVIRTdEX3psc2NiWHFPOWh4V05mN2lzcjdaXzEyUVRyWkwxcFFlcUtLeDVfb0xXSWJBTFlTYVNMTllnRHU1MW9aUFJQWEk2QTlwR09YME9WTmdCbk9NUHprS0ZPekhYa1dvcjZIUkRKYUsxbFR0elhJSFZieS1PMDBuYVQxQzdma1dNVlU1OXdBcw?oc=5",
-          "medio": "Infobae",
-          "pais": "Puerto Rico",
-          "titulo": "Creyó que era la novia de Jimin de BTS y perdió más de 50.000 dólares en una estafa virtual - Infobae",
-          "anillo": 3,
-          "fecha": "2026-11-24T01:00:18.229Z"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGx0SmtfeUY4OFJYbUhzY0xMQzR4aVZoSFhuSUl1SnpGc1daTnJGQWVVOVE2WTlIUHEzTTlwZHNFRXVxSWZXR1UxYmw5cTVOSnZHRU1EZDNyN2JVV2IyVUZrcm51OFdfNWpXekJyM0M2cWlIbUtqR19TZ1ZzbHZzanRMVGJoVFR2a2VUNWg4MzlsdHhJak9vTDZnTlVrVnZ1WVVDb2p5MEk2dXYyMjNJMERMTU5DdnRBS0VqOXFoenFGeGswaWplQ1BwbHBrVWpfMUpFWA?oc=5",
-          "medio": "Récord",
-          "pais": "Puerto Rico",
-          "titulo": "¿Tu artista favorito quiere hablar contigo? Podrías ser víctima de una estafa digital - Récord",
-          "anillo": 3,
-          "fecha": "2026-11-25T15:00:19.337Z"
+          "fecha": "2026-12-04T15:00:18.045Z"
         }
       ],
       "provincias": []
     },
     {
-      "pos": 9,
+      "pos": 10,
       "key": "phishing_streaming@intl",
       "nombre": "Phishing de plataformas de streaming",
       "canal": "REDES",
       "act": 52,
       "delta": 0,
-      "riesgo": "medio",
+      "riesgo": "alto",
       "emergente": true,
       "como": "Los estafadores mandan correos, SMS o mensajes que simulan ser de plataformas de streaming y avisan que la suscripción se suspendió o que el pago falló. El link lleva a una página falsa que pide el usuario, la contraseña y los datos de la tarjeta.",
       "detectar": "Avisos urgentes de pago rechazado o cuenta suspendida, con links que no son del dominio oficial de la plataforma. Entrá siempre desde la app o escribiendo vos la dirección.",
@@ -440,55 +467,28 @@
         }
       ],
       "provincias": []
-    },
-    {
-      "pos": 10,
-      "key": "falso_reintegro@intl",
-      "nombre": "Falso reintegro estatal",
-      "canal": "MAIL",
-      "act": 52,
-      "delta": 1,
-      "riesgo": "alto",
-      "emergente": false,
-      "como": "Los estafadores envían correos electrónicos masivos haciéndose pasar por el Fondo Nacional de Salud (Fonasa), notificando a las víctimas sobre supuestos excedentes de dinero a cobrar. Para acceder a la devolución, incluyen un enlace falso que redirige a un sitio web fraudulento donde roban credenciales bancarias y datos personales.",
-      "detectar": "Recepción de correos sobre devoluciones de dinero de organismos de salud que incluyen enlaces externos para completar formularios con datos personales y bancarios.",
-      "fuente": "El Cronista (Chile)",
-      "origen": "Chile",
-      "pais": "Chile",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3l2R1dGLS03VFBTa0ltQXJHWjVFRVRxYUd3VTRDVmE1VWN0SU0yS1oxYWo2ZWsyNTJESmtDRkVpX0xrRkhyb2tIbmVzWW5GcHlUTkpZMTNMb0xpZ0t3TlNKajJ3b0hNRWJYRUk5T2d1dm5rZ2xZVVZPSkJjTjFBZVozdVdGWlBZYkJDT0tYd0xFY2p5Y1JLaXlUbGNHek9Sa2JHMzY3Y1c5cWp1eGc5TnV6MW5iVUhSU0ZWMUtNeGkxTEM4NW9OQtIB4wFBVV95cUxNeFFINDUzVWthaHZacWotR0V4clM1TTdFVTVmQXI5WEFzYjFKaWNBR0NhVXY2Y3Y4NnZFanFNbTJqdzZyR01qWDlURy1TTE9ReHk5VjM4QUh0akN5TEsyemtZU1ZRaGEyd2dRdTVUSFJHeXZIa2RqcThrUTJvUTlNU0RsNDNzX3Y2dnQ0TkZMYUVJamF1V0p5LXJTTTJpLTdNS3Y3T0UzMEVPOUtMMFdYZm9BZlpXMVFwZWhfYVRKVmdLc01OUmJ1QVNxLUlVMnVVdWgwWFdHellOZnc2dWtlemU3Yw?oc=5",
-      "evidencias": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3l2R1dGLS03VFBTa0ltQXJHWjVFRVRxYUd3VTRDVmE1VWN0SU0yS1oxYWo2ZWsyNTJESmtDRkVpX0xrRkhyb2tIbmVzWW5GcHlUTkpZMTNMb0xpZ0t3TlNKajJ3b0hNRWJYRUk5T2d1dm5rZ2xZVVZPSkJjTjFBZVozdVdGWlBZYkJDT0tYd0xFY2p5Y1JLaXlUbGNHek9Sa2JHMzY3Y1c5cWp1eGc5TnV6MW5iVUhSU0ZWMUtNeGkxTEM4NW9OQtIB4wFBVV95cUxNeFFINDUzVWthaHZacWotR0V4clM1TTdFVTVmQXI5WEFzYjFKaWNBR0NhVXY2Y3Y4NnZFanFNbTJqdzZyR01qWDlURy1TTE9ReHk5VjM4QUh0akN5TEsyemtZU1ZRaGEyd2dRdTVUSFJHeXZIa2RqcThrUTJvUTlNU0RsNDNzX3Y2dnQ0TkZMYUVJamF1V0p5LXJTTTJpLTdNS3Y3T0UzMEVPOUtMMFdYZm9BZlpXMVFwZWhfYVRKVmdLc01OUmJ1QVNxLUlVMnVVdWgwWFdHellOZnc2dWtlemU3Yw?oc=5",
-          "medio": "El Cronista",
-          "pais": "Chile",
-          "titulo": "Advierten por estafa con correo electrónico sobre supuestos excedentes del Fonasa - El Cronista",
-          "anillo": 3,
-          "fecha": "2026-12-04T15:00:18.045Z"
-        }
-      ],
-      "provincias": []
     }
   ],
   "mapa": {
     "provincias": [
       {
         "nombre": "Buenos Aires",
-        "casos": 805,
+        "casos": 813,
         "modalidades": [
           "Secuestro de cuenta de WhatsApp",
-          "Phishing de servicios (luz, gas, agua)",
           "App de acceso remoto",
+          "Phishing de servicios (luz, gas, agua)",
           "Premios y sorteos falsos",
           "cuento del tio",
-          "Falso prestamo preaprobado"
+          "Plataforma de inversion falsa"
         ]
       },
       {
         "nombre": "Jujuy",
-        "casos": 204,
+        "casos": 205,
         "modalidades": [
-          "Phishing de servicios (luz, gas, agua)",
           "App de acceso remoto",
+          "Phishing de servicios (luz, gas, agua)",
           "Falsa oferta laboral",
           "Phishing de PAMI",
           "Suplantacion de banco por telefono",
@@ -503,13 +503,13 @@
           "App de acceso remoto",
           "Falsa oferta laboral",
           "cuento del tio",
-          "Tienda online falsa",
-          "Plataforma de inversion falsa"
+          "Plataforma de inversion falsa",
+          "Tienda online falsa"
         ]
       },
       {
         "nombre": "Santiago del Estero",
-        "casos": 188,
+        "casos": 191,
         "modalidades": [
           "Secuestro de cuenta de WhatsApp",
           "App de acceso remoto",
@@ -536,8 +536,8 @@
         "casos": 168,
         "modalidades": [
           "Secuestro de cuenta de WhatsApp",
-          "Phishing de servicios (luz, gas, agua)",
           "App de acceso remoto",
+          "Phishing de servicios (luz, gas, agua)",
           "Plataforma de inversion falsa",
           "Phishing de billetera virtual",
           "Suplantacion de banco por telefono"
@@ -545,17 +545,18 @@
       },
       {
         "nombre": "Mendoza",
-        "casos": 120,
+        "casos": 122,
         "modalidades": [
           "Secuestro de cuenta de WhatsApp",
           "App de acceso remoto",
+          "Plataforma de inversion falsa",
           "Tienda online falsa",
           "Phishing de ARCA"
         ]
       },
       {
         "nombre": "Córdoba",
-        "casos": 117,
+        "casos": 119,
         "modalidades": [
           "App de acceso remoto",
           "secuestro virtual",
@@ -565,7 +566,7 @@
       },
       {
         "nombre": "La Pampa",
-        "casos": 77,
+        "casos": 78,
         "modalidades": [
           "Secuestro de cuenta de WhatsApp",
           "App de acceso remoto",
@@ -576,10 +577,10 @@
       },
       {
         "nombre": "La Rioja",
-        "casos": 72,
+        "casos": 73,
         "modalidades": [
-          "Phishing de servicios (luz, gas, agua)",
           "App de acceso remoto",
+          "Phishing de servicios (luz, gas, agua)",
           "Falso soporte tecnico",
           "Plataforma de inversion falsa",
           "falsos servicios",
@@ -590,8 +591,8 @@
         "nombre": "Río Negro",
         "casos": 61,
         "modalidades": [
-          "Phishing de servicios (luz, gas, agua)",
           "App de acceso remoto",
+          "Phishing de servicios (luz, gas, agua)",
           "Suplantacion de un contacto conocido",
           "Phishing bancario"
         ]
@@ -722,8 +723,8 @@
       "delta": 0,
       "riesgo": "alto",
       "emergente": false,
-      "como": "Los delincuentes se comunican con la víctima, usualmente mediante engaños haciéndose pasar por entidades bancarias o soporte técnico, y la convencen de instalar aplicaciones de acceso remoto en su dispositivo. De esta manera, toman el control total y realizan transferencias o préstamos no autorizados, vaciando sus cuentas.",
-      "detectar": "Contactos inesperados que solicitan la instalación de aplicaciones de control remoto como AnyDesk o TeamViewer bajo cualquier pretexto.",
+      "como": "Los estafadores se comunicaron telefónicamente con un jubilado haciéndose pasar por representantes de una entidad o servicio, logrando convencerlo de instalar aplicaciones de acceso remoto o entregar credenciales. Con estos datos, operaron sus cuentas bancarias y le sustrajeron la suma de ocho millones de pesos.",
+      "detectar": "Llamadas inesperadas de supuestos soportes técnicos o entidades que solicitan la instalación de aplicaciones para control remoto de dispositivos o la dación de claves bancarias.",
       "fuente": "Defensoria Santa Fe",
       "origen": "Argentina",
       "pais": "Argentina",
@@ -773,11 +774,11 @@
       "provincias": [
         {
           "nombre": "Buenos Aires",
-          "n": 421
+          "n": 424
         },
         {
           "nombre": "Santiago del Estero",
-          "n": 96
+          "n": 97
         },
         {
           "nombre": "Córdoba",
@@ -851,10 +852,10 @@
       "nombre": "Plataforma de inversion falsa",
       "canal": "REDES",
       "act": 87,
-      "delta": 1,
+      "delta": 0,
       "riesgo": "alto",
       "emergente": false,
-      "como": "Los estafadores contactaron a la víctima para ofrecerle un esquema de supuestas inversiones altamente rentables operado a través de Telegram. Bajo falsas promesas de ganancias rápidas, lo convencieron de transferir grandes sumas de dinero hasta robarle casi seis millones de pesos, bloqueando luego todo tipo de contacto.",
+      "como": "Una persona apostó en una plataforma digital de supuestos juegos o inversiones y logró ganar cerca de 6 millones de pesos. Al intentar retirar las ganancias obtenidas, los operadores de la plataforma lo bloquearon, impidiéndole acceder al dinero y cortando toda comunicación.",
       "detectar": "Ganancias garantizadas, presión para invertir rápido, pagos extra para poder retirar y ofertas para recuperar dinero perdido a cambio de una comisión.",
       "fuente": "0221",
       "origen": "Argentina",
@@ -921,7 +922,7 @@
         },
         {
           "nombre": "Santiago del Estero",
-          "n": 19
+          "n": 21
         },
         {
           "nombre": "Salta",
@@ -934,17 +935,117 @@
         {
           "nombre": "Catamarca",
           "n": 1
+        },
+        {
+          "nombre": "Mendoza",
+          "n": 1
         }
       ]
     },
     {
       "pos": 3,
+      "key": "suplantacion_contacto",
+      "nombre": "Suplantacion de un contacto conocido",
+      "canal": "TELEFONO",
+      "act": 83,
+      "delta": 13,
+      "riesgo": "alto",
+      "emergente": false,
+      "como": "Los estafadores se contactan con la víctima haciéndose pasar por conocidos, familiares o entidades mediante llamados o mensajes. Con excusas de urgencias o trámites inusuales, logran manipularla para que realice transferencias o entregue datos sensibles, aprovechándose de la confianza o el desconcierto.",
+      "detectar": "Un número nuevo que dice ser un familiar o un conocido (\"agendá mi número nuevo\"), urgencia por plata y un CBU o alias a nombre de otra persona. Antes de transferir, llamá a esa persona a su número de siempre.",
+      "fuente": "Ministerio Público Fiscal Córdoba",
+      "origen": "Argentina",
+      "pais": "Argentina",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdzB1dHZCdXhEZHZmazZjSUtnazR4N05qX1FfSmhpSnVuTG5MVWxJMnVpM0ZmT05FUlcwRkRRQjhTU2Vyb2xJX3JfdTJBRkk5a1Y1SGU2SGRZSXd6cm1UM0RxWWV6SmFfYjA3X05rbUFocFduZWMtVzJLQ3pOdVF4ZEZhbmdKY0tXOC16QWI3WQ?oc=5",
+      "evidencias": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdzB1dHZCdXhEZHZmazZjSUtnazR4N05qX1FfSmhpSnVuTG5MVWxJMnVpM0ZmT05FUlcwRkRRQjhTU2Vyb2xJX3JfdTJBRkk5a1Y1SGU2SGRZSXd6cm1UM0RxWWV6SmFfYjA3X05rbUFocFduZWMtVzJLQ3pOdVF4ZEZhbmdKY0tXOC16QWI3WQ?oc=5",
+          "medio": "Ministerio Público Fiscal Córdoba",
+          "pais": "Argentina",
+          "titulo": "Tres mujeres detenidas por estafas en modalidad virtual - Ministerio Público Fiscal Córdoba",
+          "anillo": 1,
+          "fecha": "2026-12-10T01:00:17.991Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3V1MWdTMjZsMFhMZGk2cERKczRkNDB3WXhKWlljZXkwa3NUdFFMMW16SW5FMFpTc2N0TnlrM3E1ZkRrRmtjWkxjbVliSE1TeTJ4TzZpMm8ySXRoN0dEZXR3QmpjdDd1ZV8tNFJJeWlQX0ozM2dZRzFMM0NMZGVwSEhGTDJfeFdYcjhfOXhpazJraHJHN1JNaFU5cXFIWFE?oc=5",
+          "medio": "lagacetaonline.com.ar",
+          "pais": "Argentina",
+          "titulo": "Nuevas estafas a adultos mayores: cómo prevenir el engaño - lagacetaonline.com.ar",
+          "anillo": 3,
+          "fecha": "2026-08-31T13:31:24.605Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOU1ITzNkcmEwZzBMY1FkaWNmYkJKbllDSEZ4UnFEWm1pWDZlbTFGVUVzTGlpanFfLUoxejdrYUhiWHdHc1NZWEc3WlY0R1k5YTdZSl9kNHhYR2xXaUMzUVo4Rnd0bDVhVThXZ0ZaMlZsSHp5QzU0eFZkaDNONU9uQ25kamY2SjhySG5TYUhVa0RqLVZFODFZNUJhZzZIRVFGVmV3X2VHWjlnODlycGtscEpERTJTb0d5YnBCTTdiRHVMWjNEUEwtdExFeGwzUjZ4ajFZ0gHYAUFVX3lxTFBOdWJMUnJybC1FaHFLWUxDMHBLc0lBSlg1M3F4ZjQ0bmZOZElRNDRHUm9rTzI5VTBUeXV0ZkpsNUFaQmJic1RaLUVSX2ZSNS1NamFydDlaM04wYjVlNGVRNUlPSHcyUmo3SmhCX18xM01YQXV5cFk2RDREYUVFQkQ3VmhtN195X0NFa05pTGRReVBqeWhEX2JOMlN4UWJVekNVQUlnYXJNeFlfdlhNMHM2SXRSdzJqT2Z0Nl9vQjdadVZKeEpxb0dHOWpacnFjbVBwQ2t6bTY0dQ?oc=5",
+          "medio": "Cadena 3 Argentina",
+          "pais": "Argentina",
+          "titulo": "Sergio Lapegüe denuncia intento de estafa por WhatsApp usando la identidad de su hija - Cadena 3 Argentina",
+          "anillo": 3,
+          "fecha": "2026-09-03T16:00:27.916Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWl9LN3pwSXJxWkRIVllOeGlyWGFtTzZJcEdKTWlyNTlURzJtTXZxV1RrbjRfdVRqU2VZbTktLVdPOUV4X2huX3ZQVTV1VThza19ackExQjR1RTBjQ3lxTDRDU2pENllTN0tpMmlubGdnYWItRnZMMWhCYWg3NXJ0NkZtVTA4eDVKM3liMTNFaW91a0lyTHhsaVVIcVIyOEZoc1ZhYmVBTERmYmlOWWctcmYyTGhfN2VibzB1WDZBRVZuM0ZzTHB6SWhkdVQzM0VaZS1nRkpKVGpFS1VFYVNpS2x0ZjVNNUIxNmtmT3k1MWQ?oc=5",
+          "medio": "radiouniversidad.com.ar",
+          "pais": "Argentina",
+          "titulo": "Cesari Hernandez alertó sobre las nuevas modalidades de estafas: “Tenemos que cuidarnos unos a otros y estar siempre atentos” - radiouniversidad.com.ar",
+          "anillo": 3,
+          "fecha": "2026-09-05T04:00:30.471Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEhmbDd6eXdtM0NYYUo4c2ZiNVNoelpfd1NsNW9wblJ4dEFyQVBIUzNnaVNBODZfcFhPNWp5Y196bFRNdWZyRVdjUF8wMXhtWGNJS2VKWV9DVjV1TFJSU3dGc1BnZEszQW03ZWhPZE5qZFJVRHpObC1LanctVWZndFRRQVJjMTNSVm9BdGM2cW1KbEVJU1l6RUdOUFM0OEM3SlZyd2x0WEktYXE1cklCV2k0VHlqUFVFWXc?oc=5",
+          "medio": "Comodoro 24",
+          "pais": "Argentina",
+          "titulo": "Alertan por una modalidad de estafa virtual que suplanta la identidad de hijos por WhatsApp - Comodoro 24",
+          "anillo": 3,
+          "fecha": "2026-10-05T14:05:27.055Z"
+        }
+      ],
+      "provincias": [
+        {
+          "nombre": "Río Negro",
+          "n": 41
+        },
+        {
+          "nombre": "Santa Cruz",
+          "n": 21
+        },
+        {
+          "nombre": "Buenos Aires",
+          "n": 14
+        },
+        {
+          "nombre": "La Pampa",
+          "n": 10
+        },
+        {
+          "nombre": "Chubut",
+          "n": 7
+        },
+        {
+          "nombre": "Santiago del Estero",
+          "n": 3
+        },
+        {
+          "nombre": "Córdoba",
+          "n": 2
+        },
+        {
+          "nombre": "Corrientes",
+          "n": 2
+        },
+        {
+          "nombre": "Neuquén",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "pos": 4,
       "key": "ecommerce_falso",
       "nombre": "Tienda online falsa",
       "canal": "REDES",
       "act": 80,
-      "delta": -4,
-      "riesgo": "medio",
+      "delta": 0,
+      "riesgo": "alto",
       "emergente": false,
       "como": "Los estafadores aprovechan las compras navideñas para crear sitios web falsos que simulan ser tiendas reconocidas. Ofrecen productos con grandes descuentos para atraer compradores, quienes ingresan sus datos de tarjetas y realizan pagos por mercadería que nunca reciben.",
       "detectar": "Precios demasiado bajos, dominios que imitan a una marca con pequeñas diferencias, tiendas sin historial ni datos de contacto reales y pagos solo por transferencia.",
@@ -1014,10 +1115,10 @@
       ]
     },
     {
-      "pos": 4,
+      "pos": 5,
       "key": "secuestro_whatsapp",
       "nombre": "Secuestro de cuenta de WhatsApp",
-      "canal": "WHATSAPP",
+      "canal": "REDES",
       "act": 77,
       "delta": 0,
       "riesgo": "alto",
@@ -1089,7 +1190,7 @@
         },
         {
           "nombre": "Buenos Aires",
-          "n": 15
+          "n": 16
         },
         {
           "nombre": "Entre Ríos",
@@ -1102,7 +1203,7 @@
       ]
     },
     {
-      "pos": 5,
+      "pos": 6,
       "key": "suplantacion_banco",
       "nombre": "Suplantacion de banco por telefono",
       "canal": "TELEFONO",
@@ -1110,8 +1211,8 @@
       "delta": 0,
       "riesgo": "alto",
       "emergente": false,
-      "como": "Los delincuentes se comunican con la víctima haciéndose pasar por representantes de una entidad bancaria, mediante engaños logran convencerla para que les brinde datos sensibles o acceso a su cuenta, culminando en el robo de una suma cercana a los ocho millones de pesos.",
-      "detectar": "Llamadas inesperadas de supuestos empleados bancarios solicitando datos personales, claves de acceso o transferencias a cuentas desconocidas.",
+      "como": "Una pareja de jubilados fue víctima de una estafa virtual en la localidad platense de La Loma, donde delincuentes se hicieron pasar por operadores bancarios mediante llamados telefónicos fraudulentos. Con engaños sobre supuestos movimientos o problemas en sus cuentas, lograron manipular a los adultos mayores para sustraerles los ahorros de toda su vida.",
+      "detectar": "Llamadas inesperadas de supuestos empleados bancarios exigiendo datos sensibles, claves o la realización de transferencias para solucionar problemas en las cuentas.",
       "fuente": "Agencia de Noticias San Luis",
       "origen": "Argentina",
       "pais": "Argentina",
@@ -1161,7 +1262,7 @@
       "provincias": [
         {
           "nombre": "Buenos Aires",
-          "n": 37
+          "n": 38
         },
         {
           "nombre": "Jujuy",
@@ -1194,16 +1295,16 @@
       ]
     },
     {
-      "pos": 6,
+      "pos": 7,
       "key": "deepfake_inversion",
       "nombre": "Deepfake de inversion con figuras publicas",
       "canal": "REDES",
-      "act": 72,
-      "delta": 3,
+      "act": 74,
+      "delta": 2,
       "riesgo": "alto",
       "emergente": true,
-      "como": "Los estafadores utilizan noticias falsas y videos trucados usando la imagen de figuras públicas conocidas, como Gabriel Batistuta, simulando que fueron agredidos o involucrados en situaciones extremas para captar la atención. Al hacer clic, las víctimas son dirigidas a plataformas fraudulentas que promocionan inversiones mágicas en criptomonedas para robarles su dinero.",
-      "detectar": "Desconfiá de noticias escandalosas sobre famosos asociadas a inversiones milagrosas en criptomonedas. Verificá siempre en los sitios oficiales de los medios de comunicación.",
+      "como": "Los estafadores usan notas falsas de medios conocidos o videos manipulados de famosos, como Gabriel Batistuta, para simular situaciones dramáticas o entrevistas falsas. De esta forma, enganchan a las víctimas para que inviertan su plata en plataformas de criptomonedas truchas que roban todo el capital.",
+      "detectar": "Promesas de ganancias rapidas usando la imagen de figuras publicas en notas falsas que imitan a medios reconocidos. Desconfia de links extraños.",
       "fuente": "Chequeado",
       "origen": "Argentina",
       "pais": "Argentina",
@@ -1221,109 +1322,13 @@
       "provincias": []
     },
     {
-      "pos": 7,
-      "key": "suplantacion_contacto",
-      "nombre": "Suplantacion de un contacto conocido",
-      "canal": "TELEFONO",
-      "act": 70,
-      "delta": 1,
-      "riesgo": "alto",
-      "emergente": false,
-      "como": "Los estafadores se hacen pasar por un contacto conocido o familiar de la víctima a través de WhatsApp, utilizando perfiles falsos. Mediante excusas urgentes, logran manipular emocionalmente a la persona para que le transfiera dinero a una cuenta bancaria o billetera virtual controlada por los delincuentes.",
-      "detectar": "Reclamar transferencias urgentes de dinero haciéndose pasar por un familiar o conocido desde un número desconocido o una cuenta recientemente cambiada.",
-      "fuente": "lagacetaonline.com.ar",
-      "origen": "Argentina",
-      "pais": "Argentina",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3V1MWdTMjZsMFhMZGk2cERKczRkNDB3WXhKWlljZXkwa3NUdFFMMW16SW5FMFpTc2N0TnlrM3E1ZkRrRmtjWkxjbVliSE1TeTJ4TzZpMm8ySXRoN0dEZXR3QmpjdDd1ZV8tNFJJeWlQX0ozM2dZRzFMM0NMZGVwSEhGTDJfeFdYcjhfOXhpazJraHJHN1JNaFU5cXFIWFE?oc=5",
-      "evidencias": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3V1MWdTMjZsMFhMZGk2cERKczRkNDB3WXhKWlljZXkwa3NUdFFMMW16SW5FMFpTc2N0TnlrM3E1ZkRrRmtjWkxjbVliSE1TeTJ4TzZpMm8ySXRoN0dEZXR3QmpjdDd1ZV8tNFJJeWlQX0ozM2dZRzFMM0NMZGVwSEhGTDJfeFdYcjhfOXhpazJraHJHN1JNaFU5cXFIWFE?oc=5",
-          "medio": "lagacetaonline.com.ar",
-          "pais": "Argentina",
-          "titulo": "Nuevas estafas a adultos mayores: cómo prevenir el engaño - lagacetaonline.com.ar",
-          "anillo": 3,
-          "fecha": "2026-08-31T13:31:24.605Z"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOU1ITzNkcmEwZzBMY1FkaWNmYkJKbllDSEZ4UnFEWm1pWDZlbTFGVUVzTGlpanFfLUoxejdrYUhiWHdHc1NZWEc3WlY0R1k5YTdZSl9kNHhYR2xXaUMzUVo4Rnd0bDVhVThXZ0ZaMlZsSHp5QzU0eFZkaDNONU9uQ25kamY2SjhySG5TYUhVa0RqLVZFODFZNUJhZzZIRVFGVmV3X2VHWjlnODlycGtscEpERTJTb0d5YnBCTTdiRHVMWjNEUEwtdExFeGwzUjZ4ajFZ0gHYAUFVX3lxTFBOdWJMUnJybC1FaHFLWUxDMHBLc0lBSlg1M3F4ZjQ0bmZOZElRNDRHUm9rTzI5VTBUeXV0ZkpsNUFaQmJic1RaLUVSX2ZSNS1NamFydDlaM04wYjVlNGVRNUlPSHcyUmo3SmhCX18xM01YQXV5cFk2RDREYUVFQkQ3VmhtN195X0NFa05pTGRReVBqeWhEX2JOMlN4UWJVekNVQUlnYXJNeFlfdlhNMHM2SXRSdzJqT2Z0Nl9vQjdadVZKeEpxb0dHOWpacnFjbVBwQ2t6bTY0dQ?oc=5",
-          "medio": "Cadena 3 Argentina",
-          "pais": "Argentina",
-          "titulo": "Sergio Lapegüe denuncia intento de estafa por WhatsApp usando la identidad de su hija - Cadena 3 Argentina",
-          "anillo": 3,
-          "fecha": "2026-09-03T16:00:27.916Z"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWl9LN3pwSXJxWkRIVllOeGlyWGFtTzZJcEdKTWlyNTlURzJtTXZxV1RrbjRfdVRqU2VZbTktLVdPOUV4X2huX3ZQVTV1VThza19ackExQjR1RTBjQ3lxTDRDU2pENllTN0tpMmlubGdnYWItRnZMMWhCYWg3NXJ0NkZtVTA4eDVKM3liMTNFaW91a0lyTHhsaVVIcVIyOEZoc1ZhYmVBTERmYmlOWWctcmYyTGhfN2VibzB1WDZBRVZuM0ZzTHB6SWhkdVQzM0VaZS1nRkpKVGpFS1VFYVNpS2x0ZjVNNUIxNmtmT3k1MWQ?oc=5",
-          "medio": "radiouniversidad.com.ar",
-          "pais": "Argentina",
-          "titulo": "Cesari Hernandez alertó sobre las nuevas modalidades de estafas: “Tenemos que cuidarnos unos a otros y estar siempre atentos” - radiouniversidad.com.ar",
-          "anillo": 3,
-          "fecha": "2026-09-05T04:00:30.471Z"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEhmbDd6eXdtM0NYYUo4c2ZiNVNoelpfd1NsNW9wblJ4dEFyQVBIUzNnaVNBODZfcFhPNWp5Y196bFRNdWZyRVdjUF8wMXhtWGNJS2VKWV9DVjV1TFJSU3dGc1BnZEszQW03ZWhPZE5qZFJVRHpObC1LanctVWZndFRRQVJjMTNSVm9BdGM2cW1KbEVJU1l6RUdOUFM0OEM3SlZyd2x0WEktYXE1cklCV2k0VHlqUFVFWXc?oc=5",
-          "medio": "Comodoro 24",
-          "pais": "Argentina",
-          "titulo": "Alertan por una modalidad de estafa virtual que suplanta la identidad de hijos por WhatsApp - Comodoro 24",
-          "anillo": 3,
-          "fecha": "2026-10-05T14:05:27.055Z"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZUhiY0o2aUhSbGxKVmZteUptd0RMTmk5QmF6OV9Kd29IY3R5SzVTZ1RBaHlCODRWRzFERXZlaUtRUnpLTmN2TEZOUEhiZTU1VGhza18zYlRveE5wUjhoTExyX3Q3d2NlNkhqMVBsX3QzS1VOc0JFengtb2JVbERHT3ZFUlFZTnRWR3F0VlhEUFZBTEpUQlNIal83b1VMbmFaZmxmeHRTTTVNQTB5MDVPNmwtOXBvU3lvdllyQThfUHcyYVRrNXpTMzFDUVJmTmVORVFJ0gHTAUFVX3lxTE1lSGJjSjZpSFJsbEpWZm15Sm13RExOaTlCYXo5X0p3b0hjdHlLNVNnVEFoeUI4NFZHMURFdmVpS1FSektOY3ZMRk5QSGJlNTVUaHNrXzNiVG94TnBSOGhMTHJfdDd3Y2U2SGoxUGxfdDNLVU5zQkV6eC1vYlVsREdPdkVSUVlOdFZHcXRWWERQVkFMSlRCU0hqXzdvVUxuYVpmbGZ4dFNNNU1BMHkwNU82bC05cG9TeW92WXJBOF9QdzJhVGs1elMzMUNRUmZOZU5FUUk?oc=5",
-          "medio": "El Liberal",
-          "pais": "Argentina",
-          "titulo": "Estafa por WhatsApp en Quimilí: se hizo pasar por su hijo y le robó más de $1.400.000 - El Liberal",
-          "anillo": 3,
-          "fecha": "2026-10-09T14:00:18.545Z"
-        }
-      ],
-      "provincias": [
-        {
-          "nombre": "Río Negro",
-          "n": 41
-        },
-        {
-          "nombre": "Santa Cruz",
-          "n": 21
-        },
-        {
-          "nombre": "Buenos Aires",
-          "n": 14
-        },
-        {
-          "nombre": "La Pampa",
-          "n": 9
-        },
-        {
-          "nombre": "Chubut",
-          "n": 7
-        },
-        {
-          "nombre": "Santiago del Estero",
-          "n": 3
-        },
-        {
-          "nombre": "Corrientes",
-          "n": 2
-        },
-        {
-          "nombre": "Córdoba",
-          "n": 1
-        },
-        {
-          "nombre": "Neuquén",
-          "n": 1
-        }
-      ]
-    },
-    {
       "pos": 8,
       "key": "phishing_servicios",
       "nombre": "Phishing de servicios (luz, gas, agua)",
       "canal": "TELEFONO",
-      "act": 69,
+      "act": 70,
       "delta": 1,
-      "riesgo": "medio",
+      "riesgo": "alto",
       "emergente": false,
       "como": "Los estafadores se hacen pasar por empresas de luz, gas o agua y ofrecen descuentos o bonificaciones (por ejemplo, para jubilados), o avisan de cortes y deudas. Por llamada, WhatsApp o redes sociales piden datos personales y bancarios, o mandan un link para \"pagar\" o \"adherirse\". Con eso se quedan con el dinero o toman el control de las cuentas.",
       "detectar": "Avisos de corte inminente, deudas o descuentos que llegan por canales no oficiales, con links o números que no son los de la factura, y pedidos de datos bancarios, claves o códigos. Verificá siempre con el número que figura en tu factura.",
@@ -1368,7 +1373,7 @@
         },
         {
           "nombre": "La Rioja",
-          "n": 18
+          "n": 19
         },
         {
           "nombre": "Río Negro",
@@ -1385,12 +1390,12 @@
       "key": "premio_sorteo",
       "nombre": "Premios y sorteos falsos",
       "canal": "REDES",
-      "act": 58,
-      "delta": 2,
-      "riesgo": "bajo",
+      "act": 59,
+      "delta": 1,
+      "riesgo": "medio",
       "emergente": false,
-      "como": "Los estafadores utilizan el nombre de la empresa Arcor en redes sociales y otros canales para promocionar la entrega de falsas cajas navideñas gratuitas. Para acceder al supuesto beneficio, engañan a las víctimas haciéndolas ingresar a enlaces maliciosos o completar formularios donde roban sus datos personales.",
-      "detectar": "Promociones de obsequios o cajas navideñas de marcas reconocidas que requieren ingresar a enlaces externos, completar datos personales o compartir la publicación para participar.",
+      "como": "Los estafadores utilizan el nombre de reconocidas marcas, como Arcor, para promocionar falsas cajas navideñas o regalos a través de redes sociales y mensajería. Al ingresar, solicitan datos personales y bancarios o un pago en concepto de envío para entregar el supuesto premio que nunca llega.",
+      "detectar": "Promociones de regalos o cajas navideñas gratuitas de grandes marcas que exigen datos personales, pagos previos por envíos o redireccionan a sitios web externos no oficiales.",
       "fuente": "La Opinión Semanario",
       "origen": "Argentina",
       "pais": "Argentina",
@@ -1408,7 +1413,7 @@
       "provincias": [
         {
           "nombre": "Buenos Aires",
-          "n": 14
+          "n": 15
         }
       ]
     },
@@ -1417,12 +1422,12 @@
       "key": "oferta_laboral_falsa",
       "nombre": "Falsa oferta laboral",
       "canal": "REDES",
-      "act": 56,
-      "delta": 1,
-      "riesgo": "medio",
+      "act": 58,
+      "delta": 2,
+      "riesgo": "alto",
       "emergente": false,
-      "como": "La víctima encontró una falsa oferta laboral a través de la red social TikTok. Los estafadores se contactaron para proponerle tareas sencillas a cambio dinero, pero para supuestamente cobrar o avanzar debió realizar depósitos y transferencias, perdiendo más de 7 millones de pesos.",
-      "detectar": "Promesas de dinero fácil por tareas simples en redes sociales y exigencias de pagos previos o depósitos para destrabar ganancias.",
+      "como": "La víctima encontró una atractiva oferta laboral a través de TikTok. Al contactarse, los estafadores la guiaron para realizar diversas tareas digitales o inversiones bajo la falsa promesa de obtener grandes ganancias rápidas, logrando sustraerle más de 7 millones de pesos mediante transferencias.",
+      "detectar": "Promesas de dinero fácil y rápido a cambio de realizar tareas simples en redes sociales. Solicitud previa de transferencias o depósitos para destrabar supuestas ganancias o habilitar el empleo.",
       "fuente": "Chequeado",
       "origen": "Argentina",
       "pais": "Argentina",
@@ -1480,7 +1485,7 @@
         },
         {
           "nombre": "Jujuy",
-          "n": 11
+          "n": 12
         }
       ]
     }
@@ -1572,7 +1577,7 @@
       "nombre": "Perfil romantico falso",
       "canal": "REDES",
       "act": 46,
-      "delta": 1,
+      "delta": 0,
       "riesgo": "alto",
       "emergente": false,
       "como": "Los estafadores crearon perfiles falsos haciéndose pasar por la pareja de un famoso cantante de K-pop para ganarse la confianza emocional de la víctima a través de interacciones virtuales prolongadas. Una vez establecida la relación afectiva, comenzaron a inventar situaciones de emergencia y falsas necesidades económicas, manipulándola para que les transfiera grandes sumas de dinero de manera sistemática.",
@@ -1676,7 +1681,7 @@
       "canal": "SMS",
       "act": 43,
       "delta": 0,
-      "riesgo": "medio",
+      "riesgo": "alto",
       "emergente": false,
       "como": "Los ciberdelincuentes mandan mensajes de texto haciéndose pasar por ANSES para prometer beneficios, bonos o supuestos pagos retenidos. Te mandan un link trucho que imita a la página oficial para que pongas tus datos personales y las claves bancarias, logrando vaciarte la cuenta en un toque.",
       "detectar": "Mensajes masivos desde números desconocidos que ofrecen plata o trámites de ANSES y te apuran a entrar a un enlace web que no termina en .gob.ar.",
@@ -1703,7 +1708,7 @@
       "canal": "WHATSAPP",
       "act": 41,
       "delta": 0,
-      "riesgo": "medio",
+      "riesgo": "alto",
       "emergente": false,
       "como": "Los estafadores se hacen pasar por PAMI por WhatsApp, SMS o redes sociales. Con excusas como actualizar los datos, renovar la credencial, acceder a un beneficio o a medicamentos gratis, mandan un link a una página falsa que imita a la oficial o piden los datos por chat. Con los datos personales, bancarios o los códigos que consiguen, toman las cuentas o se quedan con el dinero de jubilados y afiliados.",
       "detectar": "Mensajes de números o perfiles desconocidos que dicen ser de PAMI y piden datos personales, bancarios o códigos, o mandan links que no son de pami.org.ar. PAMI no pide claves ni datos bancarios por WhatsApp ni por redes sociales.",
@@ -1776,15 +1781,11 @@
   "dist": [
     {
       "label": "TELEFONO",
-      "pct": 30
+      "pct": 31
     },
     {
       "label": "Redes",
-      "pct": 49
-    },
-    {
-      "label": "WhatsApp",
-      "pct": 12
+      "pct": 56
     },
     {
       "label": "App",
@@ -1793,14 +1794,18 @@
     {
       "label": "SMS",
       "pct": 4
+    },
+    {
+      "label": "WhatsApp",
+      "pct": 4
     }
   ],
   "kpi": {
     "monit": 31,
     "intl": 15,
     "emerg": 1,
-    "sube": 7,
-    "baja": 1
+    "sube": 5,
+    "baja": 0
   },
   "riesgo": {
     "alto": 9,
@@ -1811,13 +1816,13 @@
     {
       "id": "2026-12",
       "mes": "diciembre de 2026",
-      "actualizado": "2026-12-09T15:00:43.900Z",
+      "actualizado": "2026-12-10T01:00:18.194Z",
       "totalModalidades": 16,
       "internacionales": 10,
       "riesgo": {
-        "alto": 6,
-        "medio": 3,
-        "bajo": 1
+        "alto": 9,
+        "medio": 1,
+        "bajo": 0
       },
       "top": [
         {
@@ -1840,24 +1845,33 @@
         },
         {
           "pos": 3,
+          "nombre": "Suplantacion de un contacto conocido",
+          "act": 83,
+          "riesgo": "alto",
+          "canal": "TELEFONO",
+          "fuente": "Ministerio Público Fiscal Córdoba",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdzB1dHZCdXhEZHZmazZjSUtnazR4N05qX1FfSmhpSnVuTG5MVWxJMnVpM0ZmT05FUlcwRkRRQjhTU2Vyb2xJX3JfdTJBRkk5a1Y1SGU2SGRZSXd6cm1UM0RxWWV6SmFfYjA3X05rbUFocFduZWMtVzJLQ3pOdVF4ZEZhbmdKY0tXOC16QWI3WQ?oc=5"
+        },
+        {
+          "pos": 4,
           "nombre": "Tienda online falsa",
           "act": 80,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "REDES",
           "fuente": "PRENSA GOBIERNO DE MENDOZA",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYUZhclVlQzdtUzMzRWlPM01vSHJybF9BLU9YV3VEUHhlSmViMkJqcEx6MjRpNEQtTU90WTVGVUUwWk5jTzBuV2h3Z1cxb3lhZjIxZ0FlNzZmeXlBbllrOXBpSVNMM0xMNHNIeS01R2dzelR3ZENZNVVMYmVBT04wOFA3OFlXYkFBaTdLYl9faHNjc09QSHJYSXNfSDBaeVRqR0ZmNXlmX1lMbHRwRktlRXlhQkpNcmNJNmtMQXhHTno?oc=5"
         },
         {
-          "pos": 4,
+          "pos": 5,
           "nombre": "Secuestro de cuenta de WhatsApp",
           "act": 77,
           "riesgo": "alto",
-          "canal": "WHATSAPP",
+          "canal": "REDES",
           "fuente": "Chequeado",
           "url": "https://chequeado.com/el-explicador/estafas-virtuales-como-pueden-enganarte-por-whatsapp-y-que-podes-hacer-para-evitarlo/"
         },
         {
-          "pos": 5,
+          "pos": 6,
           "nombre": "Suplantacion de banco por telefono",
           "act": 77,
           "riesgo": "alto",
@@ -1866,28 +1880,19 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLUdSOFBBSkRJOUx3eVNiNHc1UGhJdWNVU204VDVfdG5TaFM4QUFTamU2cGRZd0dUczN1MEdGYXZwRDhYbVdsa2JicE03enAxaVNYMV81bUtNdXNHMVVNS3RhOV9ZUldYSkVRUVNzdjdmRzM1SXlDaktJNjdxcUdnY2h6a3ZnelJOTGFQMlBZVTJSZUNsdHhNVTZQUkZwckRSeXFFTndlNHdTMzhiNUplTFRJR0pYR2d6Y1pKcG1GYw?oc=5"
         },
         {
-          "pos": 6,
+          "pos": 7,
           "nombre": "Deepfake de inversion con figuras publicas",
-          "act": 72,
+          "act": 74,
           "riesgo": "alto",
           "canal": "REDES",
           "fuente": "Chequeado",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFR0Y0FLb0xGc0VNYktXbmNMLUdqSjAzbmFrV1ZidmlTN3F2Z3AwS01TSHlER1hfTV9GcV82QlUzVEtrYzRvbldQdjlfVGxpNms5VF9LN1NDdFBxU0luWG5nVV9QS1JQN2QtT2dueXF6djctWGJiREVNdFJ6cXJTbW90bEplbjVVaFFyMlExM3REWGt0SnY2QlQtUHJHX2E5cWFaTGVobVpxdjAwS0F1ajR3NW1oMHRTS2w0b3BnSmdSRUptY2JraHAzYmlJREhBdmJCcVdRNA?oc=5"
         },
         {
-          "pos": 7,
-          "nombre": "Suplantacion de un contacto conocido",
-          "act": 70,
-          "riesgo": "alto",
-          "canal": "TELEFONO",
-          "fuente": "lagacetaonline.com.ar",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3V1MWdTMjZsMFhMZGk2cERKczRkNDB3WXhKWlljZXkwa3NUdFFMMW16SW5FMFpTc2N0TnlrM3E1ZkRrRmtjWkxjbVliSE1TeTJ4TzZpMm8ySXRoN0dEZXR3QmpjdDd1ZV8tNFJJeWlQX0ozM2dZRzFMM0NMZGVwSEhGTDJfeFdYcjhfOXhpazJraHJHN1JNaFU5cXFIWFE?oc=5"
-        },
-        {
           "pos": 8,
           "nombre": "Phishing de servicios (luz, gas, agua)",
-          "act": 69,
-          "riesgo": "medio",
+          "act": 70,
+          "riesgo": "alto",
           "canal": "TELEFONO",
           "fuente": "Gobierno de Río Negro",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbEJDV3RLaWdENi1qcFhHb1V4TlJCYXVuNmxTRjE0TVRzQjRaNTkxNUJCa1JNWF9vaDlxeGhrWk5iaTZBY3loaVpXRkN3ODlLRjdvakNVVkt1WWc3NXluUGJpNXJsdmRabDRndmppY2hwV2RCU2ZjcUtSNXRSUFVIeVhjaFp2a09UX0RZUWc1TEFwOWFSOFlIZU9kdndQMTVyWk93NUtJVW9HNGYwbFBvSEtGcS1SN0JjaEE?oc=5"
@@ -1895,8 +1900,8 @@
         {
           "pos": 9,
           "nombre": "Premios y sorteos falsos",
-          "act": 58,
-          "riesgo": "bajo",
+          "act": 59,
+          "riesgo": "medio",
           "canal": "REDES",
           "fuente": "La Opinión Semanario",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS3FaRktpRWFSWERnQzdKa2tab2ZXNjZkSWdDZXYwOXp5Q2dscEh6Y0h4NFFQV2ppdHZMVDVJUVc5TndPMEdfWTZCR3pYelV0VEc2dEdVdnk0MzdTNE93MVE3T3B0YmJwcFZQMmJnbjdDODFIMldBUmd1bWRZajZEM1dVOVZZWHdIWWlCaVh6UFJqSndkOXJ2SzBpNElIQkFRTDRjMXFHY1dJbHh0TmI0V3lDOXFoMDVMTUdfRm5tZW9tS3BUTmdNNw?oc=5"
@@ -1904,8 +1909,8 @@
         {
           "pos": 10,
           "nombre": "Falsa oferta laboral",
-          "act": 56,
-          "riesgo": "medio",
+          "act": 58,
+          "riesgo": "alto",
           "canal": "REDES",
           "fuente": "Chequeado",
           "url": "https://chequeado.com/el-explicador/estafas-virtuales-como-pueden-enganarte-con-mensajes-del-extranjero-que-ofrecen-trabajo-y-que-podes-hacer-para-evitar-caer-en-el-engano/"
@@ -1919,8 +1924,8 @@
       "totalModalidades": 13,
       "internacionales": 10,
       "riesgo": {
-        "alto": 6,
-        "medio": 4,
+        "alto": 10,
+        "medio": 0,
         "bajo": 0
       },
       "top": [
@@ -1946,7 +1951,7 @@
           "pos": 3,
           "nombre": "Phishing de PAMI",
           "act": 90,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "Diario Inforama - Catamarca",
           "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMUNWTkpxSXJnRGlKWTlPN0JwbS1aeUlBX3RybERGV0VZUGthTFpVRWNzU3BzNDZfcUxDMU53eHZOR3NWVjlSVGlUSk00QXB1eDhlUU9KZTFDbVRvVlpvLWtGcFNQTzRCbHlPNlVsTDZKUXB1QTJLTDBhdktxeEdsbDM1THRyZWQxUy1kR2dQaDlxa1hDdDVrY2FuVGdKNGpGYXR1X3FFclVVZkt4MGlwTmpsVDA0amxReFJMemtkaDZMZkM3NlNjaU5QT2xlUnh5RDFlT2RwVGNYcGN2SDBuUEoxR240SE91dEYzYzZxMEpIOFN1aV9zbmRKUWZYdWxlSVpDSm1KdHhpbnPSAZACQVVfeXFMUDFURFlReVNjX3plWDNYd1psRHRsS0lpZmxuVlpDdlZHR2phaHlwWHJSQmVXeXQyazg4MmlCbGRnSnd4VUlQMC1VZEhKU1VBbG9nbFlCZzQxdjVaSmxqcU91N3YydFhBTWktMENodWRZc3dNU0FTNHN3OVE4R0hzeFpvWHBJY0ZFNGF6S2VDNXRlQmRYdnAtLURXOUMydkZlZGgtRk5JdFNiNktKOTZTMVA4OVhkc21XcUxFTGhxRDJJN05KaFJkbHpNX3BtVkc5bzlwb19PbVRYZGplSU5mbk1fcVNMMmxMSHpVSm1NVmliM2xMVTU0aVFlWkdNeXY1NzZRR3ZKTkFtX1ZLWGVUTWE?oc=5"
@@ -1964,7 +1969,7 @@
           "pos": 5,
           "nombre": "Phishing de ARCA",
           "act": 84,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "diariomendoza.com.ar",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc3RKQnJ3MUpXbi1aU2llTlUtb3ZVUVJVNlhWQTZETWpnblZZUjZEMkxGZ3dPVXJxb0RiZC16SXo0U2RXSDhDMU9ySERfZ1hIZWNfZmhLUGpJeVlYOWM4VGo1MlFvWlZMczV0YUtXa1k4QU5HeDg5cmtUaUU1RTJXU2d1b0xnaWpHMGh5X1F6bmxZMGlpZG00aDMxaEVtcDVpMzdBRHdVeDNJd2NtY0tLa3dDRFN6aE83ZW0wM2VESnpVTFRVblJEeNIBzgFBVV95cUxNbTJGb210cndmc3hKeXZwdFg5enktbXhXeTJSSG53cGgyNWZvck9URk1JcTlUQWpSQ3pfQWYwVlZEbWtRaHRvaFc4TjBLcHJaaGJHWk5fS3JCM0ZhV0tUSWh1WFN1WmNZSXZrUkpDZmdpVFI2YVYwT3Z0RWZDM3ktN0pNRWJVVzNGUHh0MmxLOUhRQzduS2FQWDRpOVZmRTFkb2I4a3l0Q25tcXI3TUpWVFI1dlhGZW1JZ3JKYThhWjE0Q29KNTJIMnhXMlhJUQ?oc=5"
@@ -1973,7 +1978,7 @@
           "pos": 6,
           "nombre": "Falsa oferta laboral",
           "act": 80,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "Chequeado",
           "url": "https://chequeado.com/el-explicador/estafas-virtuales-como-pueden-enganarte-con-mensajes-del-extranjero-que-ofrecen-trabajo-y-que-podes-hacer-para-evitar-caer-en-el-engano/"
@@ -2000,7 +2005,7 @@
           "pos": 9,
           "nombre": "Tienda online falsa",
           "act": 76,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "REDES",
           "fuente": "PRENSA GOBIERNO DE MENDOZA",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYUZhclVlQzdtUzMzRWlPM01vSHJybF9BLU9YV3VEUHhlSmViMkJqcEx6MjRpNEQtTU90WTVGVUUwWk5jTzBuV2h3Z1cxb3lhZjIxZ0FlNzZmeXlBbllrOXBpSVNMM0xMNHNIeS01R2dzelR3ZENZNVVMYmVBT04wOFA3OFlXYkFBaTdLYl9faHNjc09QSHJYSXNfSDBaeVRqR0ZmNXlmX1lMbHRwRktlRXlhQkpNcmNJNmtMQXhHTno?oc=5"
@@ -2023,8 +2028,8 @@
       "totalModalidades": 19,
       "internacionales": 10,
       "riesgo": {
-        "alto": 6,
-        "medio": 4,
+        "alto": 10,
+        "medio": 0,
         "bajo": 0
       },
       "top": [
@@ -2041,7 +2046,7 @@
           "pos": 2,
           "nombre": "Tienda online falsa",
           "act": 92,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "MARKETPLACE",
           "fuente": "PRENSA GOBIERNO DE MENDOZA",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYUZhclVlQzdtUzMzRWlPM01vSHJybF9BLU9YV3VEUHhlSmViMkJqcEx6MjRpNEQtTU90WTVGVUUwWk5jTzBuV2h3Z1cxb3lhZjIxZ0FlNzZmeXlBbllrOXBpSVNMM0xMNHNIeS01R2dzelR3ZENZNVVMYmVBT04wOFA3OFlXYkFBaTdLYl9faHNjc09QSHJYSXNfSDBaeVRqR0ZmNXlmX1lMbHRwRktlRXlhQkpNcmNJNmtMQXhHTno?oc=5"
@@ -2068,7 +2073,7 @@
           "pos": 5,
           "nombre": "Phishing de PAMI",
           "act": 87,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "TELEFONO",
           "fuente": "Diario Inforama - Catamarca",
           "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMUNWTkpxSXJnRGlKWTlPN0JwbS1aeUlBX3RybERGV0VZUGthTFpVRWNzU3BzNDZfcUxDMU53eHZOR3NWVjlSVGlUSk00QXB1eDhlUU9KZTFDbVRvVlpvLWtGcFNQTzRCbHlPNlVsTDZKUXB1QTJLTDBhdktxeEdsbDM1THRyZWQxUy1kR2dQaDlxa1hDdDVrY2FuVGdKNGpGYXR1X3FFclVVZkt4MGlwTmpsVDA0amxReFJMemtkaDZMZkM3NlNjaU5QT2xlUnh5RDFlT2RwVGNYcGN2SDBuUEoxR240SE91dEYzYzZxMEpIOFN1aV9zbmRKUWZYdWxlSVpDSm1KdHhpbnPSAZACQVVfeXFMUDFURFlReVNjX3plWDNYd1psRHRsS0lpZmxuVlpDdlZHR2phaHlwWHJSQmVXeXQyazg4MmlCbGRnSnd4VUlQMC1VZEhKU1VBbG9nbFlCZzQxdjVaSmxqcU91N3YydFhBTWktMENodWRZc3dNU0FTNHN3OVE4R0hzeFpvWHBJY0ZFNGF6S2VDNXRlQmRYdnAtLURXOUMydkZlZGgtRk5JdFNiNktKOTZTMVA4OVhkc21XcUxFTGhxRDJJN05KaFJkbHpNX3BtVkc5bzlwb19PbVRYZGplSU5mbk1fcVNMMmxMSHpVSm1NVmliM2xMVTU0aVFlWkdNeXY1NzZRR3ZKTkFtX1ZLWGVUTWE?oc=5"
@@ -2086,7 +2091,7 @@
           "pos": 7,
           "nombre": "Alquiler inexistente",
           "act": 81,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "REDES",
           "fuente": "Intercomarcal Televisión",
           "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUUJJaFJYNk9rQVJQYzU1OU1ReThxS3Y3endaQnRjQVU2SmhLNUlUWWUzWnFCUXJVX1RocUgyTlJ4Yy0xaW1ydEFhT2N4bE9mSF95V3hPeEJIcV9xeURtZW5pVXZuQ20zTTVTcmNzd0xiMm9hNE11SU44RjU3UE5SdGRiN3U4T2NtZXVBUlpyM2xWRWt5LXlYYzJTTjVOLTlPVl9VSTcycjBkOFVpYUJEWVNPbmp5c0M0TEYzWFdaenlBYVF6WGQ5bkFVd1FpelhSSEtZUnQwTDJRTGV6RzNGemtyU2RKcUZ2X1FwUXBHS0tVUVhCNGhmSEduSQ?oc=5"
@@ -2095,7 +2100,7 @@
           "pos": 8,
           "nombre": "Falsa oferta laboral",
           "act": 80,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "Chequeado",
           "url": "https://chequeado.com/el-explicador/estafas-virtuales-como-pueden-enganarte-con-mensajes-del-extranjero-que-ofrecen-trabajo-y-que-podes-hacer-para-evitar-caer-en-el-engano/"
@@ -2127,16 +2132,16 @@
       "totalModalidades": 17,
       "internacionales": 10,
       "riesgo": {
-        "alto": 5,
-        "medio": 4,
-        "bajo": 1
+        "alto": 10,
+        "medio": 0,
+        "bajo": 0
       },
       "top": [
         {
           "pos": 1,
           "nombre": "Phishing de PAMI",
           "act": 81,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "Diario Inforama - Catamarca",
           "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMUNWTkpxSXJnRGlKWTlPN0JwbS1aeUlBX3RybERGV0VZUGthTFpVRWNzU3BzNDZfcUxDMU53eHZOR3NWVjlSVGlUSk00QXB1eDhlUU9KZTFDbVRvVlpvLWtGcFNQTzRCbHlPNlVsTDZKUXB1QTJLTDBhdktxeEdsbDM1THRyZWQxUy1kR2dQaDlxa1hDdDVrY2FuVGdKNGpGYXR1X3FFclVVZkt4MGlwTmpsVDA0amxReFJMemtkaDZMZkM3NlNjaU5QT2xlUnh5RDFlT2RwVGNYcGN2SDBuUEoxR240SE91dEYzYzZxMEpIOFN1aV9zbmRKUWZYdWxlSVpDSm1KdHhpbnPSAZACQVVfeXFMUDFURFlReVNjX3plWDNYd1psRHRsS0lpZmxuVlpDdlZHR2phaHlwWHJSQmVXeXQyazg4MmlCbGRnSnd4VUlQMC1VZEhKU1VBbG9nbFlCZzQxdjVaSmxqcU91N3YydFhBTWktMENodWRZc3dNU0FTNHN3OVE4R0hzeFpvWHBJY0ZFNGF6S2VDNXRlQmRYdnAtLURXOUMydkZlZGgtRk5JdFNiNktKOTZTMVA4OVhkc21XcUxFTGhxRDJJN05KaFJkbHpNX3BtVkc5bzlwb19PbVRYZGplSU5mbk1fcVNMMmxMSHpVSm1NVmliM2xMVTU0aVFlWkdNeXY1NzZRR3ZKTkFtX1ZLWGVUTWE?oc=5"
@@ -2163,7 +2168,7 @@
           "pos": 4,
           "nombre": "Premios y sorteos falsos",
           "act": 56,
-          "riesgo": "bajo",
+          "riesgo": "alto",
           "canal": "REDES",
           "fuente": "WeLiveSecurity",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbFpzblRuLWh2X1pCbDljM1NEbTEyYXpvY29OZG9aS3d6emNuMWJDUUMydE1mWUZmdk9wMV9FLWRBcUh1Y25FY05janRVdjlVY2x3bVQyOE1SZXlNeDhRd1Y1TDFidEpjSWx1Nkw1U3l0ZjJQa29kc2ZzQVFnVmJtY0RRRkl1X1E?oc=5"
@@ -2172,7 +2177,7 @@
           "pos": 5,
           "nombre": "Phishing de servicios (luz, gas, agua)",
           "act": 54,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "Gobierno de Río Negro",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbEJDV3RLaWdENi1qcFhHb1V4TlJCYXVuNmxTRjE0TVRzQjRaNTkxNUJCa1JNWF9vaDlxeGhrWk5iaTZBY3loaVpXRkN3ODlLRjdvakNVVkt1WWc3NXluUGJpNXJsdmRabDRndmppY2hwV2RCU2ZjcUtSNXRSUFVIeVhjaFp2a09UX0RZUWc1TEFwOWFSOFlIZU9kdndQMTVyWk93NUtJVW9HNGYwbFBvSEtGcS1SN0JjaEE?oc=5"
@@ -2190,7 +2195,7 @@
           "pos": 7,
           "nombre": "Phishing de ARCA",
           "act": 48,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "SMS",
           "fuente": "diariomendoza.com.ar",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc3RKQnJ3MUpXbi1aU2llTlUtb3ZVUVJVNlhWQTZETWpnblZZUjZEMkxGZ3dPVXJxb0RiZC16SXo0U2RXSDhDMU9ySERfZ1hIZWNfZmhLUGpJeVlYOWM4VGo1MlFvWlZMczV0YUtXa1k4QU5HeDg5cmtUaUU1RTJXU2d1b0xnaWpHMGh5X1F6bmxZMGlpZG00aDMxaEVtcDVpMzdBRHdVeDNJd2NtY0tLa3dDRFN6aE83ZW0wM2VESnpVTFRVblJEeNIBzgFBVV95cUxNbTJGb210cndmc3hKeXZwdFg5enktbXhXeTJSSG53cGgyNWZvck9URk1JcTlUQWpSQ3pfQWYwVlZEbWtRaHRvaFc4TjBLcHJaaGJHWk5fS3JCM0ZhV0tUSWh1WFN1WmNZSXZrUkpDZmdpVFI2YVYwT3Z0RWZDM3ktN0pNRWJVVzNGUHh0MmxLOUhRQzduS2FQWDRpOVZmRTFkb2I4a3l0Q25tcXI3TUpWVFI1dlhGZW1JZ3JKYThhWjE0Q29KNTJIMnhXMlhJUQ?oc=5"
@@ -2199,7 +2204,7 @@
           "pos": 8,
           "nombre": "Falsa oferta laboral",
           "act": 45,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "Chequeado",
           "url": "https://chequeado.com/el-explicador/estafas-virtuales-como-pueden-enganarte-con-mensajes-del-extranjero-que-ofrecen-trabajo-y-que-podes-hacer-para-evitar-caer-en-el-engano/"
@@ -2231,8 +2236,8 @@
       "totalModalidades": 19,
       "internacionales": 9,
       "riesgo": {
-        "alto": 6,
-        "medio": 4,
+        "alto": 10,
+        "medio": 0,
         "bajo": 0
       },
       "top": [
@@ -2285,7 +2290,7 @@
           "pos": 6,
           "nombre": "Falsa oferta laboral",
           "act": 92,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "REDES",
           "fuente": "Chequeado",
           "url": "https://chequeado.com/el-explicador/estafas-virtuales-como-pueden-enganarte-con-mensajes-del-extranjero-que-ofrecen-trabajo-y-que-podes-hacer-para-evitar-caer-en-el-engano/"
@@ -2294,7 +2299,7 @@
           "pos": 7,
           "nombre": "Phishing de servicios (luz, gas, agua)",
           "act": 87,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "Chequeado",
           "url": "https://chequeado.com/ultimas-noticias/alerta-estafa-es-falso-el-supuesto-descuento-de-la-empresa-ecogas-para-jubilados/"
@@ -2303,7 +2308,7 @@
           "pos": 8,
           "nombre": "Vendedor falso en marketplace",
           "act": 80,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "MARKETPLACE",
           "fuente": "alertadigital.ar",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWWdyRFBuMjVidkRsUl9mOEV1M1RZd2JQazBGXzZveGRGSXF5bmVqcnBEUXN3ZUxqc0dBQk83R2Z0NE52cDEzanIwQXdQVHRxbWI3aExpWjNLa3VwT2RZZWFTWlVmTGJHbXV4d3c0VjF4OTZ6N1hTVndDRjJHRTM4Qzh5OHZLM2twb3hFMTRTNzIxVnp6LS1UeWVtVFY4T1oyMjNCZm9zOWdTLTZ3THBabkRTeWc3N1BlaWVUXzY1SDJFTmFWQ090ZHpQaEZhbG1yWWNuZUZLb3pRd9IB3wFBVV95cUxPOS05dzZlV2RzdVh2R1pIVldHb1JWR2ROS0dvNEhCVHFSS3p5NERkVUxhZFFQdXVnbTJxM18wb0kxNHg0MDZkUU5YcDNrV0wzTG1qZHZ2SWwtdzlVZjZjeEhnZ2gzMVJQaXRGb2FQVWU5UFNMc09tNi1lX2dZU0NrV0gxOFJ4eE1FZ1ViZGRCbG96STNLdDJiczhEYTNEVDhzY1dMWGVRbkkyOFZpODhielY3MFJnLUItNTJLTUJvVURkSEUwcFJRUGV3eE9GRk9GUlZuWktCU0JaTUpLcU1R?oc=5"
@@ -2321,7 +2326,7 @@
           "pos": 10,
           "nombre": "Phishing de ANSES",
           "act": 75,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "News",
           "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRDNhOXBwOVFrdGo4MVZqV3NPZ2t0SjVjMDY0Qm81Znp3YjNBeHlpdmRERlJuUVdHbHRUWWZIM1V4XzdjUFpXMjZOV2NBY0ZmZS1yaW4yWXdlWVBzZ2lPTXBJdDlBamU5eHlmMUJ0ZU5SWjdUdlBkdktxS2VqWlZPRFdfQTAtWmdicVJndFVQenVHSWdQbXVqcFgyUlBFdFhFd2EyNWFxaXdDa1NVUUZ0WWRtd3BBLTRuSmE3N2lvcjNYYXpTY1F6NmFpaEdkOWZFMlRYek44WmRCQnhieXp1aEtiZ1ZtcHYyVlNHX0ZYemVKWmN6eGNPVzdZYmx2dFJSRGlEbUFfWjhHVFZrMEs2YlUwNnFwQdIBmwJBVV95cUxNaUJFTWFzTEltcDVYT0tRR1BqeG9CTDFaOW8xZHRBUzJ2ckw3VDZLd1NpajNJYWdLelljVk0zZFNxZWt3VnRISkJiYTRjeFVfUjJWdVdzbXFOVURfM0RFbFpjcVFrRGt0Q3l4Mmowb2xGeVJyXzhaM3pzX3cwczRIM3NGX3YwczZlanNaakxpTXpSUWdGR0FkT19adlZKa0R0R1c3eHprUjlkcTFmX1JwSjRDQV82RG84NjlxQThqOXloQUhjS3R4eEhuWFBIaWN5ZTdyQTZOTzlYd1F3VTZod3BoYUJTdV9meENGMWwzRXRSQ0dmVm4wSHkzNkRIeEdmR214a29BOW4xdWpGZ0YxUThFTms3R0tXMktN?oc=5"
