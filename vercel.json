@@ -194,7 +194,7 @@
       ]
     },
     {
-      "source": "/servicios(/.*)?",
+      "source": "/(servicios|simulacro)(/.*)?",
       "headers": [
         {
           "key": "Content-Security-Policy",
@@ -268,6 +268,14 @@
     {
       "source": "/servicios",
       "destination": "/servicios/index.html"
+    },
+    {
+      "source": "/servicios/simulacro",
+      "destination": "/servicios/simulacro/index.html"
+    },
+    {
+      "source": "/simulacro",
+      "destination": "/servicios/simulacro/index.html"
     },
     {
       "source": "/favicon.ico",
