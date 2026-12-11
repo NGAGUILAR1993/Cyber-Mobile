@@ -25,9 +25,9 @@ Descartados al buscar: Multitravel y SE Viajes (solo WhatsApp), Estudio Durante 
 
 Hola, ¿cómo están?
 
-Les escribo porque [ESTUDIOS CONTABLES / INMOBILIARIAS] son hoy uno de los blancos preferidos de las estafas por mail y WhatsApp: un falso aviso de ARCA, un "cambio de cuenta" de un proveedor o un mensaje del banco alcanzan para que alguien del equipo haga clic o transfiera.
+Les escribo porque [ESTUDIOS CONTABLES / INMOBILIARIAS] son hoy uno de los blancos preferidos de las estafas por mail y WhatsApp: un falso aviso de un trámite o un "cambio de cuenta" de un proveedor alcanzan para que alguien del equipo haga clic o transfiera.
 
-En Cyber Mobile armamos un **simulacro antiestafa**: con autorización de la dirección, le mandamos al equipo un mensaje falso y controlado, medimos quién cae (sin pedir claves ni datos), damos un taller de una hora con los casos que circulan hoy y entregamos un informe por área. Después el equipo queda con Vera, nuestro asistente de IA, para consultar cualquier mensaje dudoso por WhatsApp.
+En Cyber Mobile armamos un **simulacro antiestafa**: con autorización de la dirección, el equipo recibe un mensaje de prueba controlado, medimos quién lo detecta (sin pedir claves ni datos), damos un taller de una hora con los casos que circulan hoy y entregamos un informe por área con un plan de mejoras. Todo lleva 3 semanas. Después el equipo queda con Vera, nuestro asistente de IA, para consultar cualquier mensaje dudoso por WhatsApp.
 
 Estamos haciendo los tres primeros a precio de lanzamiento. Los detalles están acá: www.cybermobile.com.ar/simulacro
 

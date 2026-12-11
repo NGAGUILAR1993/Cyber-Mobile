@@ -4,90 +4,105 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Simulacro antiestafa para equipos de trabajo | Cyber Mobile</title>
-<meta name="description" content="Probamos a tu equipo con un mensaje de estafa real y controlado, medimos quién cae y lo entrenamos. Taller, informe y Vera para el día a día.">
+<meta name="description" content="Medimos cómo reacciona tu equipo ante un mensaje de estafa controlado, lo entrenamos y te entregamos un informe con mejoras. Con autorización y sin pedir datos.">
 <link rel="canonical" href="https://www.cybermobile.com.ar/simulacro">
 <meta name="robots" content="index, follow">
-<meta property="og:title" content="Simulacro antiestafa: ¿cuántos de tu equipo caerían?">
-<meta property="og:description" content="Un mensaje falso controlado, un taller y un informe claro. Para PyMEs, estudios y organizaciones de Argentina.">
+<meta property="og:title" content="Simulacro antiestafa para equipos de trabajo">
+<meta property="og:description" content="Un ejercicio controlado, un taller y un informe claro. Para PyMEs, estudios y organizaciones de Argentina.">
 <meta property="og:url" content="https://www.cybermobile.com.ar/simulacro">
 <style>
-  @font-face{ font-family:"Anton"; src:url("/tarjetas/fuentes/Anton-Regular.ttf") format("truetype"); font-display:swap; }
-  :root{ --crema:#f1ebdf; --negro:#0b0b0b; --rojo:#ff2d1f; --ama:#ffd400; --verde:#19e66b; --gris:#4a463f; --linea:#d8cfbf; }
+  @font-face{ font-family:"Space Grotesk"; src:url("/tarjetas/fuentes/SpaceGrotesk-Regular.ttf") format("truetype"); font-weight:400; font-display:swap; }
+  @font-face{ font-family:"Space Grotesk"; src:url("/tarjetas/fuentes/SpaceGrotesk-Bold.ttf") format("truetype"); font-weight:700; font-display:swap; }
+  :root{ --bg:#05070D; --bg2:#0A0F1C; --panel:#0C1322; --line:rgba(148,163,184,.16); --txt:#E6EDF7; --txt2:#C3CEDD; --muted:#8C9AB0; --acc:#22D3EE; --ink:#04121A; --rojo:#ff4d5e; --ama:#ffd166; --verde:#2ee59d; }
   *{ box-sizing:border-box; }
-  body{ margin:0; background:var(--crema); color:var(--negro); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased; }
-  a{ color:inherit; }
-  .wrap{ max-width:1040px; margin:0 auto; padding:0 20px; }
-  .tit{ font-family:"Anton",Impact,"Arial Narrow",sans-serif; font-weight:400; text-transform:uppercase; line-height:1.02; letter-spacing:-.005em; margin:0; }
-  header.top{ background:var(--negro); color:var(--crema); }
-  header.top .wrap{ display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:60px; flex-wrap:wrap; }
-  .brand{ font-weight:800; letter-spacing:.12em; font-size:15px; text-decoration:none; }
-  .brand span{ color:var(--ama); }
-  nav.top a{ color:#cfc7b8; font-size:14px; margin-left:18px; text-decoration:none; }
-  .hero{ background:var(--negro); color:var(--crema); padding:44px 0 56px; }
-  .sello{ display:inline-block; background:var(--ama); color:var(--negro); font-weight:800; font-size:14px; padding:4px 10px; transform:rotate(-1.5deg); margin-bottom:18px; }
-  .hero h1{ font-size:clamp(44px,7.5vw,92px); }
-  .hero h1 em{ font-style:normal; color:var(--rojo); }
-  .hero .lead{ font-size:clamp(18px,2vw,21px); max-width:640px; margin:20px 0 26px; color:#e9e2d4; }
-  .btn{ display:inline-block; background:var(--ama); color:var(--negro); font-weight:800; text-decoration:none; padding:15px 28px; font-size:17px; }
-  .btn:hover{ background:#fff; }
-  .hero .dato{ margin-top:30px; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; max-width:820px; }
-  .hero .dato div{ border-top:3px solid var(--crema); padding-top:10px; font-size:15px; color:#cfc7b8; }
-  .hero .dato b{ display:block; font-family:"Anton",Impact,sans-serif; font-weight:400; font-size:34px; color:var(--crema); line-height:1.1; }
-  section{ padding:56px 0; }
-  h2.tit{ font-size:clamp(32px,4.6vw,52px); margin-bottom:22px; }
-  .marca{ background:linear-gradient(transparent 58%,var(--ama) 58%); padding:0 3px; }
-  .pasos{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; border-top:4px solid var(--negro); }
-  .paso{ padding:22px 18px 0 0; position:relative; }
-  .paso::before{ content:""; position:absolute; top:-13px; left:0; width:22px; height:22px; border-radius:50%; background:var(--ama); border:4px solid var(--negro); }
-  .paso .n{ font-family:"Anton",Impact,sans-serif; font-size:18px; color:var(--rojo); margin-top:8px; }
-  .paso h3{ margin:4px 0 6px; font-size:19px; }
-  .paso p{ margin:0; color:var(--gris); font-size:16px; }
-  .rojo{ background:var(--rojo); color:#fff; }
-  .rojo .grid2{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:32px; align-items:start; }
-  .rojo ul{ margin:0; padding-left:20px; }
-  .rojo li{ margin-bottom:10px; }
-  .informe{ background:var(--crema); color:var(--negro); padding:22px; box-shadow:8px 8px 0 var(--negro); }
-  .informe .t{ font-weight:800; margin-bottom:12px; }
-  .fila{ display:grid; grid-template-columns:minmax(0,9em) minmax(0,1fr) 3.5em; gap:10px; align-items:center; font-size:15px; margin-bottom:8px; }
-  .barra{ height:18px; background:var(--linea); position:relative; }
-  .barra i{ position:absolute; inset:0 auto 0 0; background:var(--rojo); }
-  .fila b{ text-align:right; }
-  .informe .pie{ font-size:13px; color:var(--gris); margin-top:10px; }
-  .planes{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
-  .plan{ background:#fff8ec; border:2px solid var(--negro); padding:26px; display:flex; flex-direction:column; }
-  .plan h3{ margin:0 0 4px; font-size:22px; }
-  .plan .para{ color:var(--gris); margin:0 0 14px; }
-  .precio{ font-family:"Anton",Impact,sans-serif; font-size:46px; line-height:1; }
-  .antes{ text-decoration:line-through; color:var(--gris); font-size:17px; margin-left:6px; }
-  .plan ul{ padding-left:20px; margin:16px 0 0; }
-  .plan li{ margin-bottom:6px; }
-  .lanz{ background:var(--ama); padding:16px 20px; margin-top:18px; font-weight:600; }
-  .nota{ color:var(--gris); font-size:15px; margin-top:12px; }
-  .reglas{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
-  .regla{ border-top:3px solid var(--negro); padding-top:12px; }
-  .regla h3{ margin:0 0 6px; font-size:18px; }
-  .regla p{ margin:0; color:var(--gris); font-size:16px; }
-  .verde{ background:var(--verde); }
-  .verde p{ max-width:720px; font-size:18px; }
-  .faq details{ border-bottom:1px solid var(--linea); padding:14px 0; }
-  .faq summary{ font-weight:700; cursor:pointer; }
-  .faq p{ margin:8px 0 0; color:var(--gris); }
-  .contacto{ background:var(--negro); color:var(--crema); }
-  .contacto .sub{ color:#cfc7b8; margin:0 0 22px; max-width:640px; }
+  body{ margin:0; background:var(--bg); color:var(--txt); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--acc); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:1060px; margin:0 auto; padding:0 20px; }
+  h1,h2,h3{ font-family:"Space Grotesk",system-ui,sans-serif; line-height:1.15; margin:0; }
+  header.top{ border-bottom:1px solid var(--line); }
+  header.top .wrap{ display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:64px; flex-wrap:wrap; }
+  .brand{ font-weight:800; letter-spacing:.14em; font-size:15px; color:var(--txt); }
+  .brand span{ color:var(--acc); }
+  nav.top a{ color:var(--muted); font-size:14px; margin-left:18px; }
+  section{ padding:56px 0; border-bottom:1px solid var(--line); }
+  .hero{ padding:60px 0 56px; background:radial-gradient(900px 420px at 80% -10%, rgba(34,211,238,.14), transparent 70%); }
+  .hero .grid{ display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:40px; align-items:center; }
+  .chip{ display:inline-block; color:var(--acc); border:1px solid rgba(34,211,238,.4); border-radius:999px; padding:4px 12px; font-size:14px; margin-bottom:16px; }
+  .hero h1{ font-size:clamp(34px,5vw,54px); font-weight:700; }
+  .hero h1 em{ font-style:normal; color:var(--acc); }
+  .lead{ color:var(--txt2); font-size:19px; margin:18px 0 26px; max-width:580px; }
+  .btn{ display:inline-block; background:var(--acc); color:var(--ink); font-weight:700; border-radius:999px; padding:14px 28px; }
+  .btn:hover{ text-decoration:none; filter:brightness(1.1); }
+  .btn2{ display:inline-block; margin-left:14px; color:var(--txt2); font-weight:600; }
+  .resumen{ background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:22px; }
+  .resumen .t{ color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .kpi{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+  .kpi div{ border-top:2px solid var(--acc); padding-top:8px; color:var(--txt2); font-size:15px; }
+  .kpi b{ display:block; font-family:"Space Grotesk",sans-serif; font-size:30px; color:var(--txt); line-height:1.1; }
+  h2{ font-size:clamp(26px,3.4vw,36px); margin-bottom:10px; }
+  .sub{ color:var(--txt2); max-width:700px; margin:0 0 28px; }
+  .fases{ display:grid; gap:12px; }
+  .fase{ display:grid; grid-template-columns:150px minmax(0,1fr) minmax(0,15em); gap:20px; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px 20px; align-items:start; }
+  .fase .cuando{ font-family:"Space Grotesk",sans-serif; color:var(--acc); font-weight:700; }
+  .fase .cuando small{ display:block; color:var(--muted); font-weight:400; font-family:system-ui,sans-serif; font-size:14px; }
+  .fase h3{ font-size:19px; margin-bottom:4px; }
+  .fase p{ margin:0; color:var(--txt2); font-size:16px; }
+  .fase .ent{ font-size:15px; color:var(--muted); }
+  .fase .ent b{ display:block; color:var(--txt); font-weight:600; }
+  .metricas{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+  .met{ background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px; }
+  .met h3{ font-size:18px; margin-bottom:6px; }
+  .met p{ margin:0; color:var(--txt2); font-size:15px; }
+  .met.bien{ border-color:rgba(46,229,157,.45); }
+  .nota{ color:var(--muted); font-size:15px; margin-top:14px; }
+  .informe{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:28px; align-items:start; }
+  .informe ol{ margin:0; padding-left:20px; color:var(--txt2); }
+  .informe li{ margin-bottom:10px; }
+  .informe li b{ color:var(--txt); }
+  .muestra{ background:#f4f7fb; color:#0b1220; border-radius:12px; padding:22px; box-shadow:0 0 0 1px var(--line); }
+  .muestra .h{ display:flex; justify-content:space-between; gap:10px; font-size:13px; color:#5b6678; border-bottom:1px solid #d6dde8; padding-bottom:10px; margin-bottom:12px; }
+  .muestra .nivel{ display:inline-block; background:#ffe3a3; color:#5a3b00; font-weight:700; font-size:14px; padding:3px 10px; border-radius:6px; margin-bottom:12px; }
+  .fila{ display:grid; grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 4.2em; gap:10px; align-items:center; font-size:14px; margin-bottom:8px; }
+  .barra{ height:14px; background:#dfe5ee; border-radius:7px; position:relative; overflow:hidden; }
+  .barra i{ position:absolute; inset:0 auto 0 0; background:#e0475a; border-radius:7px; }
+  .barra i.ok{ background:#17a673; }
+  .fila b{ text-align:right; white-space:nowrap; }
+  .muestra .acc{ font-size:14px; margin-top:12px; }
+  .muestra .acc b{ display:block; margin-bottom:4px; }
+  .muestra .pie{ font-size:12px; color:#6b7587; margin-top:10px; }
+  .benef{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+  .benef div{ border-left:3px solid var(--acc); padding:4px 0 4px 14px; color:var(--txt2); font-size:16px; }
+  .benef b{ display:block; color:var(--txt); font-size:17px; margin-bottom:4px; }
+  .reglas{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+  .regla{ background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px; }
+  .regla h3{ font-size:17px; margin-bottom:6px; }
+  .regla p{ margin:0; color:var(--txt2); font-size:15px; }
+  .planes{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+  .plan{ background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:24px; }
+  .plan h3{ font-size:21px; }
+  .plan .para{ color:var(--muted); margin:4px 0 14px; font-size:15px; }
+  .precio{ font-family:"Space Grotesk",sans-serif; font-size:40px; font-weight:700; }
+  .antes{ text-decoration:line-through; color:var(--muted); font-size:16px; margin-left:8px; }
+  .plan ul{ padding-left:20px; margin:14px 0 0; color:var(--txt2); }
+  .lanz{ margin-top:16px; border:1px solid rgba(34,211,238,.4); background:rgba(34,211,238,.08); border-radius:12px; padding:14px 18px; }
+  .faq details{ border-bottom:1px solid var(--line); padding:14px 0; }
+  .faq summary{ font-weight:600; cursor:pointer; }
+  .faq p{ margin:8px 0 0; color:var(--txt2); }
+  .contacto{ background:var(--bg2); border-bottom:0; }
   form{ max-width:640px; }
   form .row{ margin-bottom:16px; }
-  label{ display:block; font-size:15px; margin-bottom:6px; font-weight:600; }
-  input,select,textarea{ width:100%; background:#171613; border:1px solid #3a362f; color:var(--crema); font:inherit; padding:12px 14px; }
-  input:focus,select:focus,textarea:focus{ outline:2px solid var(--ama); outline-offset:1px; }
+  label{ display:block; font-size:15px; color:var(--txt2); margin-bottom:6px; font-weight:600; }
+  input,textarea{ width:100%; background:#0a1017; border:1px solid var(--line); border-radius:10px; color:var(--txt); font:inherit; padding:12px 14px; }
+  input:focus,textarea:focus{ outline:2px solid var(--acc); outline-offset:1px; }
   textarea{ min-height:110px; resize:vertical; }
   .hp{ position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
-  button.enviar{ background:var(--ama); color:var(--negro); border:0; padding:15px 30px; font-weight:800; font-size:17px; cursor:pointer; }
-  button.enviar:hover{ background:#fff; }
-  .inst{ color:#cfc7b8; font-size:15px; margin-top:16px; }
-  footer{ background:var(--negro); color:#9d968a; font-size:14px; padding:24px 0 34px; border-top:1px solid #2a2722; }
-  footer a{ color:#cfc7b8; }
-  @media(max-width:820px){ .pasos{ grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:34px; } .rojo .grid2,.planes,.reglas{ grid-template-columns:minmax(0,1fr); } }
-  @media(max-width:520px){ .pasos,.hero .dato{ grid-template-columns:minmax(0,1fr); } .fila{ grid-template-columns:minmax(0,1fr) 3em; } .fila .barra{ grid-column:1/-1; grid-row:2; } }
+  button.enviar{ background:var(--acc); color:var(--ink); border:0; border-radius:999px; padding:14px 30px; font-weight:700; font-size:16px; cursor:pointer; }
+  footer{ color:var(--muted); font-size:14px; padding:26px 0 34px; border-top:1px solid var(--line); }
+  footer a{ color:var(--muted); }
+  @media(max-width:900px){ .metricas,.reglas{ grid-template-columns:repeat(2,minmax(0,1fr)); } .fase{ grid-template-columns:minmax(0,1fr); gap:6px; } }
+  @media(max-width:760px){ .hero .grid,.informe,.planes,.benef{ grid-template-columns:minmax(0,1fr); } .btn2{ display:block; margin:14px 0 0; } }
+  @media(max-width:480px){ .metricas,.reglas{ grid-template-columns:minmax(0,1fr); } .fila{ grid-template-columns:minmax(0,1fr) 3em; } .fila .barra{ grid-column:1/-1; grid-row:2; } }
 </style>
 </head>
 <body>
@@ -104,116 +119,143 @@
 
 <main>
   <section class="hero">
-    <div class="wrap">
-      <span class="sello">Simulacro antiestafa</span>
-      <h1 class="tit">¿Cuántos de tu equipo <em>harían clic?</em></h1>
-      <p class="lead">Le mandamos a tu equipo un mensaje de estafa real y controlado, medimos quién cae y lo entrenamos con casos argentinos. Sin robar nada, sin pedir claves, con tu autorización.</p>
-      <a class="btn" href="#contacto">Quiero un simulacro</a>
-      <div class="dato">
-        <div><b>1 semana</b>de simulacro, sin frenar el trabajo</div>
-        <div><b>60 min</b>de taller con los casos que circulan hoy</div>
-        <div><b>1 informe</b>claro, para el dueño o la dirección</div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <h2 class="tit">Así funciona</h2>
-      <div class="pasos">
-        <div class="paso"><div class="n">Paso 1</div><h3>Charla y autorización</h3><p>20 minutos por videollamada. Elegimos el escenario y firmás la autorización. Nadie del equipo se entera antes.</p></div>
-        <div class="paso"><div class="n">Paso 2</div><h3>El mensaje llega</h3><p>Durante una semana el equipo recibe por mail o WhatsApp una estafa típica (falso banco, falso proveedor, falsa ARCA). El link solo avisa "esto fue un simulacro".</p></div>
-        <div class="paso"><div class="n">Paso 3</div><h3>Taller</h3><p>Una hora, virtual o presencial en CABA y GBA. Mostramos qué pasó, sin señalar a nadie, y cómo detectar las estafas del <a href="/observatorio">Observatorio</a>.</p></div>
-        <div class="paso"><div class="n">Paso 4</div><h3>Informe y Vera</h3><p>Recibís el informe con los resultados y las mejoras concretas, y el equipo tiene a <a href="/agente">Vera</a> en el WhatsApp para consultar cualquier mensaje dudoso.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="rojo">
-    <div class="wrap grid2">
+    <div class="wrap grid">
       <div>
-        <h2 class="tit">El punto débil no es la computadora</h2>
-        <ul>
-          <li>Las estafas que más dinero se llevan no rompen ningún sistema: engañan a una persona con un mensaje creíble.</li>
-          <li>Un pago a un CBU falso, una clave entregada por WhatsApp o un mail de "cambio de cuenta del proveedor" alcanzan para un daño serio.</li>
-          <li>Un antivirus no frena eso. Lo frena un equipo que sabe reconocerlo y tiene a quién preguntar.</li>
-        </ul>
+        <span class="chip">Servicio para equipos de trabajo</span>
+        <h1>Simulacro antiestafa: medí cómo reacciona tu equipo <em>antes de que pase de verdad</em></h1>
+        <p class="lead">Con tu autorización, el equipo recibe un mensaje de prueba controlado. Medimos quién lo detecta y quién no, damos un taller con casos argentinos y te entregamos un informe con un plan de mejoras. Sin pedir datos y sin exponer a nadie.</p>
+        <a class="btn" href="#contacto">Pedir un simulacro</a>
+        <a class="btn2" href="#metodologia">Ver la metodología</a>
       </div>
-      <div class="informe" aria-label="Ejemplo de informe">
-        <div class="t">Así se ve el informe (ejemplo)</div>
-        <div class="fila"><span>Abrieron el mensaje</span><div class="barra"><i style="width:83%"></i></div><b>10/12</b></div>
-        <div class="fila"><span>Hicieron clic</span><div class="barra"><i style="width:42%"></i></div><b>5/12</b></div>
-        <div class="fila"><span>Respondieron el mensaje</span><div class="barra"><i style="width:25%"></i></div><b>3/12</b></div>
-        <div class="fila"><span>Lo reportaron</span><div class="barra"><i style="width:8%;background:#19a84f"></i></div><b>1/12</b></div>
-        <div class="pie">Números de ejemplo para mostrar el formato. El informe real no incluye nombres: se presenta por área.</div>
+      <div class="resumen" aria-label="Resumen del servicio">
+        <div class="t">El servicio en números</div>
+        <div class="kpi">
+          <div><b>3 semanas</b>de principio a fin</div>
+          <div><b>5 días</b>de ejercicio, sin frenar el trabajo</div>
+          <div><b>60 min</b>de taller para todo el equipo</div>
+          <div><b>30 días</b>de Vera para consultar mensajes</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="metodologia">
+    <div class="wrap">
+      <h2>Metodología</h2>
+      <p class="sub">Cinco etapas con una entrega concreta en cada una. La dirección aprueba todo antes del envío y puede frenar el ejercicio cuando quiera.</p>
+      <div class="fases">
+        <div class="fase"><div class="cuando">Etapa 1<small>Días 1 a 3</small></div><div><h3>Diagnóstico y autorización</h3><p>Reunión de 30 minutos con la dirección: qué canales usa el equipo, quién maneja pagos y proveedores, qué incidentes hubo. Definimos alcance, áreas y fechas.</p></div><div class="ent"><b>Entrega</b>Acta de autorización firmada</div></div>
+        <div class="fase"><div class="cuando">Etapa 2<small>Días 4 a 7</small></div><div><h3>Diseño del escenario</h3><p>Elegimos uno o dos escenarios basados en las modalidades que releva el Observatorio de Fraude Digital. Usamos remitentes propios, nunca la identidad de un banco, un organismo o un proveedor real.</p></div><div class="ent"><b>Entrega</b>Escenario aprobado por la dirección</div></div>
+        <div class="fase"><div class="cuando">Etapa 3<small>Semana 2</small></div><div><h3>Ejercicio</h3><p>Durante cinco días hábiles el equipo recibe el mensaje por mail o WhatsApp. Si alguien abre el enlace, ve un aviso de que fue un simulacro y las señales que tendría que haber notado.</p></div><div class="ent"><b>Entrega</b>Aviso de cierre a la dirección</div></div>
+        <div class="fase"><div class="cuando">Etapa 4<small>Semana 3</small></div><div><h3>Taller</h3><p>Una hora, virtual o presencial en CABA y GBA: qué pasó en el simulacro, las estafas que más circulan hoy, cinco señales para detectarlas, cómo consultar con Vera y el protocolo frenar, verificar y reportar.</p></div><div class="ent"><b>Entrega</b>Material para compartir con el equipo</div></div>
+        <div class="fase"><div class="cuando">Etapa 5<small>Semana 3</small></div><div><h3>Informe y seguimiento</h3><p>Presentamos los resultados en una reunión de 20 minutos. El equipo queda con Vera durante 30 días y a los 6 meses se puede repetir con otro escenario para medir la mejora.</p></div><div class="ent"><b>Entrega</b>Informe en PDF y plan de 90 días</div></div>
       </div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <h2 class="tit">Precios</h2>
+      <h2>Qué medimos</h2>
+      <p class="sub">Cuatro indicadores simples, siempre agrupados por área y nunca con nombres en el informe.</p>
+      <div class="metricas">
+        <div class="met"><h3>Clics</h3><p>Cuántas personas habrían seguido el enlace del engaño.</p></div>
+        <div class="met"><h3>Respuestas</h3><p>Cuántas contestaron el mensaje, que es la puerta a la segunda etapa de una estafa.</p></div>
+        <div class="met bien"><h3>Reportes</h3><p>Cuántas avisaron a su responsable o lo consultaron con Vera. Es lo que queremos que crezca.</p></div>
+        <div class="met bien"><h3>Tiempo de alerta</h3><p>Cuánto tardó el equipo en dar el primer aviso desde el envío.</p></div>
+      </div>
+      <p class="nota">No medimos si se abrió un mail: esos métodos no son confiables y son invasivos.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap informe">
+      <div>
+        <h2>El informe</h2>
+        <p class="sub">Pensado para que la dirección lo lea en cinco minutos y sepa qué hacer.</p>
+        <ol>
+          <li><b>Resumen de una página:</b> nivel de riesgo, tres hallazgos y tres acciones prioritarias.</li>
+          <li><b>Resultados por indicador y por área,</b> con gráficos.</li>
+          <li><b>Lo que el equipo hizo bien,</b> para reforzarlo.</li>
+          <li><b>Recomendaciones concretas,</b> como verificar por teléfono todo cambio de cuenta de un proveedor o definir un canal único para reportar mensajes dudosos.</li>
+          <li><b>Plan de 90 días</b> y anexo con la metodología usada.</li>
+        </ol>
+      </div>
+      <div class="muestra" aria-label="Ejemplo de la primera página del informe">
+        <div class="h"><span>Informe de simulacro · Resumen</span><span>Ejemplo</span></div>
+        <div class="nivel">Nivel de riesgo: medio</div>
+        <div class="fila"><span>Hicieron clic</span><div class="barra"><i style="width:33%"></i></div><b>4/12</b></div>
+        <div class="fila"><span>Respondieron</span><div class="barra"><i style="width:17%"></i></div><b>2/12</b></div>
+        <div class="fila"><span>Lo reportaron</span><div class="barra"><i class="ok" style="width:25%"></i></div><b>3/12</b></div>
+        <div class="fila"><span>Primer aviso</span><div class="barra"><i class="ok" style="width:40%"></i></div><b>47 min</b></div>
+        <div class="acc"><b>Acciones prioritarias</b>1. Verificar por teléfono todo cambio de CBU. 2. Canal único para reportar. 3. Verificación en dos pasos en WhatsApp.</div>
+        <div class="pie">Datos de ejemplo para mostrar el formato.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Qué gana tu organización</h2>
+      <div class="benef">
+        <div><b>Un número real</b>Saber cuál es el riesgo del equipo, en lugar de suponerlo.</div>
+        <div><b>Un equipo entrenado</b>Con las estafas que circulan hoy en Argentina, no con ejemplos de otro país.</div>
+        <div><b>Un procedimiento claro</b>Qué hacer ante un pedido de pago, un cambio de cuenta o un mensaje urgente.</div>
+        <div><b>Respaldo ante clientes</b>Evidencia de que la organización se ocupa de la seguridad.</div>
+        <div><b>Ayuda en el día a día</b>Vera en el WhatsApp del equipo para consultar cualquier mensaje dudoso.</div>
+        <div><b>Mejora medible</b>Si se repite a los 6 meses, la comparación muestra el avance.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Reglas claras</h2>
+      <div class="reglas">
+        <div class="regla"><h3>Solo con autorización</h3><p>Acta firmada por la dirección, con alcance y fechas. Nunca a espaldas de quien dirige.</p></div>
+        <div class="regla"><h3>No pedimos datos</h3><p>El ejercicio no captura contraseñas, tarjetas ni dinero. Solo registra clics, respuestas y reportes.</p></div>
+        <div class="regla"><h3>Sin suplantar a nadie</h3><p>Remitentes propios de Cyber Mobile y sin temas sensibles como salud, sueldos o despidos.</p></div>
+        <div class="regla"><h3>Datos cuidados</h3><p>Tratamiento según la Ley 25.326. Los datos individuales se borran a los 30 días del informe.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Precios</h2>
       <div class="planes">
         <div class="plan">
           <h3>Simulacro Equipo</h3>
-          <p class="para">Hasta 15 personas. Ideal para estudios, comercios y PyMEs chicas.</p>
+          <p class="para">Hasta 15 personas. Para estudios, comercios y PyMEs chicas.</p>
           <div><span class="precio">$175.000</span><span class="antes">$290.000</span></div>
-          <ul>
-            <li>1 escenario (mail o WhatsApp)</li>
-            <li>Taller de 60 minutos</li>
-            <li>Informe con resultados y mejoras</li>
-            <li>Vera para el equipo durante 30 días</li>
-          </ul>
+          <ul><li>1 escenario, por mail o WhatsApp</li><li>Taller de 60 minutos</li><li>Informe con plan de 90 días</li><li>Vera para el equipo durante 30 días</li></ul>
         </div>
         <div class="plan">
           <h3>Simulacro Organización</h3>
           <p class="para">Hasta 40 personas. Para PyMEs, entidades y oficinas con varias áreas.</p>
           <div><span class="precio">$325.000</span><span class="antes">$540.000</span></div>
-          <ul>
-            <li>2 escenarios (mail y WhatsApp)</li>
-            <li>Taller de 60 minutos y material para compartir</li>
-            <li>Informe por área con plan de mejoras</li>
-            <li>Vera para el equipo durante 30 días</li>
-          </ul>
+          <ul><li>2 escenarios, por mail y WhatsApp</li><li>Taller de 60 minutos y material para compartir</li><li>Informe por área con plan de 90 días</li><li>Vera para el equipo durante 30 días</li></ul>
         </div>
       </div>
       <div class="lanz">Precio de lanzamiento para los primeros 3 simulacros, a cambio de poder contar el resultado como caso, sin nombres ni datos de la organización.</div>
-      <p class="nota">Más de 40 personas o varias sedes: lo cotizamos a medida. Precios finales en pesos argentinos. Se factura al comenzar.</p>
-    </div>
-  </section>
-
-  <section style="padding-top:0">
-    <div class="wrap">
-      <h2 class="tit">Reglas claras</h2>
-      <div class="reglas">
-        <div class="regla"><h3>Solo con autorización</h3><p>Trabajamos con autorización escrita de quien dirige la organización. Nunca a espaldas de la dirección.</p></div>
-        <div class="regla"><h3>No pedimos claves</h3><p>El simulacro nunca captura contraseñas, datos de tarjetas ni dinero. Solo registra si hubo clic y si se reportó.</p></div>
-        <div class="regla"><h3>Sin exponer a nadie</h3><p>El objetivo es aprender, no castigar. El informe se presenta por área y los datos se tratan según la Ley 25.326.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="verde">
-    <div class="wrap">
-      <h2 class="tit">Quién está detrás</h2>
-      <p>Cyber Mobile es un proyecto argentino de ciberseguridad creado por el Mg. Germán Aguilar. Creamos <a href="/agente">Vera</a>, un agente con IA que analiza links, CBU, capturas y audios sospechosos por WhatsApp, y el <a href="/observatorio">Observatorio de Fraude Digital</a>, el ranking mensual de las estafas que más circulan en Argentina. Los escenarios del simulacro salen de esos casos reales.</p>
+      <p class="nota">Más de 40 personas o varias sedes: lo cotizamos a medida. Precios finales en pesos argentinos.</p>
     </div>
   </section>
 
   <section class="faq">
     <div class="wrap">
-      <h2 class="tit">Preguntas frecuentes</h2>
-      <details><summary>¿El equipo se va a enojar?</summary><p>Si se presenta bien, no. El taller explica que cualquiera puede caer y que el objetivo es cuidar a la organización y a cada persona, también en su vida personal.</p></details>
+      <h2>Preguntas frecuentes</h2>
+      <details><summary>¿Cuánto tiempo le lleva a la organización?</summary><p>Una reunión de 30 minutos al principio, la aprobación del escenario, una hora de taller para el equipo y 20 minutos para ver el informe. El ejercicio corre solo y no frena el trabajo.</p></details>
+      <details><summary>¿Cómo se le cuenta al equipo?</summary><p>Al terminar el ejercicio, todo el equipo sabe que fue un simulacro y el taller explica qué pasó, sin nombres. Se presenta como un entrenamiento para cuidar a la organización y a cada persona, también fuera del trabajo.</p></details>
       <details><summary>¿Hace falta instalar algo?</summary><p>No. Los mensajes llegan a los canales habituales y Vera se usa desde WhatsApp. No tocamos los sistemas de la organización.</p></details>
-      <details><summary>¿Qué pasa si alguien carga datos?</summary><p>No puede: la página del simulacro no tiene campos. Al hacer clic, la persona ve un aviso de que fue un simulacro y qué señales tendría que haber visto.</p></details>
+      <details><summary>¿Qué pasa si alguien abre el enlace?</summary><p>Ve un aviso de que fue un simulacro y las señales que tenía el mensaje. La página no tiene campos para cargar datos.</p></details>
       <details><summary>¿Se puede repetir?</summary><p>Sí. Lo recomendable es cada 6 meses con un escenario nuevo, para medir si el equipo mejoró.</p></details>
     </div>
   </section>
 
   <section class="contacto" id="contacto">
     <div class="wrap">
-      <h2 class="tit">Pedí tu simulacro</h2>
-      <p class="sub">Contanos cuántas personas son y te escribimos para coordinar la charla de 20 minutos.</p>
+      <h2>Pedí tu simulacro</h2>
+      <p class="sub">Contanos cuántas personas son y te escribimos para coordinar la reunión de diagnóstico.</p>
       <form method="POST" action="https://primary-production-3c8ba.up.railway.app/webhook/contacto-servicios" accept-charset="UTF-8">
         <input type="hidden" name="servicio" value="Simulacro antiestafa">
         <div class="row"><label for="nombre">Nombre y apellido</label><input type="text" id="nombre" name="nombre" maxlength="120" required autocomplete="name"></div>
@@ -222,7 +264,7 @@
         <div class="hp" aria-hidden="true"><label for="website">No completar</label><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
         <div class="row"><button type="submit" class="enviar">Enviar</button></div>
       </form>
-      <p class="inst">También podés escribir a info@cybermobile.com.ar</p>
+      <p class="nota">También podés escribir a info@cybermobile.com.ar. Cyber Mobile es un proyecto argentino de ciberseguridad creado por el Mg. Germán Aguilar, el mismo equipo detrás de <a href="/agente">Vera</a> y del <a href="/observatorio">Observatorio de Fraude Digital</a>.</p>
     </div>
   </section>
 </main>
