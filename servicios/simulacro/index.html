@@ -55,6 +55,10 @@
   .d .ic{ font-size:22px; margin-bottom:10px; }
   .d b{ display:block; font-size:17px; margin-bottom:5px; }
   .d span{ color:var(--txt2); font-size:15px; }
+  .cia{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+  .cia .d{ border-top:3px solid var(--line); }
+  .cia .c1{ border-top-color:var(--rojo); } .cia .c2{ border-top-color:var(--ama); } .cia .c3{ border-top-color:var(--verde); }
+  .cia .k{ font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--mut); font-weight:700; margin-bottom:6px; }
   .pasos{ display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:0; border-top:3px solid var(--acc); }
   .paso{ padding:16px 12px 0 0; position:relative; }
   .paso::before{ content:""; position:absolute; top:-10px; left:0; width:16px; height:16px; border-radius:50%; background:var(--acc); border:3px solid var(--bg); }
@@ -94,9 +98,9 @@
   .nota{ color:var(--mut); font-size:15px; margin-top:14px; }
   footer{ color:var(--mut); font-size:14px; padding:26px 0 34px; border-top:1px solid var(--line); }
   footer a{ color:var(--mut); }
-  @media(max-width:820px){ .dif,.reglas{ grid-template-columns:repeat(2,minmax(0,1fr)); } .pasos{ grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:26px; } }
+  @media(max-width:820px){ .dif,.reglas,.cia{ grid-template-columns:repeat(2,minmax(0,1fr)); } .pasos{ grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:26px; } }
   @media(max-width:760px){ .hero .grid,.dinero{ grid-template-columns:minmax(0,1fr); } .paso2{ border-radius:14px !important; } .paso2 .flecha{ display:none; } }
-  @media(max-width:560px){ .dif,.reglas,.inc,.pasos{ grid-template-columns:minmax(0,1fr); } }
+  @media(max-width:560px){ .dif,.reglas,.inc,.pasos,.cia{ grid-template-columns:minmax(0,1fr); } }
 </style>
 </head>
 <body>
@@ -143,6 +147,18 @@
         <div class="d"><div class="ic">💬</div><b>El reporte es Vera, no un botón</b><span>Al equipo le enseñamos a reenviarle el mensaje dudoso a Vera por WhatsApp. El simulacro entrena el uso de la herramienta que queda para siempre.</span></div>
         <div class="d"><div class="ic">📡</div><b>La estafa de esta semana, no un manual</b><span>Entrenamos con los casos reales y argentinos de nuestro <a href="/observatorio">Observatorio de Fraude Digital</a>, no con plantillas globales de hace dos años.</span></div>
         <div class="d"><div class="ic">🛡️</div><b>Protección que queda, no "una semana y chau"</b><span>Después del ejercicio, todo el equipo tiene a Vera y recibe el aviso de estafas nuevas que generamos cada semana.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="t">Qué protegemos: la tríada de la seguridad</h2>
+      <p class="sub">En ciberseguridad, cuidar una organización es cuidar tres cosas. Las estafas atacan a las tres, y casi siempre entran por una persona, no por una falla técnica.</p>
+      <div class="cia">
+        <div class="d c1"><div class="k">Confidencialidad</div><b>Que tus datos no caigan en manos ajenas</b><span>Un phishing roba las claves de tu correo, tu banco o tu sistema y filtra información tuya y de tus clientes. El simulacro entrena a no entregarlas, y Vera detecta el mensaje antes de que alguien muerda.</span></div>
+        <div class="d c2"><div class="k">Integridad</div><b>Que nadie altere tus operaciones</b><span>El fraude del "cambio de cuenta" de un proveedor desvía un pago real a un CBU falso. Entrenamos a verificar todo cambio, y Vera revisa el CBU antes de que transfieras.</span></div>
+        <div class="d c3"><div class="k">Disponibilidad</div><b>Que tu operación no se frene</b><span>Un ransomware que entra por un solo clic puede dejarte sin sistemas y sin facturar por días. Bajar la tasa de clic baja el riesgo de que un engaño te pare la empresa.</span></div>
       </div>
     </div>
   </section>
@@ -205,7 +221,7 @@
     <div class="wrap">
       <h2 class="t">Preguntas frecuentes</h2>
       <details><summary>¿Cuánto tiempo le lleva a la organización?</summary><p>Una reunión de 30 min al principio, la aprobación del escenario, una hora de taller para el equipo y 20 min para ver el informe. El ejercicio corre solo y no frena el trabajo.</p></details>
-      <details><summary>¿Qué es exactamente Vera?</summary><p>Un asistente de inteligencia artificial antiestafas que funciona por WhatsApp. Le reenviás un mensaje, un link, un CBU, una captura o un audio sospechoso y te responde con un semáforo 🔴🟡🟢 y qué hacer. <a href="/agente">Probala acá</a>.</p></details>
+      <details><summary>¿Qué es exactamente Vera?</summary><p>Un asistente de inteligencia artificial antiestafas. Le pasás un mensaje, un link, un CBU, una captura o un audio sospechoso y te responde con un semáforo 🔴🟡🟢 y qué hacer. El equipo la usa de tres formas: en <b>WhatsApp</b>, en la <b><a href="/agente">web</a></b> (sin instalar nada) y con la <b><a href="/chrome">extensión de Chrome</a></b>, que avisa en la misma computadora mientras navegan.</p></details>
       <details><summary>¿Hace falta instalar algo?</summary><p>No. Los mensajes llegan a los canales habituales y Vera se usa desde WhatsApp. No tocamos los sistemas de la organización.</p></details>
       <details><summary>¿Y si somos más de 15 personas?</summary><p>Lo cotizamos a medida. Para equipos grandes también sumamos pruebas por SMS, código QR y llamadas, y un programa a lo largo del año.</p></details>
       <details><summary>¿Se puede repetir?</summary><p>Sí, y es lo recomendable: a los 6 meses, con un escenario nuevo, para medir cuánto mejoró el equipo.</p></details>
