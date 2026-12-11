@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulacro antiestafa para equipos, con Vera | Cyber Mobile</title>
+<meta name="description" content="Medimos a tu equipo con un ejercicio controlado y le dejamos a Vera, nuestro asistente antiestafas, en el WhatsApp de cada persona. Con autorización y sin pedir datos.">
+<link rel="canonical" href="https://www.cybermobile.com.ar/simulacro">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Simulacro antiestafa para equipos, con Vera incluida">
+<meta property="og:description" content="Tu equipo no queda con un informe: queda con un especialista antiestafas en el bolsillo.">
+<meta property="og:url" content="https://www.cybermobile.com.ar/simulacro">
+<style>
+  @font-face{ font-family:"Space Grotesk"; src:url("/tarjetas/fuentes/SpaceGrotesk-Regular.ttf") format("truetype"); font-weight:400; font-display:swap; }
+  @font-face{ font-family:"Space Grotesk"; src:url("/tarjetas/fuentes/SpaceGrotesk-Bold.ttf") format("truetype"); font-weight:700; font-display:swap; }
+  :root{ --bg:#05070D; --bg2:#0A0F1C; --panel:#0C1322; --panel2:#111a2d; --line:rgba(148,163,184,.16); --txt:#E6EDF7; --txt2:#C3CEDD; --mut:#8C9AB0; --acc:#22D3EE; --ink:#04121A; --verde:#2ee59d; --rojo:#ff5d6c; --ama:#ffd166; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--txt); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--acc); text-decoration:none; } a:hover{ text-decoration:underline; }
+  .wrap{ max-width:1060px; margin:0 auto; padding:0 20px; }
+  h1,h2,h3{ font-family:"Space Grotesk",system-ui,sans-serif; line-height:1.14; margin:0; }
+  header.top{ border-bottom:1px solid var(--line); }
+  header.top .wrap{ display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:64px; flex-wrap:wrap; }
+  .brand{ font-weight:800; letter-spacing:.14em; font-size:15px; color:var(--txt); }
+  .brand span{ color:var(--acc); }
+  nav.top a{ color:var(--muted,#8C9AB0); font-size:14px; margin-left:18px; }
+  section{ padding:52px 0; border-bottom:1px solid var(--line); }
+  .hero{ padding:56px 0; background:radial-gradient(820px 400px at 85% -10%, rgba(34,211,238,.14), transparent 70%); }
+  .hero .grid{ display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:40px; align-items:center; }
+  .chip{ display:inline-block; color:var(--acc); border:1px solid rgba(34,211,238,.4); border-radius:999px; padding:4px 12px; font-size:14px; margin-bottom:16px; }
+  .hero h1{ font-size:clamp(30px,4.6vw,50px); font-weight:700; }
+  .hero h1 em{ font-style:normal; color:var(--acc); }
+  .lead{ color:var(--txt2); font-size:19px; margin:18px 0 24px; max-width:560px; }
+  .cta{ display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+  .btn{ display:inline-block; background:var(--acc); color:var(--ink); font-weight:700; border-radius:999px; padding:14px 28px; }
+  .btn:hover{ text-decoration:none; filter:brightness(1.08); }
+  .cta .precio{ color:var(--txt2); font-size:15px; }
+  .cta .precio b{ color:var(--txt); font-size:18px; }
+  /* phone */
+  .fono{ justify-self:center; width:300px; max-width:100%; background:#0b141a; border:10px solid #0a0f17; border-radius:34px; overflow:hidden; box-shadow:0 20px 60px rgba(0,0,0,.5); }
+  .wh{ background:#1f2c33; padding:12px 14px; display:flex; align-items:center; gap:10px; }
+  .av{ width:38px; height:38px; border-radius:50%; background:linear-gradient(135deg,#22D3EE,#2ee59d); display:grid; place-items:center; color:#042; font-weight:800; font-size:16px; flex:none; }
+  .wh .nm{ font-size:15px; font-weight:700; color:#e9f2ef; line-height:1.1; }
+  .wh .nm small{ display:block; color:#7fd6c7; font-size:12px; font-weight:400; }
+  .chat{ background:#0b141a; padding:16px 12px; display:flex; flex-direction:column; gap:10px; min-height:356px; }
+  .msg{ max-width:85%; padding:9px 12px; border-radius:12px; font-size:13.5px; line-height:1.45; }
+  .out{ align-self:flex-end; background:#134d37; color:#e8fff4; border-bottom-right-radius:4px; }
+  .in{ align-self:flex-start; background:#1f2c33; color:#e9f2ef; border-bottom-left-radius:4px; }
+  .fwd{ font-size:11px; color:#9fb0ab; font-style:italic; margin-bottom:3px; }
+  .sem{ font-size:15px; font-weight:800; margin-bottom:3px; color:#ff8f9a; }
+  h2.t{ font-size:clamp(25px,3.3vw,34px); margin-bottom:10px; }
+  .sub{ color:var(--txt2); max-width:700px; margin:0 0 26px; }
+  .dif{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+  .d{ background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .d .ic{ font-size:22px; margin-bottom:10px; }
+  .d b{ display:block; font-size:17px; margin-bottom:5px; }
+  .d span{ color:var(--txt2); font-size:15px; }
+  .cia{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+  .cia .d{ border-top:3px solid var(--line); }
+  .cia .c1{ border-top-color:var(--rojo); } .cia .c2{ border-top-color:var(--ama); } .cia .c3{ border-top-color:var(--verde); }
+  .cia .k{ font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--mut); font-weight:700; margin-bottom:6px; }
+  .pasos{ display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:0; border-top:3px solid var(--acc); }
+  .paso{ padding:16px 12px 0 0; position:relative; }
+  .paso::before{ content:""; position:absolute; top:-10px; left:0; width:16px; height:16px; border-radius:50%; background:var(--acc); border:3px solid var(--bg); }
+  .paso .n{ font-size:13px; color:var(--acc); font-weight:700; }
+  .paso b{ display:block; margin:4px 0; font-size:15px; }
+  .paso span{ color:var(--txt2); font-size:14px; }
+  .inc{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+  .i{ background:var(--panel); border:1px solid var(--line); border-radius:11px; padding:14px 16px; display:grid; grid-template-columns:22px 1fr; gap:11px; align-items:start; }
+  .i .ck{ color:var(--verde); font-weight:700; }
+  .i.v{ border-color:rgba(34,211,238,.4); background:linear-gradient(180deg,rgba(34,211,238,.07),transparent 70%),var(--panel); }
+  .i b{ display:block; font-size:15px; margin-bottom:1px; }
+  .i span{ color:var(--txt2); font-size:14px; }
+  .dinero{ display:grid; grid-template-columns:1fr 1fr 1fr; gap:0; align-items:stretch; }
+  .paso2{ background:var(--panel); border:1px solid var(--line); padding:20px; position:relative; }
+  .paso2:nth-child(1){ border-radius:14px 0 0 14px; }
+  .paso2:nth-child(3){ border-radius:0 14px 14px 0; }
+  .paso2 .et{ font-size:13px; color:var(--acc); font-weight:700; }
+  .paso2 b{ display:block; font-size:18px; margin:6px 0 4px; }
+  .paso2 span{ color:var(--txt2); font-size:14.5px; }
+  .paso2 .flecha{ position:absolute; right:-11px; top:50%; transform:translateY(-50%); z-index:2; color:var(--acc); font-size:22px; }
+  .reglas{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+  .regla{ background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .regla b{ display:block; margin-bottom:5px; font-size:16px; }
+  .regla span{ color:var(--txt2); font-size:14.5px; }
+  .faq details{ border-bottom:1px solid var(--line); padding:14px 0; }
+  .faq summary{ font-weight:600; cursor:pointer; }
+  .faq p{ margin:8px 0 0; color:var(--txt2); }
+  .contacto{ background:var(--bg2); border-bottom:0; }
+  form{ max-width:640px; }
+  form .row{ margin-bottom:16px; }
+  label{ display:block; font-size:15px; color:var(--txt2); margin-bottom:6px; font-weight:600; }
+  input,textarea{ width:100%; background:#0a1017; border:1px solid var(--line); border-radius:10px; color:var(--txt); font:inherit; padding:12px 14px; }
+  input:focus,textarea:focus{ outline:2px solid var(--acc); outline-offset:1px; }
+  textarea{ min-height:110px; resize:vertical; }
+  .hp{ position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+  button.enviar{ background:var(--acc); color:var(--ink); border:0; border-radius:999px; padding:14px 30px; font-weight:700; font-size:16px; cursor:pointer; }
+  .nota{ color:var(--mut); font-size:15px; margin-top:14px; }
+  footer{ color:var(--mut); font-size:14px; padding:26px 0 34px; border-top:1px solid var(--line); }
+  footer a{ color:var(--mut); }
+  @media(max-width:820px){ .dif,.reglas,.cia{ grid-template-columns:repeat(2,minmax(0,1fr)); } .pasos{ grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:26px; } }
+  @media(max-width:760px){ .hero .grid,.dinero{ grid-template-columns:minmax(0,1fr); } .paso2{ border-radius:14px !important; } .paso2 .flecha{ display:none; } }
+  @media(max-width:560px){ .dif,.reglas,.inc,.pasos,.cia{ grid-template-columns:minmax(0,1fr); } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">CYBER <span>MOBILE</span></a>
+    <nav class="top" aria-label="Sitio">
+      <a href="/agente">Vera</a>
+      <a href="/observatorio">Observatorio</a>
+      <a href="/servicios">Servicios</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap grid">
+      <div>
+        <span class="chip">Simulacro antiestafa · con Vera incluida</span>
+        <h1>Tu equipo no queda con un informe. Queda con <em>Vera</em> en el bolsillo.</h1>
+        <p class="lead">Medimos a tu equipo con un ejercicio controlado y, durante un mes, le dejamos a Vera —nuestro asistente antiestafas— en el WhatsApp de cada persona. El test es la excusa; lo que queda es un especialista que revisa cualquier mensaje dudoso al instante.</p>
+        <div class="cta">
+          <a class="btn" href="#contacto">Pedir una reunión</a>
+          <span class="precio"><b>$175.000</b> · hasta 15 personas · primer mes de Vera incluido</span>
+        </div>
+      </div>
+      <div class="fono">
+        <div class="wh"><div class="av">V</div><div class="nm">Vera<small>Asistente Antiestafas · en línea</small></div></div>
+        <div class="chat">
+          <div class="msg out"><div class="fwd">↱ Mensaje reenviado</div>"Detectamos un acceso a su cuenta. Validá tu identidad acá: portal-verificacion-ar.com"</div>
+          <div class="msg in"><div class="sem">🔴 Es una estafa</div>El enlace no es de un sitio oficial y te apura a ingresar tu usuario. No hagas clic ni cargues datos.</div>
+          <div class="msg out">Gracias, casi caigo 😮</div>
+          <div class="msg in">Para la próxima: entrá siempre vos al sitio desde tus favoritos, nunca desde un link que te mandan.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="t">Qué nos hace distintos</h2>
+      <p class="sub">Los grandes te prueban, te dan un PDF y se van. Nosotros dejamos puesta la defensa.</p>
+      <div class="dif">
+        <div class="d"><div class="ic">💬</div><b>El reporte es Vera, no un botón</b><span>Al equipo le enseñamos a reenviarle el mensaje dudoso a Vera por WhatsApp. El simulacro entrena el uso de la herramienta que queda para siempre.</span></div>
+        <div class="d"><div class="ic">📡</div><b>La estafa de esta semana, no un manual</b><span>Entrenamos con los casos reales y argentinos de nuestro <a href="/observatorio">Observatorio de Fraude Digital</a>, no con plantillas globales de hace dos años.</span></div>
+        <div class="d"><div class="ic">🛡️</div><b>Protección que queda, no "una semana y chau"</b><span>Después del ejercicio, todo el equipo tiene a Vera y recibe el aviso de estafas nuevas que generamos cada semana.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="t">Qué protegemos: la tríada de la seguridad</h2>
+      <p class="sub">En ciberseguridad, cuidar una organización es cuidar tres cosas. Las estafas atacan a las tres, y casi siempre entran por una persona, no por una falla técnica.</p>
+      <div class="cia">
+        <div class="d c1"><div class="k">Confidencialidad</div><b>Que tus datos no caigan en manos ajenas</b><span>Un phishing roba las claves de tu correo, tu banco o tu sistema y filtra información tuya y de tus clientes. El simulacro entrena a no entregarlas, y Vera detecta el mensaje antes de que alguien muerda.</span></div>
+        <div class="d c2"><div class="k">Integridad</div><b>Que nadie altere tus operaciones</b><span>El fraude del "cambio de cuenta" de un proveedor desvía un pago real a un CBU falso. Entrenamos a verificar todo cambio, y Vera revisa el CBU antes de que transfieras.</span></div>
+        <div class="d c3"><div class="k">Disponibilidad</div><b>Que tu operación no se frene</b><span>Un ransomware que entra por un solo clic puede dejarte sin sistemas y sin facturar por días. Bajar la tasa de clic baja el riesgo de que un engaño te pare la empresa.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="t">Cómo hacemos las pruebas</h2>
+      <p class="sub">Con autorización de la dirección, sin tocar los sistemas de la organización y sin capturar ningún dato.</p>
+      <div class="pasos">
+        <div class="paso"><span class="n">Paso 1</span><b>Diagnóstico</b><span>Reunión de 30 min y acta firmada. Vemos qué área tiene más riesgo.</span></div>
+        <div class="paso"><span class="n">Paso 2</span><b>Diseño</b><span>Armamos el escenario con un caso real argentino. La dirección aprueba el texto.</span></div>
+        <div class="paso"><span class="n">Paso 3</span><b>Envío</b><span>Cada persona recibe un enlace único, de a poco durante la semana.</span></div>
+        <div class="paso"><span class="n">Paso 4</span><b>Se mide la acción</b><span>Clic, respuesta o reporte a Vera. La página no tiene campos: no se piden datos.</span></div>
+        <div class="paso"><span class="n">Paso 5</span><b>Taller e informe</b><span>Entrenamiento de 60 min y resultados por área a la dirección.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="t">Qué incluye</h2>
+      <div class="inc">
+        <div class="i v"><span class="ck">✓</span><div><b>Vera para todo el equipo · primer mes incluido</b><span>Un asistente antiestafas en el WhatsApp de cada persona: reenvía un mensaje, link, CBU o audio y recibe un semáforo al instante.</span></div></div>
+        <div class="i v"><span class="ck">✓</span><div><b>Aviso de estafas nuevas</b><span>El equipo entra al circuito de alertas del Observatorio: se entera de la estafa del momento antes de caer.</span></div></div>
+        <div class="i"><span class="ck">✓</span><div><b>Reunión de diagnóstico + acta</b><span>30 min con la dirección. Queda todo en regla (Ley 25.326).</span></div></div>
+        <div class="i"><span class="ck">✓</span><div><b>1 escenario personalizado por área</b><span>A finanzas, un tema de pagos; a cada área, su contexto, con casos reales.</span></div></div>
+        <div class="i"><span class="ck">✓</span><div><b>Ejercicio de una semana</b><span>Envío escalonado y página educativa para quien hace clic.</span></div></div>
+        <div class="i"><span class="ck">✓</span><div><b>Taller de 60 minutos</b><span>Virtual o presencial en CABA y GBA, con las estafas que circulan hoy.</span></div></div>
+        <div class="i"><span class="ck">✓</span><div><b>Informe por área + plan de 90 días</b><span>Nivel de riesgo, hallazgos y acciones concretas. Sin nombres.</span></div></div>
+        <div class="i"><span class="ck">✓</span><div><b>Sello "Equipo entrenado por Cyber Mobile"</b><span>Un distintivo que el negocio puede mostrarles a sus propios clientes.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="t">Cómo es el recorrido</h2>
+      <p class="sub">Pagás el simulacro una vez. Si al equipo le gusta tener a Vera (y le va a gustar), sigue con la suscripción mensual. Sin obligación.</p>
+      <div class="dinero">
+        <div class="paso2"><span class="et">Una vez</span><b>El simulacro</b><span>Diagnóstico, ejercicio, taller e informe. $175.000 hasta 15 personas.</span><span class="flecha">→</span></div>
+        <div class="paso2"><span class="et">Incluido</span><b>El primer mes de Vera</b><span>Todo el equipo usa a Vera 30 días sin pagar nada aparte. Va dentro del precio.</span><span class="flecha">→</span></div>
+        <div class="paso2"><span class="et">Opcional, mensual</span><b>Vera para el equipo</b><span>Si quieren seguir, Vera para empresas desde $60.000 por mes (hasta 10 personas). Se cancela cuando quieran.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="t">Reglas claras</h2>
+      <div class="reglas">
+        <div class="regla"><b>Solo con autorización</b><span>Acta firmada por la dirección, con alcance y fechas. Nunca a sus espaldas.</span></div>
+        <div class="regla"><b>No pedimos datos</b><span>El ejercicio no captura contraseñas, tarjetas ni dinero. Solo registra la acción.</span></div>
+        <div class="regla"><b>Sin suplantar a nadie</b><span>Remitentes propios, sin el logo ni el dominio real de un banco u organismo.</span></div>
+        <div class="regla"><b>Sin exponer a nadie</b><span>El informe va por área, nunca con nombres. Sin temas sensibles. Datos borrados a los 30 días.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <h2 class="t">Preguntas frecuentes</h2>
+      <details><summary>¿Cuánto tiempo le lleva a la organización?</summary><p>Una reunión de 30 min al principio, la aprobación del escenario, una hora de taller para el equipo y 20 min para ver el informe. El ejercicio corre solo y no frena el trabajo.</p></details>
+      <details><summary>¿Qué es exactamente Vera?</summary><p>Un asistente de inteligencia artificial antiestafas. Le pasás un mensaje, un link, un CBU, una captura o un audio sospechoso y te responde con un semáforo 🔴🟡🟢 y qué hacer. El equipo la usa de tres formas: en <b>WhatsApp</b>, en la <b><a href="/agente">web</a></b> (sin instalar nada) y con la <b><a href="/chrome">extensión de Chrome</a></b>, que avisa en la misma computadora mientras navegan.</p></details>
+      <details><summary>¿Hace falta instalar algo?</summary><p>No. Los mensajes llegan a los canales habituales y Vera se usa desde WhatsApp. No tocamos los sistemas de la organización.</p></details>
+      <details><summary>¿Y si somos más de 15 personas?</summary><p>Lo cotizamos a medida. Para equipos grandes también sumamos pruebas por SMS, código QR y llamadas, y un programa a lo largo del año.</p></details>
+      <details><summary>¿Se puede repetir?</summary><p>Sí, y es lo recomendable: a los 6 meses, con un escenario nuevo, para medir cuánto mejoró el equipo.</p></details>
+    </div>
+  </section>
+
+  <section class="contacto" id="contacto">
+    <div class="wrap">
+      <h2 class="t">Pedí una reunión</h2>
+      <p class="sub">Contanos cuántas personas son y te escribimos para coordinar la reunión de diagnóstico de 20 minutos.</p>
+      <form method="POST" action="https://primary-production-3c8ba.up.railway.app/webhook/contacto-servicios" accept-charset="UTF-8">
+        <input type="hidden" name="servicio" value="Simulacro antiestafa">
+        <div class="row"><label for="nombre">Nombre y apellido</label><input type="text" id="nombre" name="nombre" maxlength="120" required autocomplete="name"></div>
+        <div class="row"><label for="email">Email</label><input type="email" id="email" name="email" maxlength="160" required autocomplete="email"></div>
+        <div class="row"><label for="mensaje">Organización, rubro y cantidad de personas</label><textarea id="mensaje" name="mensaje" maxlength="1500" required placeholder="Ej.: estudio contable, 9 personas, CABA"></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="website">No completar</label><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
+        <div class="row"><button type="submit" class="enviar">Enviar</button></div>
+      </form>
+      <p class="nota">También podés escribir a info@cybermobile.com.ar. Cyber Mobile es un proyecto argentino de ciberseguridad creado por el Mg. Germán Aguilar, el mismo equipo detrás de <a href="/agente">Vera</a> y del <a href="/observatorio">Observatorio de Fraude Digital</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Cyber Mobile · Proyecto argentino de ciberseguridad · <a href="/">Inicio</a> · <a href="/agente">Vera</a> · <a href="/servicios">Servicios</a></div>
+</footer>
+</body>
+</html>
