@@ -69,6 +69,31 @@ No se mide la "apertura" de los mails: los métodos para medirla no son confiabl
 - Evidencia de que la organización se ocupa del tema, útil frente a clientes y auditorías.
 - Vera disponible para el equipo durante el día a día.
 
+## Del simulacro único a la campaña (programa anual)
+
+Un solo envío da una foto. Lo que cambia la conducta es una **campaña controlada de varios ejercicios** a lo largo del año, cada uno un poco más difícil, siempre con la misma autorización marco y las mismas reglas. Es la forma en que se hace en seguridad corporativa (el estándar de "security awareness"): se mide, se entrena, se vuelve a medir.
+
+Propuesta de programa de 12 meses (plan "Programa", a cotizar aparte):
+
+| Mes | Ejercicio | Dificultad | Qué agrega |
+|---|---|---|---|
+| 0 | Diagnóstico inicial | Básico | Línea de base: cómo está hoy el equipo |
+| 1 | Taller de arranque | — | El equipo aprende las señales |
+| 3 | Simulacro 2 | Media | Escenario distinto (ej. aviso de trámite) |
+| 6 | Simulacro 3 | Media-alta | Mensaje más creíble y personalizado por área |
+| 9 | Simulacro 4 | Alta | Combina mail + WhatsApp (dos pasos) |
+| 12 | Informe anual + taller de cierre | — | Comparativa: cuánto mejoró cada indicador |
+
+Reglas de la campaña (además de las de cada simulacro):
+
+- **Dificultad progresiva, nunca trampas desleales.** Se sube el realismo de la técnica, no se recurre a temas sensibles (salud, despidos, sueldos, familia) para "ganar".
+- **Refuerzo justo después de cada clic:** quien cae ve en el acto el aviso educativo. El objetivo es enseñar, no acumular fallas.
+- **Sin ranking de personas.** Se mide la mejora del equipo y por área, nunca "el peor empleado".
+- **Autorización marco anual** firmada por la dirección, con la opción de frenar o saltear cualquier ejercicio.
+- Cada ejercicio usa remitentes y dominios propios de Cyber Mobile; nunca se suplanta a un banco, organismo, proveedor o marca real.
+
+Esto da un segundo producto más grande y recurrente (contrato anual) además del simulacro suelto, y es la base para ofrecerlo a entidades (idea 2 del rumbo).
+
 ## Pendiente antes del primer cliente
 
 - [ ] Página educativa "Esto fue un simulacro" en cybermobile.com.ar.
