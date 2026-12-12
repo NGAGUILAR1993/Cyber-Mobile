@@ -164,17 +164,57 @@
     </div>
   </section>
 
+  <style>
+  .patas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .pata{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;position:relative}
+  .pata .pnum{position:absolute;top:16px;right:20px;font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;font-size:34px;color:rgba(34,211,238,.22);line-height:1}
+  .pata h3{font-size:20px;margin:0 0 2px}
+  .pata .pd{color:var(--mut);font-size:14.5px;margin:0 0 12px}
+  .pata ul{margin:0;padding-left:18px}
+  .pata li{color:var(--txt2);font-size:15px;margin-bottom:9px}
+  .pata li b{color:var(--txt)}
+  .tag{display:inline-block;background:rgba(34,211,238,.14);color:var(--acc);font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:6px;margin-right:4px;vertical-align:middle}
+  @media(max-width:760px){.patas{grid-template-columns:minmax(0,1fr)}}
+  </style>
   <section>
     <div class="wrap">
-      <h2 class="t">Cómo hacemos las pruebas</h2>
-      <p class="sub">Con autorización de la dirección, sin tocar los sistemas de la organización y sin capturar ningún dato.</p>
-      <div class="pasos">
-        <div class="paso"><span class="n">Paso 1</span><b>Diagnóstico</b><span>Reunión de 30 min y acta firmada. Vemos qué área tiene más riesgo.</span></div>
-        <div class="paso"><span class="n">Paso 2</span><b>Diseño</b><span>Armamos el escenario con un caso real argentino. La dirección aprueba el texto.</span></div>
-        <div class="paso"><span class="n">Paso 3</span><b>Envío</b><span>Cada persona recibe un enlace único, de a poco durante la semana.</span></div>
-        <div class="paso"><span class="n">Paso 4</span><b>Se mide la acción</b><span>Clic, respuesta o reporte a Vera. La página no tiene campos: no se piden datos.</span></div>
-        <div class="paso"><span class="n">Paso 5</span><b>Taller e informe</b><span>Entrenamiento de 60 min y resultados por área a la dirección.</span></div>
+      <h2 class="t">No es un mail. Es un diagnóstico de 4 patas</h2>
+      <p class="sub">Un mail que quizá ni abren no diagnostica nada. Como las consultoras serias, medimos la organización por cuatro lados y los combinamos en un Índice de Riesgo. Todo con autorización, sin tocar sus sistemas y sin capturar datos.</p>
+      <div class="patas">
+        <div class="pata">
+          <div class="pnum">1</div><h3>Exposición</h3><p class="pd">Lo que ve un atacante desde afuera, sin entrar a nada.</p>
+          <ul>
+            <li>¿Se puede falsificar tu dominio? Revisamos SPF, DMARC y DNSSEC (si no, cualquiera manda mails como vos).</li>
+            <li><span class="tag">Huella pública</span>Qué averigua un atacante de tu equipo: quién maneja los pagos, y qué audio o video público del dueño alcanza para <b>clonar su voz</b> con IA.</li>
+            <li>Cuentas tuyas que ya aparecen en filtraciones de datos.</li>
+            <li>Dominios parecidos al tuyo ya registrados para suplantarte.</li>
+          </ul>
+        </div>
+        <div class="pata">
+          <div class="pnum">2</div><h3>Comportamiento</h3><p class="pd">Cómo reacciona el equipo ante un intento real. Varias pruebas, no un mail.</p>
+          <ul>
+            <li>Phishing por mail: dos escenarios distintos, escalonados.</li>
+            <li><span class="tag">La factura fantasma</span>Una falsa orden de pago o "cambio de CBU" al área de pagos, para ver si el proceso la frena. Es el fraude que más plata se lleva.</li>
+            <li><span class="tag">El reto Vera</span>La forma de "aprobar" es reenviarle el mensaje dudoso a Vera. Mide el reporte y deja el hábito puesto.</li>
+            <li>SMS y código QR, según el alcance.</li>
+          </ul>
+        </div>
+        <div class="pata">
+          <div class="pnum">3</div><h3>Conocimiento</h3><p class="pd">Cuánto sabe el equipo de verdad.</p>
+          <ul>
+            <li>Test de 10 preguntas que responde cada persona por un link.</li>
+            <li><span class="tag">¿Qué harías si…?</span>Un mini-ejercicio de reacción: mide el reflejo, no la teoría de memoria.</li>
+          </ul>
+        </div>
+        <div class="pata">
+          <div class="pnum">4</div><h3>Proceso</h3><p class="pd">Qué tan preparada está la organización.</p>
+          <ul>
+            <li>Checklist de 15 puntos: doble verificación de pagos, MFA, backups, canal de reporte, actualizaciones…</li>
+            <li>Lo que de verdad frena al fraude con IA: <b>verificar siempre por un segundo canal</b> antes de mover plata.</li>
+          </ul>
+        </div>
       </div>
+      <p class="nota">Las cuatro patas se combinan en un <b>Índice de Riesgo (0-100)</b> por área. Para la organización es simple: una reunión de 30 minutos, el ejercicio corre solo durante la semana, un taller de 60 minutos y el informe.</p>
     </div>
   </section>
 
@@ -185,8 +225,8 @@
         <div class="i v"><span class="ck">✓</span><div><b>Vera para todo el equipo · primer mes incluido</b><span>Un asistente antiestafas en el WhatsApp de cada persona: reenvía un mensaje, link, CBU o audio y recibe un semáforo al instante.</span></div></div>
         <div class="i v"><span class="ck">✓</span><div><b>Aviso de estafas nuevas</b><span>El equipo entra al circuito de alertas del Observatorio: se entera de la estafa del momento antes de caer.</span></div></div>
         <div class="i"><span class="ck">✓</span><div><b>Reunión de diagnóstico + acta</b><span>30 min con la dirección. Queda todo en regla (Ley 25.326).</span></div></div>
-        <div class="i"><span class="ck">✓</span><div><b>1 escenario personalizado por área</b><span>A finanzas, un tema de pagos; a cada área, su contexto, con casos reales.</span></div></div>
-        <div class="i"><span class="ck">✓</span><div><b>Ejercicio de una semana</b><span>Envío escalonado y página educativa para quien hace clic.</span></div></div>
+        <div class="i"><span class="ck">✓</span><div><b>Diagnóstico de 4 patas</b><span>Exposición, comportamiento, conocimiento y proceso, combinados en un Índice de Riesgo por área.</span></div></div>
+        <div class="i"><span class="ck">✓</span><div><b>Ejercicio de una semana</b><span>Pruebas escalonadas y personalizadas por área, con página educativa para quien cae.</span></div></div>
         <div class="i"><span class="ck">✓</span><div><b>Taller de 60 minutos</b><span>Virtual o presencial en CABA y GBA, con las estafas que circulan hoy.</span></div></div>
         <div class="i"><span class="ck">✓</span><div><b>Informe por área + plan de 90 días</b><span>Nivel de riesgo, hallazgos y acciones concretas. Sin nombres.</span></div></div>
         <div class="i"><span class="ck">✓</span><div><b>Sello "Equipo entrenado por Cyber Mobile"</b><span>Un distintivo que el negocio puede mostrarles a sus propios clientes.</span></div></div>
