@@ -8,7 +8,7 @@ La entidad contrata un **programa de protección digital con Vera adentro** y lo
 ## Por qué una entidad lo pagaría (con fuente)
 - **Hay un problema creciente y oficial.** El Estado aprobó el Plan Federal de Lucha contra el Fraude Ciberasistido 2026-2027 (Res. 231/2026, B.O. 16/03/2026: argentina.gob.ar/normativa/nacional/norma-423914). Las estafas de ingeniería social subieron 183% en Argentina según una nota de mercado.com.ar (que cita también un +155% regional del informe BioCatch 2026). Argentina figura segunda en fraude digital de América Latina en el Identity Fraud Report 2026-2027, con tasa de 2,7% (somosjujuy.com.ar). Datos propios: ranking del Observatorio, `/observatorio`.
 - **El modelo "lo paga el empleador" existe afuera.** Una guía de un proveedor de beneficios (defend-id.com) cita a Gallagher: 42% de los empleadores tiene interés en protección contra robo de identidad como beneficio voluntario, 8 puntos más que en 2023, y pide como requisitos pago por el empleador y reportes de adopción. **Es fuente secundaria de un proveedor: hay que verificar el dato en Gallagher antes de usarlo en una propuesta.**
-- **Argentina todavía no tiene ese producto instalado** en cámaras, colegios y asociaciones (hipótesis a validar con las respuestas de las 110 entidades ya contactadas).
+- **Argentina todavía no tiene ese producto instalado** en cámaras, colegios y asociaciones (hipótesis a validar con las respuestas de las unas 110 entidades contactadas entre el 04 y el 10/12; hoy contestaron 2).
 
 ## Qué incluye el programa (todo gira alrededor de Vera)
 1. **Vera de la entidad.** Link, QR y mensaje listo para sumar a los socios o empleados, con cupos pagados por la entidad (50, 100, 150, 200 o 250 personas; precios en `scripts/comercial/aviabue/informe-oferta-reunion-boada-2026-12-09.md`). Sin que cada persona tenga que registrarse ni pagar.
@@ -42,4 +42,4 @@ El simulacro vende una evaluación puntual; este programa vende una protección 
 ## Próximos pasos propuestos (a decidir por Germán)
 1. Armar un **documento de una hoja** para entidades con este programa y reemplazar el eje del portfolio actual (sin precios en piezas públicas).
 2. Construir la parte que falta: **cupos e informe agregado por entidad** (cambio en el flujo, con prueba real).
-3. **Validar con 3 entidades** que ya contestaron (AVIABUE, CACE, CAME) si pagarían y cuánto, antes de construir todo.
+3. **Validar con las entidades que ya contestaron** (AVIABUE; CACE respondió que todo pasa por ser socio, con cuota de $204.000/año) si pagarían y cuánto, antes de construir todo.
