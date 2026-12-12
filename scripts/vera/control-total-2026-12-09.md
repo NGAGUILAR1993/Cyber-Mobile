@@ -186,3 +186,9 @@ Sin cambios: cobros, estados, montos de Mercado Pago, claves y el pase de la pru
 ## V54c (10/12): tareas aprobadas por Germán en el panel
 - **5 análisis antes de pagar** (`2026-12-09-vera-5-gratis-en-pago`): `Solicitar Comprobante` muestra la bienvenida cuando `casosUsados` es 0 (o es primer contacto) y `Elegir Toque` usa un texto de toque de pago con "antes de pagar tenés 5 análisis de prueba" para quien no tiene `pi` ni `nc` > 0. Publicado `b8fffa71-d4e2-4e02-9ebc-d5f7968f2eca`; verificado byte a byte; revertir publicando `beda134f-c860-44b2-953b-04f5251e9396`.
 - **Cortesía** (`2026-12-09-vera-cortesia`): el dato "34 personas" no era exacto. En Redis solo hay 4 registros `vera_u:*`; solo 2 tenían la prueba vieja con primer caso (`pi`). Los demás "cortado" no tienen `pi`, así que el flujo (V45) ya los reinicia en prueba. Se le dio un análisis de cortesía a la persona ...6897 (`nc=4`, estado prueba, marca `cz`); ...0266 ya tenía acceso gratis hasta el 16/12.
+
+## V55b (12/12): Vera no contestaba
+- Síntoma: 6 ejecuciones por webhook con error en ~0,2 s (11/12 13:14 UTC ×2, 12/12 20:21 UTC ×3, 20:24, 22:00 UTC). Las programadas por hora seguían bien.
+- Causa: el nodo Redis `Marcar Media Reciente` (tipo de valor "automatic") recibía un número (`Date.now()`) y n8n devuelve "Could not identify the type to set". Cortaba el flujo antes de generar respuesta, para todo mensaje (también un simple "Hola").
+- Arreglo: `keyType: string` y valor `String(Date.now())`. Publicado V55b `c5f92b11-1caf-48ee-8e0b-dfbbd43f5d35`. Revertir: publicar V55 `c4001b27-c4d1-4bda-af8f-7dd363857fb9`.
+- Pendiente: verificar con un mensaje real después de la publicación; sumar un flujo de error que avise cuando un webhook falla (hoy nadie se entera).
