@@ -192,3 +192,9 @@ Sin cambios: cobros, estados, montos de Mercado Pago, claves y el pase de la pru
 - Causa: el nodo Redis `Marcar Media Reciente` (tipo de valor "automatic") recibía un número (`Date.now()`) y n8n devuelve "Could not identify the type to set". Cortaba el flujo antes de generar respuesta, para todo mensaje (también un simple "Hola").
 - Arreglo: `keyType: string` y valor `String(Date.now())`. Publicado V55b `c5f92b11-1caf-48ee-8e0b-dfbbd43f5d35`. Revertir: publicar V55 `c4001b27-c4d1-4bda-af8f-7dd363857fb9`.
 - Pendiente: verificar con un mensaje real después de la publicación; sumar un flujo de error que avise cuando un webhook falla (hoy nadie se entera).
+
+## Aviso de errores (12/12)
+- Flujo nuevo `OIySsCAKbAPTvYT8` "Vera: aviso de error" (publicado, activo). Está como flujo de error del flujo principal. Al fallar una ejecución: arma el aviso (flujo, nodo, error recortado, ejecución, hora AR), guarda `vera:ultimo_error` en Redis (7 días) y, si no hubo otro aviso en 15 min (`vera:aviso_error_reciente`), manda un WhatsApp solo a Germán por Evolution (host `evolution-api-production-bf51`, instancia `Agente Ciber`). Nunca escribe a usuarios.
+- Probado con la ejecución manual: el registro en Redis y el control de repetición funcionan. **El envío por WhatsApp dio 401** con las dos credenciales Header Auth que existen en n8n: ninguna guarda la `apikey` de Evolution (la clave de Evolution vive en el nodo `Config Secretos`). Falta crear en n8n una credencial Header Auth con nombre `apikey` y la clave de Evolution; después se cambia la credencial del nodo `Avisar a Germán por WhatsApp`. Va junto con la rotación de claves.
+- Límite: WhatsApp solo entrega texto libre si Germán le escribió a Vera en las últimas 24 h.
+- Mientras tanto, el último error queda en Redis y el monitor de GitHub (cada 30 min) no detecta este tipo de falla (revisa sitio, n8n, Evolution, pero no que los mensajes se procesen).
