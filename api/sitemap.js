@@ -1,4 +1,4 @@
-// Sitemap dinámico: portada, Observatorio, una URL por cada estafa vigente y las guías.
+// Sitemap dinámico: portada, Observatorio, Vera Entidades, una URL por cada estafa vigente y las guías.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { cargarDatos, cargarArchivo, modalidades, SITIO } from './_lib/observatorio.js';
@@ -22,6 +22,7 @@ export default function handler(req, res) {
         { loc: `${SITIO}/informe-fraude-digital`, lastmod: act, freq: 'monthly', pri: '0.8' },
         { loc: `${SITIO}/agente`, lastmod: '2026-10-01', freq: 'monthly', pri: '0.9' },
         { loc: `${SITIO}/extension`, lastmod: '2026-10-27', freq: 'monthly', pri: '0.8' },
+        { loc: `${SITIO}/entidades`, lastmod: '2026-12-13', freq: 'monthly', pri: '0.8' },
         { loc: `${SITIO}/privacidad.html`, lastmod: '2026-11-15', freq: 'yearly', pri: '0.3' },
         { loc: `${SITIO}/terminos.html`, lastmod: '2026-11-15', freq: 'yearly', pri: '0.3' },
         { loc: `${SITIO}/reembolsos.html`, lastmod: '2026-11-15', freq: 'yearly', pri: '0.3' },
