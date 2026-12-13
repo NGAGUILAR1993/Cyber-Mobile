@@ -194,7 +194,7 @@
       ]
     },
     {
-      "source": "/(servicios|simulacro)(/.*)?",
+      "source": "/(servicios|simulacro|entidades)(/.*)?",
       "headers": [
         {
           "key": "Content-Security-Policy",
@@ -270,12 +270,12 @@
       "destination": "/servicios/index.html"
     },
     {
-      "source": "/servicios/simulacro",
-      "destination": "/servicios/simulacro/index.html"
+      "source": "/servicios/entidades",
+      "destination": "/servicios/entidades/index.html"
     },
     {
-      "source": "/simulacro",
-      "destination": "/servicios/simulacro/index.html"
+      "source": "/entidades",
+      "destination": "/servicios/entidades/index.html"
     },
     {
       "source": "/favicon.ico",
@@ -342,6 +342,21 @@
     }
   },
   "redirects": [
+    {
+      "source": "/simulacro",
+      "destination": "/entidades",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/simulacro",
+      "destination": "/entidades",
+      "permanent": true
+    },
+    {
+      "source": "/descargas/simulacro-cyber-mobile.pdf",
+      "destination": "/descargas/vera-entidades.pdf",
+      "permanent": true
+    },
     {
       "source": "/chrome",
       "destination": "https://chromewebstore.google.com/detail/djbbpjphdicakfckokaanmfghnbjmldh",
