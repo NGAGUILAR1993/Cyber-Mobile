@@ -126,6 +126,19 @@
   .tiempos .d b{ font-size:22px; color:var(--acc); }
   @media(max-width:980px){ .planes{ grid-template-columns:repeat(2,minmax(0,1fr)); } .pasos6{ grid-template-columns:repeat(3,minmax(0,1fr)); row-gap:26px; } }
   @media(max-width:560px){ .planes,.pasos6,.tiempos{ grid-template-columns:minmax(0,1fr); } }
+
+  .car{ justify-self:center; width:100%; max-width:580px; }
+  .car .marco{ position:relative; width:100%; height:0; padding-bottom:calc(75% + 92px); }
+  .car .sl{ position:absolute; inset:0; margin:0; opacity:0; animation:carfade 15s infinite; }
+  .car .sl:nth-child(1){ animation-delay:0s; } .car .sl:nth-child(2){ animation-delay:5s; } .car .sl:nth-child(3){ animation-delay:10s; }
+  .car .sl img{ display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:18px; box-shadow:0 24px 60px rgba(0,0,0,.45); border:1px solid var(--line); }
+  .car figcaption{ padding-top:14px; height:92px; }
+  .car figcaption b{ display:block; font-family:"Space Grotesk",system-ui,sans-serif; font-size:20px; color:var(--txt); }
+  .car figcaption span{ color:var(--txt2); font-size:15px; }
+  .car .fuente{ margin:6px 0 0; text-align:center; }
+  @keyframes carfade{ 0%{opacity:0} 4%{opacity:1} 33%{opacity:1} 37%{opacity:0} 100%{opacity:0} }
+  @media (prefers-reduced-motion:reduce){ .car .marco{ height:auto; padding:0; display:grid; gap:22px; } .car .sl{ position:static; opacity:1; animation:none; } .car figcaption{ height:auto; } }
+  @media(max-width:760px){ .car{ max-width:none; } }
 </style>
 </head>
 <body>
@@ -153,14 +166,22 @@
         </div>
         <p style="margin-top:14px;font-size:15px"><a href="/descargas/vera-entidades.pdf">Propuesta en una hoja &rarr;</a> &nbsp;·&nbsp; <a href="/descargas/vera-entidades-propuesta.pdf">Propuesta completa (3 páginas) &rarr;</a></p>
       </div>
-      <div class="fono">
-        <div class="wh"><div class="av">V</div><div class="nm">Vera<small>Asistente Antiestafas · en línea</small></div></div>
-        <div class="chat">
-          <div class="msg out"><div class="fwd">↱ Mensaje reenviado</div>"Su cuota está vencida. Regularice hoy para no perder el beneficio: pagos-socios-ar.com"</div>
-          <div class="msg in"><div class="sem">🔴 Es una estafa</div>El enlace no es de un sitio oficial y te apura a pagar. No hagas clic ni cargues datos. Consultá siempre desde el sitio de tu entidad.</div>
-          <div class="msg out">Gracias, lo iba a abrir 😮</div>
-          <div class="msg in">Para la próxima: reenviame cualquier mensaje dudoso y lo reviso en segundos.</div>
+      <div class="car" aria-label="Vera en tres pantallas">
+        <div class="marco">
+          <figure class="sl">
+            <img src="/servicios/entidades/img/vera-celular.jpg" width="1600" height="1200" alt="Una mano sostiene un celular con una consulta a Vera en WhatsApp y su respuesta: es una estafa" fetchpriority="high">
+            <figcaption><b>Vera en tu celular</b><span>Asistente móvil: reenviás el mensaje por WhatsApp y recibís el semáforo al instante.</span></figcaption>
+          </figure>
+          <figure class="sl">
+            <img src="/servicios/entidades/img/vera-web.jpg" width="1600" height="1200" alt="Notebook con Vera en la web, mostrando el análisis de un comprobante falso" loading="lazy">
+            <figcaption><b>Vera en la web</b><span>Pegás el link, el CBU o el mensaje en cybermobile.com.ar/agente, sin registrarte.</span></figcaption>
+          </figure>
+          <figure class="sl">
+            <img src="/servicios/entidades/img/vera-extension.jpg" width="1600" height="1200" alt="Notebook con Chrome y la extensión de Vera analizando una descarga sospechosa" loading="lazy">
+            <figcaption><b>Vera en tu navegador</b><span>Extensión de Chrome: verificá la página donde estás con un clic.</span></figcaption>
+          </figure>
         </div>
+        <p class="fuente">Capturas reales de Vera, con consultas de ejemplo.</p>
       </div>
     </div>
   </section>
@@ -270,7 +291,7 @@
           <div class="pres"><b>Presupuesto:</b> alta inicial + cuota mensual. Consultar.</div>
         </div>
       </div>
-      <p class="nota">Contrato mínimo de 12 meses. Los valores varían según la cantidad de personas y no incluyen IVA. Pedí una propuesta personalizada y la confirmamos por escrito.</p>
+      <p class="nota">Contrato mínimo de 6 meses. Los valores varían según la cantidad de personas y no incluyen IVA. Pedí una propuesta personalizada y la confirmamos por escrito.</p>
     </div>
   </section>
 
@@ -338,7 +359,7 @@
       <details><summary>¿Hace falta instalar algo?</summary><p>No. Por WhatsApp y web se usa desde el celular o la computadora, sin registro. La extensión es opcional y solo para computadora.</p></details>
       <details><summary>¿Cuántas personas puede cubrir el programa?</summary><p>Armamos cupos desde 50 personas en adelante y lo cotizamos según la cantidad. Para organizaciones más grandes, lo definimos a medida.</p></details>
       <details><summary>¿Qué pasa si una persona ya sufrió una estafa?</summary><p>Vera la orienta en los primeros pasos y le recomienda avisar de inmediato a su banco y denunciar. Vera no reemplaza al banco ni a la justicia: ayuda a reaccionar a tiempo.</p></details>
-      <details><summary>¿Cuánto dura el contrato y cómo se cobra?</summary><p>El contrato mínimo es de 12 meses. Se paga un alta inicial y una cuota mensual que depende de la cantidad de personas y del plan elegido. Los valores no incluyen IVA y se confirman por escrito en la propuesta.</p></details>
+      <details><summary>¿Cuánto dura el contrato y cómo se cobra?</summary><p>El contrato mínimo es de 6 meses. Se paga un alta inicial y una cuota mensual que depende de la cantidad de personas y del plan elegido. Los valores no incluyen IVA y se confirman por escrito en la propuesta.</p></details>
       <details><summary>¿Qué ve la organización sobre sus socios?</summary><p>Solo un informe mensual agregado y anónimo: cantidad de personas que usan Vera y tipos de estafa detectados. No ve nombres ni el contenido de los mensajes.</p></details>
     </div>
   </section>
