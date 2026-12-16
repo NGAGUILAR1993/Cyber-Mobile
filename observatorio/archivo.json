@@ -4,15 +4,15 @@
   "acceso-remoto-app": {
    "key": "acceso_remoto_app",
    "nombre": "App de acceso remoto",
-   "canal": "REDES",
+   "canal": "TELEFONO",
    "riesgo": "alto",
    "act": 92,
-   "como": "Una persona fue víctima de una estafa virtual donde le sustrajeron más de 14 millones de pesos mediante engaños informáticos. Los delincuentes lograron acceder a sus cuentas y apoderarse de los fondos, aunque finalmente la damnificada pudo recuperar la totalidad del dinero gracias a gestiones judiciales o bancarias.",
-   "detectar": "Transferencias no autorizadas de grandes sumas de dinero, contacto con supuestos soportes técnicos o instalación de aplicaciones de acceso remoto.",
+   "como": "Los estafadores se comunican con la víctima haciéndose pasar por representantes de empresas o entidades y la convencen de descargar aplicaciones para compartir la pantalla del celular. De esta manera, observan en tiempo real sus claves, tokens y movimientos bancarios para vaciarles las cuentas y robarles millones.",
+   "detectar": "Desconfiá si alguien te pide que descargues una aplicación para ver tu pantalla o si te solicita credenciales bancarias y códigos de acceso bajo cualquier excusa.",
    "provincias": [
     {
      "nombre": "Buenos Aires",
-     "n": 447
+     "n": 448
     },
     {
      "nombre": "Santiago del Estero",
@@ -130,7 +130,7 @@
    "seccion": "top",
    "pos": 1,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-15T15:00:18.795Z"
+   "visto": "2026-12-16T01:00:40.358Z"
   },
   "alquiler-inexistente": {
    "key": "alquiler_inexistente",
@@ -216,13 +216,17 @@
    "nombre": "Deepfake de inversion con figuras publicas",
    "canal": "REDES",
    "riesgo": "alto",
-   "act": 84,
-   "como": "Los estafadores utilizan la imagen y el nombre de figuras públicas conocidas, como Gabriel Batistuta, mediante noticias falsas o videos manipulados con inteligencia artificial (deepfake). Prometen ganancias extraordinarias en plataformas de inversión apócrifas para engañar a los ciudadanos y robarles su dinero.",
-   "detectar": "Promesas de ganancias rápidas y sin riesgo utilizando la imagen de famosos en sitios web no oficiales o noticias sensacionalistas.",
+   "act": 85,
+   "como": "Los estafadores utilizan la imagen y el nombre de figuras públicas reconocidas, como Gabriel Batistuta, en noticias falsas y publicidades en redes sociales. El engaño simula una entrevista o recomendación de una plataforma de inversión milagrosa que promete ganancias rápidas y seguras, atrayendo a las víctimas hacia sitios fraudulentos para robarles su dinero.",
+   "detectar": "Promesas de retornos financieros desmedidos garantizados, uso de la imagen de famosos sin fuentes periodísticas oficiales y redirección a plataformas de inversión desconocidas.",
    "provincias": [
     {
      "nombre": "Santa Fe",
-     "n": 3
+     "n": 4
+    },
+    {
+     "nombre": "Buenos Aires",
+     "n": 2
     }
    ],
    "evidencias": [
@@ -249,6 +253,22 @@
      "titulo": "Usan a Batistuta en una noticia falsa para estafar - Las Rosas Digital",
      "anillo": 3,
      "fecha": "2026-12-13T01:00:17.544Z"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPa3VNRnpVOWs2NnhrODlxTkppT1ZhMnFnZ0ZlWGk2b2NiNS1LNG1BZ3FZT0w2RXIzWDlydlVidjQtQVM5ZFJWSXVheTVjTndvTk9oWmFBTFh0bGozcms2VGtKMzBlS0hxZ1lxaTZEQ2RXZEY2VXlyd1FCZ2JoNm43Q0d2bi1wV2JYd0RzUkU1clFMRlZxcExLcS11TTBZLThNSWNocEFvMzFwUWZpeGc3VTNhWUF0OGhGcGwxQ1A0enh3ekhnN2VRWDItUjZzS1hMdW5uM1FnZXo3cmpYQ21idVVfVzg0Vno2RGcyNkR30gGCAkFVX3lxTE52WnU0ZzRmNEdpVU1EaDlMVXZTQWxCc3hNQUlwMXlBYTlHaG9JOEdyNk9GbFUzMDRDNEtUQkRCTFczZHV1dnlvSEpsMEJZbVZOVVN0TVM0b0lfMm1kRzJHVUdnYzJmTlZDM1B3VWJOZGhlR2tnUkFDRlhwNEdMbEt2a0oyNEt5amFSeWU0TC1uVUFodFBJVFFoc0xvdXNncFdQaFhYcHREZVVCSW00VUJfZjloM2xRdEV4NUU0SlZDRlFubnN0YUEzcEdIQnJtM3RHU2c2d1FyR2JUM2xlaUFsODZiRTFiQmxUVGVaeFJUV3dBcXhzSWNzOXJPT0ZQQ2l3Zw?oc=5",
+     "medio": "TN",
+     "pais": "Argentina",
+     "titulo": "Georgina Barbarossa fue víctima de un intento de estafa virtual con IA: cuáles fueron los detalles que la alertaron - TN",
+     "anillo": 3,
+     "fecha": "2026-12-16T01:00:40.296Z"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZGU0S2tUTml5Z1JYUVNzRHJ1NFdWQ2hmN0dvbEM2X0gxVkpnQ2tWMWFmQTUyZGd6WjdNb1RaVXgxSkQ1SFpiWlFyT3k2OFpMcFdUbXk3VmRoX1pnTmNUUkZtV2JWaWROdkFaQy1WZmE5SWgwVFlVTTZoaUdoNDJRd2c4VjlIN2E4YUhBWTdBbzhHZXBwZXMzRkV6VjJoREl6RWR4b1AySEpSSnpXSFhTcHh2N0N5QzZkY2lF0gHAAUFVX3lxTE1iYTdqaUVHUUxJTGFCSXl1d1FhVDNUWUUwV2t3cWdKaWxtbmVvNGt1MnNEOUc1UFE0QmlVemwzRXNtbVpWSDRQSjNMS1pCdmk5UzVzM2N0bEtTcG9pQ0MwVmRNTXI3MlJxVlU4RnNfOEpqY1k3YU5BNU1BLU45a0JOSmJCYTdzbUZmOFZmVnFFLXpBdGc1NzNjcngwSmxKb2k2LTFmQlJxcEk0ampJcnpRN3FCNnk4RVhuMEhhSjFxbA?oc=5",
+     "medio": "Clarin.com",
+     "pais": "Argentina",
+     "titulo": "El relato de Georgina Barbarossa tras un intento de estafa virtual con IA: \"Si me pasó a mí, te puede pasar a vos\" - Clarin.com",
+     "anillo": 3,
+     "fecha": "2026-12-16T01:00:40.296Z"
     }
    ],
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFR0Y0FLb0xGc0VNYktXbmNMLUdqSjAzbmFrV1ZidmlTN3F2Z3AwS01TSHlER1hfTV9GcV82QlUzVEtrYzRvbldQdjlfVGxpNms5VF9LN1NDdFBxU0luWG5nVV9QS1JQN2QtT2dueXF6djctWGJiREVNdFJ6cXJTbW90bEplbjVVaFFyMlExM3REWGt0SnY2QlQtUHJHX2E5cWFaTGVobVpxdjAwS0F1ajR3NW1oMHRTS2w0b3BnSmdSRUptY2JraHAzYmlJREhBdmJCcVdRNA?oc=5",
@@ -256,7 +276,7 @@
    "seccion": "top",
    "pos": 5,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-15T15:00:18.795Z"
+   "visto": "2026-12-16T01:00:40.358Z"
   },
   "ecommerce-falso": {
    "key": "ecommerce_falso",
@@ -447,7 +467,7 @@
    "canal": "REDES",
    "riesgo": "alto",
    "act": 88,
-   "como": "Una mujer fue contactada a través de la red social TikTok donde le prometieron supuestas ganancias extraordinarias mediante inversiones financieras. Los estafadores la convencieron de realizar múltiples transferencias de dinero hasta acumular una pérdida superior a los siete millones de pesos.",
+   "como": "Una mujer de la provincia de Jujuy fue contactada a través de la red social TikTok, donde le prometieron supuestas ganancias extraordinarias mediante inversiones financieras. Los estafadores la convencieron de realizar múltiples transferencias de dinero hasta alcanzar una pérdida superior a los siete millones de pesos.",
    "detectar": "Ganancias garantizadas, presión para invertir rápido, pagos extra para poder retirar y ofertas para recuperar dinero perdido a cambio de una comisión.",
    "provincias": [
     {
@@ -472,7 +492,7 @@
     },
     {
      "nombre": "San Juan",
-     "n": 12
+     "n": 14
     },
     {
      "nombre": "Salta",
@@ -483,11 +503,11 @@
      "n": 7
     },
     {
-     "nombre": "Catamarca",
-     "n": 1
+     "nombre": "Jujuy",
+     "n": 2
     },
     {
-     "nombre": "Jujuy",
+     "nombre": "Catamarca",
      "n": 1
     }
    ],
@@ -538,7 +558,7 @@
    "seccion": "top",
    "pos": 2,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-15T15:00:18.795Z"
+   "visto": "2026-12-16T01:00:40.358Z"
   },
   "marketplace-falso": {
    "key": "marketplace_falso",
@@ -817,11 +837,11 @@
   "phishing-banco": {
    "key": "phishing_banco",
    "nombre": "Phishing bancario",
-   "canal": "REDES",
+   "canal": "MAIL",
    "riesgo": "alto",
    "act": 87,
-   "como": "Los estafadores contactan a la víctima haciéndose pasar por una entidad bancaria o financiera, logrando acceder a sus datos personales y credenciales para realizar compras en cuotas y extracciones no autorizadas por más de un millón de pesos.",
-   "detectar": "Desconfiá de comunicaciones que soliciten datos sensibles o claves bancarias. Ningún banco oficial te pedirá esa información para solucionar supuestos problemas.",
+   "como": "Los estafadores aprovechan las fiestas navideñas para enviar correos electrónicos masivos suplantando a entidades bancarias. Los mensajes alertan sobre supuestos problemas con las cuentas o compras sospechosas, incluyendo un enlace falso que redirige a una página apócrifa para robar los datos personales y bancarios de las víctimas.",
+   "detectar": "Desconfiá de correos electrónicos no solicitados que simulen ser de tu banco y te urjan a hacer clic en enlaces para verificar datos o solucionar supuestos problemas urgentes.",
    "provincias": [
     {
      "nombre": "Buenos Aires",
@@ -845,7 +865,7 @@
     },
     {
      "nombre": "Catamarca",
-     "n": 6
+     "n": 7
     },
     {
      "nombre": "Salta",
@@ -923,7 +943,7 @@
    "seccion": "top",
    "pos": 3,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-15T15:00:18.795Z"
+   "visto": "2026-12-16T01:00:40.358Z"
   },
   "phishing-mercadopago": {
    "key": "phishing_mercadopago",
@@ -1592,13 +1612,13 @@
    "nombre": "Suplantacion de banco por telefono",
    "canal": "TELEFONO",
    "riesgo": "alto",
-   "act": 78,
-   "como": "Los delincuentes se comunican con la víctima haciéndose pasar por representantes de una entidad bancaria, logrando engañarla para acceder a sus credenciales o datos sensibles y así sustraerle una importante suma de dinero de su cuenta, lo que derivó en operativos de detención en Solano y Lanús.",
-   "detectar": "Llamadas inesperadas de supuestos empleados bancarios solicitando datos personales, claves de acceso o transferencias a cuentas de terceros.",
+   "act": 77,
+   "como": "Los delincuentes se comunican con la víctima haciéndose pasar por personal de una entidad bancaria, utilizando artimañas para convencerla de revelar datos sensibles o realizar transferencias. De esta manera, lograron robarle casi 8 millones de pesos antes de ser identificados y detenidos en operativos policiales.",
+   "detectar": "Llamadas inesperadas de supuestos empleados de bancos solicitando datos personales, claves o la realización de transferencias urgentes.",
    "provincias": [
     {
      "nombre": "Buenos Aires",
-     "n": 42
+     "n": 43
     },
     {
      "nombre": "Jujuy",
@@ -1680,7 +1700,7 @@
    "seccion": "top",
    "pos": 7,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-14T15:00:17.687Z"
+   "visto": "2026-12-16T01:00:40.358Z"
   },
   "suplantacion-contacto": {
    "key": "suplantacion_contacto",
@@ -1688,8 +1708,8 @@
    "canal": "REDES",
    "riesgo": "alto",
    "act": 86,
-   "como": "Una jubilada de La Plata fue víctima de una estafa virtual donde los delincuentes se hicieron pasar por familiares o autoridades para engañarla. Le hicieron creer que debía entregar sus ahorros en dólares, pesos y joyas debido a una supuesta emergencia, logrando que un falso cadete retire los valores por su domicilio.",
-   "detectar": "Llamadas inesperadas de desconocidos o supuestos familiares advirtiendo sobre emergencias financieras o la necesidad de entregar dinero y objetos de valor a un comisionista.",
+   "como": "Tres mujeres fueron detenidas acusadas de realizar estafas virtuales. Los delincuentes se ponen en contacto con las víctimas haciéndose pasar por allegados o familiares, para luego convencerlas de realizar transferencias de dinero bajo falsos pretextos o urgencias inventadas.",
+   "detectar": "Un número nuevo que dice ser un familiar o un conocido (\"agendá mi número nuevo\"), urgencia por plata y un CBU o alias a nombre de otra persona. Antes de transferir, llamá a esa persona a su número de siempre.",
    "provincias": [
     {
      "nombre": "Río Negro",
@@ -1697,7 +1717,7 @@
     },
     {
      "nombre": "Buenos Aires",
-     "n": 29
+     "n": 30
     },
     {
      "nombre": "Santa Cruz",
@@ -1705,7 +1725,7 @@
     },
     {
      "nombre": "Córdoba",
-     "n": 12
+     "n": 13
     },
     {
      "nombre": "La Pampa",
@@ -1713,7 +1733,7 @@
     },
     {
      "nombre": "Chubut",
-     "n": 7
+     "n": 8
     },
     {
      "nombre": "Santiago del Estero",
@@ -1779,7 +1799,7 @@
    "seccion": "top",
    "pos": 4,
    "mes": "diciembre de 2026",
-   "visto": "2026-12-15T15:00:18.795Z"
+   "visto": "2026-12-16T01:00:40.358Z"
   },
   "turno-falso": {
    "key": "turno_falso",
