@@ -1,0 +1,147 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+@font-face{font-family:AN;src:url(../../../../tarjetas/fuentes/Anton-Regular.ttf)}
+@font-face{font-family:SG;font-weight:700;src:url(../../../../tarjetas/fuentes/SpaceGrotesk-Bold.ttf)}
+@font-face{font-family:JB;src:url(../../../../tarjetas/fuentes/JetBrainsMono-Medium.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:3240px;height:1920px;overflow:hidden;background:#0b0b0b}
+.f{position:absolute;top:0;width:1080px;height:1920px;overflow:hidden}
+.top{position:absolute;top:110px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;z-index:9}
+.top b{font-family:SG;font-size:28px;letter-spacing:.22em}.mono{font-family:JB;letter-spacing:.12em;font-size:25px}
+.an{font-family:AN;font-weight:400;text-transform:uppercase;line-height:1.0}
+.lab{position:absolute;font-family:JB;font-size:22px;letter-spacing:.07em;background:#0b0b0b;color:#f1ebdf;padding:9px 16px;z-index:9}
+.st{position:absolute;font-family:JB;font-size:27px;letter-spacing:.04em;background:#ff2d1f;color:#fff;padding:10px 18px;border-radius:6px;box-shadow:6px 6px 0 #0b0b0b;white-space:nowrap;z-index:9}
+
+/* ---------- CUADRO 1: gancho ---------- */
+#f1{left:0;background:#0b0b0b;color:#f1ebdf}
+#f1 .nots{position:absolute;left:70px;top:235px;width:940px;display:flex;flex-direction:column;gap:16px}
+.nt{position:relative;background:rgba(241,235,223,.12);border:1px solid rgba(241,235,223,.18);border-radius:30px;padding:22px 26px;display:flex;gap:22px;align-items:center;font-family:system-ui,sans-serif}
+.nt .av{width:96px;height:96px;border-radius:50%;background:#19863f;flex:none;position:relative;display:flex;align-items:center;justify-content:center;font-size:48px}
+.nt .tx{flex:1}.nt .tx b{display:block;font-size:30px;color:#fff}
+.nt .tx span{font-size:25px;color:#8ff0a9}
+.nt time{font-size:23px;color:#bdb6aa;align-self:flex-start}
+.nt .av:after{content:"REMITENTE DESCONOCIDO";position:absolute;left:-6px;top:38px;width:108px;background:#ff2d1f;color:#fff;font:700 11px/1.15 JB,monospace;text-align:center;padding:4px 2px;transform:rotate(-8deg)}
+#f1 h1{position:absolute;left:62px;top:560px;font-size:150px;line-height:.97}
+#f1 h1 .r{color:#ff2d1f}
+#f1 .sello{position:absolute;left:84px;top:1240px;background:#ff2d1f;color:#f1ebdf;padding:22px 40px 16px;transform:rotate(-3deg);box-shadow:12px 12px 0 #ffd400}
+#f1 .sello .an{font-size:126px}
+#f1 .sub{position:absolute;left:70px;top:1470px;font-family:SG;font-weight:700;font-size:40px;line-height:1.2;color:#f1ebdf;max-width:950px}
+#f1 .sub em{font-style:normal;background:#ffd400;color:#0b0b0b;padding:0 10px}
+#f1 .pie{position:absolute;left:70px;bottom:74px;font-family:JB;font-size:22px;letter-spacing:.06em;color:#ffd400;max-width:960px;line-height:1.4}
+#f1 svg{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:6;pointer-events:none}
+
+/* ---------- CUADRO 2: Vera en el celular (captura real PENDIENTE) ---------- */
+#f2{left:1080px;background:#f1ebdf;color:#0b0b0b}
+#f2 h1{position:absolute;left:62px;top:168px;font-size:92px;z-index:5;line-height:1.04}
+#f2 h1 .k{display:inline-block;background:#ffd400;padding:0 14px;transform:rotate(-2deg)}
+#ph{position:absolute;left:0;top:0;transform-origin:0 0}
+#scr{position:absolute;overflow:hidden;background:#efe7dd;z-index:3}
+.sb{height:62px;background:#f7f5f2;display:flex;align-items:flex-end;justify-content:space-between;padding:0 44px 6px;font-weight:700;font-size:21px;font-family:system-ui,sans-serif}
+.hd{height:92px;background:#f7f5f2;border-bottom:1px solid #dcd6cd;display:flex;align-items:center;gap:14px;padding:0 18px;font-family:system-ui,sans-serif}
+.hd .bk{font-size:38px;color:#128c7e;line-height:1}.hd img{width:66px;height:66px;border-radius:50%;object-fit:cover}
+.hd b{font-size:27px;display:block;line-height:1.15}.hd small{font-size:20px;color:#128c7e}
+.chat{padding:16px 16px;font-family:system-ui,sans-serif;display:flex;flex-direction:column;gap:14px;background-color:#efe7dd;background-image:radial-gradient(rgba(120,100,70,.08) 2px,transparent 2.4px);background-size:30px 30px;height:100%}
+.b{position:relative;max-width:600px;padding:12px 14px 9px;border-radius:18px;font-size:25px;line-height:1.28;box-shadow:0 2px 3px rgba(0,0,0,.14)}
+.b.out{background:#d9fdd3;align-self:flex-end;border-top-right-radius:5px}
+.b time{display:block;text-align:right;font-size:16px;color:#7b8389;margin-top:2px}
+.fw{font-size:18px;color:#6b7177;font-style:italic;margin-bottom:4px}
+.hl{background:#ffd400;padding:0 4px}
+.tap{background:#0b0b0b;color:#0b0b0b;border-radius:3px}
+.pend{align-self:flex-start;width:600px;border:5px dashed #ff2d1f;border-radius:20px;background:rgba(255,255,255,.82);padding:26px 24px}
+.pend b{display:block;font-family:AN;font-weight:400;font-size:52px;line-height:1.0;color:#ff2d1f;margin-bottom:14px;text-transform:uppercase}
+.pend p{font-family:JB,monospace;font-size:21px;line-height:1.4;color:#0b0b0b}
+.pend .ln{height:18px;background:#e4ddd1;border-radius:9px;margin-top:16px}
+.pend .ln.s{width:70%}
+.inp{position:absolute;left:0;right:0;bottom:0;height:90px;background:#f7f5f2;display:flex;align-items:center;gap:14px;padding:0 20px 12px;font-family:system-ui}
+.inp div{flex:1;height:56px;border-radius:30px;background:#fff;border:1px solid #e2ddd5;font-size:23px;color:#9aa1a6;display:flex;align-items:center;padding-left:24px}
+.inp span{width:58px;height:58px;border-radius:50%;background:#128c7e}
+#cam{position:absolute;width:24px;height:24px;border-radius:50%;background:#050505;z-index:4}
+#glare{position:absolute;z-index:4;pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.16) 0,rgba(255,255,255,0) 24%)}
+
+/* ---------- CUADRO 3: la entrega ---------- */
+#f3{left:2160px;background:#ff2d1f;color:#f1ebdf}
+#f3 .kick{position:absolute;left:70px;top:205px;font-family:JB;font-size:26px;letter-spacing:.1em;background:#0b0b0b;color:#ffd400;padding:11px 16px}
+#f3 h1{position:absolute;left:64px;top:290px;font-size:132px;line-height:.95}
+#f3 h1 .u{position:relative;color:#ffd400}
+#f3 ol{position:absolute;left:70px;right:66px;top:760px;list-style:none;display:flex;flex-direction:column;gap:36px}
+#f3 li{display:flex;gap:26px;align-items:flex-start}
+#f3 li .n{font-family:AN;font-size:100px;line-height:.86;color:#ffd400;width:110px;flex:none}
+#f3 li .an{font-size:58px;line-height:1.0}
+#f3 li p{font-family:SG;font-size:32px;line-height:1.22;margin-top:8px;color:#ffe9e6}
+#f3 .cierre{position:absolute;left:0;right:0;top:1470px;background:#0b0b0b;color:#f1ebdf;padding:46px 70px 50px}
+#f3 .cierre .an{font-size:78px;line-height:1.02}
+#f3 .cierre .an span{color:#19e66b}
+#f3 .url{position:absolute;left:70px;bottom:60px;font-family:JB;font-size:29px;color:#ffd400;z-index:3}
+#f3 svg{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:6;pointer-events:none}
+</style></head><body>
+
+<!-- CUADRO 1 (segundo 0 a 3,5) -->
+<section class="f" id="f1">
+ <div class="top"><b>CYBER MOBILE</b><span class="mono" style="color:#ffd400">CUADRO 1 · 0 – 3,5 s</span></div>
+ <div class="nots">
+  <div class="nt"><div class="av">🎁</div><div class="tx"><b>+54 9 11 ••• ••••</b><span>¡Felicitaciones! Ganaste un premio de Navidad 🎄</span></div><time>ahora</time></div>
+ </div>
+ <h1 class="an">TE GANASTE<br>UN PREMIO<br><span class="r">DE NAVIDAD.</span></h1>
+ <div class="sello"><div class="an">NO GANASTE NADA.</div></div>
+ <div class="sub">Lo que ganás si tocás el link es <em>que te vacíen la cuenta.</em></div>
+ <div class="pie">CASO REAL · DICIEMBRE 2026 · FUENTE: LA NACIÓN 16/12 + ALERTA ANSES (“EL BONO NO EXISTE”) · EL MENSAJE REAL LO ANALIZA VERA EN EL CUADRO 2</div>
+</section>
+
+<!-- CUADRO 2 (segundo 7 a 21) -->
+<section class="f" id="f2">
+ <div class="top"><b>CYBER MOBILE</b><span class="mono">CUADRO 2 · 7 – 21 s</span></div>
+ <h1 class="an">Antes de tocar<br>el link,<br><span class="k">se lo mandé a Vera.</span></h1>
+ <canvas id="ph"></canvas>
+ <div id="scr">
+  <div class="sb"><span>12:09</span><span>5G ▮</span></div>
+  <div class="hd"><span class="bk">‹</span><img src="vera-perfil.png"><div><b>Vera AI Antiestafas</b><small>en línea</small></div></div>
+  <div class="chat">
+   <div class="b out">
+    <div class="fw">↪ Mensaje reenviado</div>
+    Me llegó esto: <span class="hl">“Ganaste un premio de Navidad”</span>. Para reclamarlo tengo que entrar a <span class="tap">este-link-no-oficial.com</span> y poner mis datos. ¿Lo hago?<time>12:09 ✓✓</time>
+   </div>
+   <div class="pend">
+    <b>Acá va la<br>captura REAL<br>de Vera</b>
+    <p>Pendiente: Germán le pasa el mensaje real a Vera por WhatsApp y nos devuelve su respuesta (🔴 + las señales). Recién con esa captura se arma el reel.</p>
+    <div class="ln"></div><div class="ln s"></div>
+   </div>
+  </div>
+  <div class="inp"><div>Mensaje</div><span></span></div>
+ </div>
+ <div id="cam"></div><div id="glare"></div>
+ <span class="st" style="left:600px;top:1300px;transform:rotate(-4deg)">LINK TAPADO</span>
+ <span class="lab" style="left:70px;top:1835px">MONTAJE DE REFERENCIA · LA RESPUESTA REAL DE VERA REEMPLAZA ESTE RECUADRO</span>
+</section>
+
+<!-- CUADRO 3 (segundo 24 a 30) -->
+<section class="f" id="f3">
+ <div class="top"><b style="color:#f1ebdf">CYBER MOBILE</b><span class="mono" style="color:#ffd400">CUADRO 3 · 24 – 30 s</span></div>
+ <div class="kick">MANDÁSELO AL GRUPO DE LA FAMILIA</div>
+ <h1 class="an">3 SEÑALES DE<br>QUE EL PREMIO<br><span class="u">ES FALSO.</span></h1>
+ <ol>
+  <li><span class="n">1</span><div><div class="an">LLEGA DE LA NADA.</div><p>Nadie sortea plata que vos no jugaste. Si no te anotaste, no ganaste.</p></div></li>
+  <li><span class="n">2</span><div><div class="an">TE APURA.</div><p>“Reclamalo hoy”, “últimos cupos”. El apuro es para que no pienses.</p></div></li>
+  <li><span class="n">3</span><div><div class="an">EL LINK NO ES OFICIAL.</div><p>No es anses.gob.ar ni mercadopago.com.ar. Es un dominio parecido.</p></div></li>
+ </ol>
+ <div class="cierre"><div class="an">¿DUDÁS DE UN MENSAJE?<br><span>PASALO POR VERA.</span></div></div>
+ <div class="url">cybermobile.com.ar/agente</div>
+ <svg fill="none" stroke="#ffd400" stroke-width="10" stroke-linecap="round" id="ink3"></svg>
+</section>
+
+<script>
+// subrayado a mano bajo "ES FALSO."
+requestAnimationFrame(()=>{
+ const u=document.querySelector('#f3 h1 .u').getBoundingClientRect(); const L=u.left-2160, R=L+u.width, Y=u.bottom+4;
+ document.getElementById('ink3').innerHTML=`<path d="M${L-6},${Y} C${L+u.width*.3},${Y+10} ${L+u.width*.7},${Y-8} ${R+10},${Y+6}"/><path d="M${L+20},${Y+20} C${L+u.width*.4},${Y+28} ${L+u.width*.75},${Y+14} ${R-10},${Y+24}" stroke-width="7"/>`;
+});
+// celular: mano real con la pantalla reemplazada por el chat (misma técnica que la pieza aprobada 15/11)
+const im=new Image(); im.onload=()=>{
+ const c=document.getElementById('ph'); c.width=im.width; c.height=im.height; const x=c.getContext('2d'); x.drawImage(im,0,0);
+ const d=x.getImageData(0,0,c.width,c.height), p=d.data; let x0=1e9,y0=1e9,x1=0,y1=0;
+ for(let j=0;j<c.height;j++)for(let i=0;i<c.width;i++){const k=(j*c.width+i)*4; if(p[k+1]>110&&p[k+1]>p[k]*1.35&&p[k+1]>p[k+2]*1.35){ if(i<x0)x0=i;if(i>x1)x1=i;if(j<y0)y0=j;if(j>y1)y1=j; p[k]=6;p[k+1]=6;p[k+2]=8; } }
+ x.putImageData(d,0,0);
+ x0-=3;y0-=3;x1+=3;y1+=3; const TW=680, sc=TW/(x1-x0), TL=200, TT=600; c.style.transform=`translate(${TL-x0*sc}px,${TT-y0*sc}px) scale(${sc})`;
+ const s=document.getElementById('scr'), H=(y1-y0)*sc; for(const el of [s,document.getElementById('glare')]){el.style.left=TL+'px'; el.style.top=TT+'px'; el.style.width=TW+'px'; el.style.height=H+'px'; el.style.borderRadius=(TW*.085)+'px';}
+ const cm=document.getElementById('cam'); cm.style.left=(TL+TW/2-12)+'px'; cm.style.top=(TT+20)+'px';
+ setTimeout(()=>document.documentElement.setAttribute('data-listo','1'),300);
+}; im.src='mano.jpg';
+</script></body></html>
