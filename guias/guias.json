@@ -104,7 +104,8 @@
             "**Phishing por mail:** falsos avisos de bancos, tiendas, AFIP/ARCA o servicios de streaming.",
             "**Smishing (SMS):** \"tus puntos vencen\", \"deuda pendiente\", \"paquete en espera\" con un link acortado.",
             "**Por WhatsApp:** perfiles con el logo de PAMI, ANSES o tu banco que piden \"actualizar datos\".",
-            "**Vishing (llamada):** un supuesto empleado del banco que te pide un código o que instales una app."
+            "**Vishing (llamada):** un supuesto empleado del banco que te pide un código o que instales una app.",
+            "**Qrishing (código QR):** un QR pegado encima del real o enviado por chat que te lleva a una página falsa. Lo explicamos en la guía de [qrishing](/guias/que-es-qrishing)."
           ]
         },
         {
@@ -159,9 +160,14 @@
         {
           "q": "¿Cómo reviso si un link es seguro antes de abrirlo?",
           "a": "Mantenelo apretado, copialo y pegalo en el chat de Vera: lo revisan decenas de motores antivirus en segundos y te responde con un semáforo."
+        },
+        {
+          "q": "¿Qué es el qrishing?",
+          "a": "Es el phishing hecho con códigos QR: escaneás un QR y te manda a una página falsa que te roba datos o te desvía el pago. Mirá la guía de [qrishing](/guias/que-es-qrishing)."
         }
       ],
       "relacionadas": [
+        "que-es-qrishing",
         "como-saber-si-es-estafa",
         "estafas-por-whatsapp-mas-comunes",
         "verificar-estafa-whatsapp",
@@ -172,6 +178,89 @@
         "phishing-banco",
         "phishing-arca",
         "phishing-mercadopago"
+      ],
+      "actualizada": "2026-12-17"
+    },
+    {
+      "slug": "que-es-qrishing",
+      "publicada": "2026-12-17",
+      "actualizada": "2026-12-17",
+      "titulo": "Qué es el qrishing: la estafa del código QR (2026)",
+      "h1": "Qué es el qrishing: la estafa del código QR falso",
+      "descripcion": "Qué es el qrishing: la estafa del código QR falso en Argentina. Cómo reconocer un QR trucho antes de pagar y qué hacer si ya cargaste tus datos.",
+      "busqueda": "que es qrishing",
+      "resumen": "El **qrishing** es el phishing hecho con un código QR: lo escaneás y, en vez de llevarte al sitio real, te manda a una página falsa que te roba los datos o te desvía el pago. Los más comunes en Argentina son los QR pegados encima del verdadero en un parquímetro, un bar o una caja, y los que llegan por mail, redes o WhatsApp.",
+      "secciones": [
+        {
+          "h2": "Cómo funciona el qrishing",
+          "numerada": [
+            "**El QR trucho:** el estafador arma un código QR que no lleva al sitio oficial, sino a una página que controla él.",
+            "**El pego encima:** lo imprime en un sticker y lo pega arriba del QR real de un parquímetro, una mesa o una caja. También lo manda por mail, redes o WhatsApp.",
+            "**La página falsa:** al escanear, el celular abre una web que copia la del banco, el comercio o el organismo y te pide datos, clave o que pagues.",
+            "**El robo o el desvío:** lo que cargás viaja al estafador, o el pago que creés hacerle al comercio termina en la cuenta de él."
+          ]
+        },
+        {
+          "h2": "Dónde aparecen los QR falsos en Argentina",
+          "lista": [
+            "**Multas y parquímetros:** carteles de supuestas infracciones con un QR para \"pagar la multa\". **Señal:** una multa real no se paga escaneando un papel pegado en la calle.",
+            "**Bares, comercios y cajas:** un sticker con el QR del estafador tapa el QR verdadero del local. **Señal:** fijate que el código no tenga otro adhesivo encima ni los bordes despegados.",
+            "**QR por mail, redes o WhatsApp:** \"escaneá para cobrar tu reintegro\" o \"para validar tu cuenta\". **Señal:** nadie serio te hace cobrar o validar algo con un QR que te mandan por chat.",
+            "**Billeteras y \"devoluciones\":** un QR para recibir una supuesta transferencia. **Señal:** para RECIBIR plata nunca hace falta escanear un QR ni dar tu clave; el QR sirve para PAGAR."
+          ]
+        },
+        {
+          "h2": "Cómo reconocer un QR trucho antes de pagar",
+          "p": [
+            "El Ministerio de Justicia, en su guía [Con Vos en la Web](https://www.argentina.gob.ar/justicia/convosenlaweb/situaciones/como-me-protejo-al-utilizar-un-codigo-qr) (actualizada en octubre de 2026), recomienda estos cuidados:"
+          ],
+          "lista": [
+            "**Mirá que no haya un sticker pegado encima** del código original. Si ves un adhesivo o los bordes levantados, no escanees y avisá al local.",
+            "**Usá una app que muestre la dirección (URL) antes de abrirla** y revisá que el dominio sea exactamente el oficial, sin letras cambiadas ni terminaciones raras.",
+            "**Pagá con QR de forma presencial** en comercios habilitados. Evitá los QR que te llegan por redes, mail o chat.",
+            "**Antes de confirmar, revisá a quién le vas a pagar y el monto.** Si el nombre no coincide con el comercio, cancelá.",
+            "**Confirmá en tu billetera que el pago se hizo;** no te quedes solo con la pantalla que te muestra el vendedor."
+          ]
+        },
+        {
+          "h2": "Si ya escaneaste y cargaste datos",
+          "numerada": [
+            "**Si pusiste la clave o los datos de la tarjeta:** llamá ya a tu banco o billetera por el número oficial para bloquear y desconocer operaciones.",
+            "**Cambiá la clave** de la cuenta afectada y la de tu mail, que es la llave de las demás, y activá el segundo factor.",
+            "**Revisá tu celular:** si el QR te hizo descargar algo, pasá un antivirus y sacá la app que no reconozcas.",
+            "**Hacé la denuncia** en la fiscalía, la comisaría o ante la UFECI, con capturas y comprobantes.",
+            "**Ante la duda, verificá antes de pagar:** mandale a Vera el link al que te lleva el QR y te dice si es seguro."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué diferencia hay entre phishing y qrishing?",
+          "a": "Es la misma estafa con otro anzuelo: en el phishing te mandan un link; en el qrishing, un código QR que esconde ese link. En los dos casos terminás en una página falsa que te pide datos. Mirá también la guía de [phishing](/guias/que-es-phishing)."
+        },
+        {
+          "q": "¿Es peligroso escanear un código QR?",
+          "a": "El QR en sí no es peligroso: es solo una forma de guardar un link. El riesgo es a dónde te lleva. Por eso conviene usar una app que te muestre la dirección antes de abrirla y revisar que sea la oficial."
+        },
+        {
+          "q": "¿Cómo sé si el QR de un local fue cambiado?",
+          "a": "Fijate si hay un sticker pegado encima del código, con bordes levantados o que tape otro QR. Si algo no cierra, pedile al comercio el dato de pago por otra vía y avisá que revisen su cartel."
+        },
+        {
+          "q": "¿Un QR puede vaciarme la cuenta con solo escanearlo?",
+          "a": "Escanearlo casi nunca alcanza: el robo pasa cuando cargás datos o confirmás un pago en la página falsa. Si solo escaneaste y no pusiste nada, cerrá la página y no completes ningún formulario."
+        }
+      ],
+      "relacionadas": [
+        "que-es-phishing",
+        "como-saber-si-es-estafa",
+        "verificar-estafa-whatsapp",
+        "tienda-falsa-compras-online"
+      ],
+      "fichas": [
+        "phishing-mercadopago",
+        "phishing-banco",
+        "ecommerce-falso"
       ]
     },
     {
