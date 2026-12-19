@@ -1,7 +1,7 @@
 {
   "meta": {
     "mes": "diciembre de 2026",
-    "actualizado": "2026-12-19T01:00:40.238Z",
+    "actualizado": "2026-12-19T15:00:40.162Z",
     "version_schema": 3,
     "generado_por": "n8n"
   },
@@ -13,7 +13,7 @@
       "canal": "REDES",
       "act": 82,
       "delta": 0,
-      "riesgo": "alto",
+      "riesgo": "medio",
       "emergente": false,
       "como": "Los estafadores suplantan la identidad de entidades bancarias como Unicaja mediante engaños informáticos o llamadas para robar credenciales de acceso y realizar transferencias no autorizadas, obligando luego a los afectados a reclamar judicialmente la devolución de los fondos.",
       "detectar": "Reclamaciones judiciales a bancos por cargos no autorizados, fallos a favor de clientes estafados y maniobras fraudulentas con cuentas bancarias.",
@@ -118,39 +118,12 @@
     },
     {
       "pos": 3,
-      "key": "falso_reintegro@intl",
-      "nombre": "Falso reintegro estatal",
-      "canal": "MAIL",
-      "act": 65,
-      "delta": 0,
-      "riesgo": "alto",
-      "emergente": false,
-      "como": "Los estafadores envían correos electrónicos masivos suplantando al Fondo Nacional de Salud (Fonasa), informando a las víctimas sobre supuestos excedentes de dinero a cobrar. El mensaje incluye un enlace falso que redirige a una página web apócrifa para robar datos personales y bancarios.",
-      "detectar": "Recepción de correos sobre devoluciones de dinero o excedentes de salud que incluyen enlaces externos para completar formularios con datos bancarios o personales.",
-      "fuente": "El Cronista (Chile)",
-      "origen": "Chile",
-      "pais": "Chile",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3l2R1dGLS03VFBTa0ltQXJHWjVFRVRxYUd3VTRDVmE1VWN0SU0yS1oxYWo2ZWsyNTJESmtDRkVpX0xrRkhyb2tIbmVzWW5GcHlUTkpZMTNMb0xpZ0t3TlNKajJ3b0hNRWJYRUk5T2d1dm5rZ2xZVVZPSkJjTjFBZVozdVdGWlBZYkJDT0tYd0xFY2p5Y1JLaXlUbGNHek9Sa2JHMzY3Y1c5cWp1eGc5TnV6MW5iVUhSU0ZWMUtNeGkxTEM4NW9OQtIB4wFBVV95cUxNeFFINDUzVWthaHZacWotR0V4clM1TTdFVTVmQXI5WEFzYjFKaWNBR0NhVXY2Y3Y4NnZFanFNbTJqdzZyR01qWDlURy1TTE9ReHk5VjM4QUh0akN5TEsyemtZU1ZRaGEyd2dRdTVUSFJHeXZIa2RqcThrUTJvUTlNU0RsNDNzX3Y2dnQ0TkZMYUVJamF1V0p5LXJTTTJpLTdNS3Y3T0UzMEVPOUtMMFdYZm9BZlpXMVFwZWhfYVRKVmdLc01OUmJ1QVNxLUlVMnVVdWgwWFdHellOZnc2dWtlemU3Yw?oc=5",
-      "evidencias": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3l2R1dGLS03VFBTa0ltQXJHWjVFRVRxYUd3VTRDVmE1VWN0SU0yS1oxYWo2ZWsyNTJESmtDRkVpX0xrRkhyb2tIbmVzWW5GcHlUTkpZMTNMb0xpZ0t3TlNKajJ3b0hNRWJYRUk5T2d1dm5rZ2xZVVZPSkJjTjFBZVozdVdGWlBZYkJDT0tYd0xFY2p5Y1JLaXlUbGNHek9Sa2JHMzY3Y1c5cWp1eGc5TnV6MW5iVUhSU0ZWMUtNeGkxTEM4NW9OQtIB4wFBVV95cUxNeFFINDUzVWthaHZacWotR0V4clM1TTdFVTVmQXI5WEFzYjFKaWNBR0NhVXY2Y3Y4NnZFanFNbTJqdzZyR01qWDlURy1TTE9ReHk5VjM4QUh0akN5TEsyemtZU1ZRaGEyd2dRdTVUSFJHeXZIa2RqcThrUTJvUTlNU0RsNDNzX3Y2dnQ0TkZMYUVJamF1V0p5LXJTTTJpLTdNS3Y3T0UzMEVPOUtMMFdYZm9BZlpXMVFwZWhfYVRKVmdLc01OUmJ1QVNxLUlVMnVVdWgwWFdHellOZnc2dWtlemU3Yw?oc=5",
-          "medio": "El Cronista",
-          "pais": "Chile",
-          "titulo": "Advierten por estafa con correo electrónico sobre supuestos excedentes del Fonasa - El Cronista",
-          "anillo": 3,
-          "fecha": "2026-12-04T15:00:18.045Z"
-        }
-      ],
-      "provincias": []
-    },
-    {
-      "pos": 4,
       "key": "phishing_servicios@intl",
       "nombre": "Phishing de servicios (luz, gas, agua)",
       "canal": "MAIL",
       "act": 91,
       "delta": 0,
-      "riesgo": "medio",
+      "riesgo": "alto",
       "emergente": false,
       "como": "Los estafadores se hacen pasar por empresas de luz, gas o agua y ofrecen descuentos o bonificaciones (por ejemplo, para jubilados), o avisan de cortes y deudas. Por llamada, WhatsApp o redes sociales piden datos personales y bancarios, o mandan un link para \"pagar\" o \"adherirse\". Con eso se quedan con el dinero o toman el control de las cuentas.",
       "detectar": "Avisos de corte inminente, deudas o descuentos que llegan por canales no oficiales, con links o números que no son los de la factura, y pedidos de datos bancarios, claves o códigos. Verificá siempre con el número que figura en tu factura.",
@@ -203,25 +176,52 @@
       "provincias": []
     },
     {
+      "pos": 4,
+      "key": "falso_reintegro@intl",
+      "nombre": "Falso reintegro estatal",
+      "canal": "MAIL",
+      "act": 65,
+      "delta": 0,
+      "riesgo": "alto",
+      "emergente": false,
+      "como": "Los estafadores envían correos electrónicos masivos suplantando al Fondo Nacional de Salud (Fonasa), informando a las víctimas sobre supuestos excedentes de dinero a cobrar. El mensaje incluye un enlace falso que redirige a una página web apócrifa para robar datos personales y bancarios.",
+      "detectar": "Recepción de correos sobre devoluciones de dinero o excedentes de salud que incluyen enlaces externos para completar formularios con datos bancarios o personales.",
+      "fuente": "El Cronista (Chile)",
+      "origen": "Chile",
+      "pais": "Chile",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3l2R1dGLS03VFBTa0ltQXJHWjVFRVRxYUd3VTRDVmE1VWN0SU0yS1oxYWo2ZWsyNTJESmtDRkVpX0xrRkhyb2tIbmVzWW5GcHlUTkpZMTNMb0xpZ0t3TlNKajJ3b0hNRWJYRUk5T2d1dm5rZ2xZVVZPSkJjTjFBZVozdVdGWlBZYkJDT0tYd0xFY2p5Y1JLaXlUbGNHek9Sa2JHMzY3Y1c5cWp1eGc5TnV6MW5iVUhSU0ZWMUtNeGkxTEM4NW9OQtIB4wFBVV95cUxNeFFINDUzVWthaHZacWotR0V4clM1TTdFVTVmQXI5WEFzYjFKaWNBR0NhVXY2Y3Y4NnZFanFNbTJqdzZyR01qWDlURy1TTE9ReHk5VjM4QUh0akN5TEsyemtZU1ZRaGEyd2dRdTVUSFJHeXZIa2RqcThrUTJvUTlNU0RsNDNzX3Y2dnQ0TkZMYUVJamF1V0p5LXJTTTJpLTdNS3Y3T0UzMEVPOUtMMFdYZm9BZlpXMVFwZWhfYVRKVmdLc01OUmJ1QVNxLUlVMnVVdWgwWFdHellOZnc2dWtlemU3Yw?oc=5",
+      "evidencias": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3l2R1dGLS03VFBTa0ltQXJHWjVFRVRxYUd3VTRDVmE1VWN0SU0yS1oxYWo2ZWsyNTJESmtDRkVpX0xrRkhyb2tIbmVzWW5GcHlUTkpZMTNMb0xpZ0t3TlNKajJ3b0hNRWJYRUk5T2d1dm5rZ2xZVVZPSkJjTjFBZVozdVdGWlBZYkJDT0tYd0xFY2p5Y1JLaXlUbGNHek9Sa2JHMzY3Y1c5cWp1eGc5TnV6MW5iVUhSU0ZWMUtNeGkxTEM4NW9OQtIB4wFBVV95cUxNeFFINDUzVWthaHZacWotR0V4clM1TTdFVTVmQXI5WEFzYjFKaWNBR0NhVXY2Y3Y4NnZFanFNbTJqdzZyR01qWDlURy1TTE9ReHk5VjM4QUh0akN5TEsyemtZU1ZRaGEyd2dRdTVUSFJHeXZIa2RqcThrUTJvUTlNU0RsNDNzX3Y2dnQ0TkZMYUVJamF1V0p5LXJTTTJpLTdNS3Y3T0UzMEVPOUtMMFdYZm9BZlpXMVFwZWhfYVRKVmdLc01OUmJ1QVNxLUlVMnVVdWgwWFdHellOZnc2dWtlemU3Yw?oc=5",
+          "medio": "El Cronista",
+          "pais": "Chile",
+          "titulo": "Advierten por estafa con correo electrónico sobre supuestos excedentes del Fonasa - El Cronista",
+          "anillo": 3,
+          "fecha": "2026-12-04T15:00:18.045Z"
+        }
+      ],
+      "provincias": []
+    },
+    {
       "pos": 5,
       "key": "ecommerce_falso@intl",
       "nombre": "Tienda online falsa",
-      "canal": "MARKETPLACE",
-      "act": 97,
-      "delta": 0,
-      "riesgo": "medio",
+      "canal": "REDES",
+      "act": 98,
+      "delta": 1,
+      "riesgo": "alto",
       "emergente": false,
-      "como": "Los ciberdelincuentes aprovechan las ofertas de Black Friday para publicar anuncios falsos de venta de vehículos en internet. Engañan a los compradores interesados ofreciendo precios muy atractivos, exigen pagos adelantados o seña mediante transferencias y luego desaparecen sin entregar el automóvil.",
-      "detectar": "Precios sumamente bajos para vehículos en fechas de ofertas masivas y exigencias de pagos por adelantado sin ver el rodado.",
-      "fuente": "Potosinoticias.com (España)",
-      "origen": "España",
-      "pais": "España",
+      "como": "Los estafadores aprovechan fechas de alta demanda como el Black Friday para crear sitios web truchos que imitan a tiendas conocidas, ofreciendo productos con descuentos imposibles para engrupir a los compradores, quienes pagan con tarjeta pero jamás reciben la mercadería.",
+      "detectar": "Desconfiar de ofertas demasiado zarpadas, chequear bien la URL del sitio web para evitar clonaciones y usar métodos de pago seguros.",
+      "fuente": "Potosinoticias.com (Chile)",
+      "origen": "Chile",
+      "pais": "Chile",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU2pjV1V6T0ViUkdhMzM1ZHYxa2NzNFh4b2ZTQlc3R045Rnl6cF9QY0liV0ZTazNzTGZ6Qm52RWxaQTRiNUNYdk5seGxYb1BLeFViRFI4bnh2MzhtTUx6MFFrUlZLenlWQlBybUJJeGJpcTE2dnRMS0dDLVhmZGFwODZIRVNoREZFcWVNb2M2YjdLd2YzbmJxYzBVNEJ0YWEwdWcwb1pnLTg1dmlKWXBDNU1od2ZFbkZQbmZ4QnJNRTcyTkJO?oc=5",
       "evidencias": [
         {
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU2pjV1V6T0ViUkdhMzM1ZHYxa2NzNFh4b2ZTQlc3R045Rnl6cF9QY0liV0ZTazNzTGZ6Qm52RWxaQTRiNUNYdk5seGxYb1BLeFViRFI4bnh2MzhtTUx6MFFrUlZLenlWQlBybUJJeGJpcTE2dnRMS0dDLVhmZGFwODZIRVNoREZFcWVNb2M2YjdLd2YzbmJxYzBVNEJ0YWEwdWcwb1pnLTg1dmlKWXBDNU1od2ZFbkZQbmZ4QnJNRTcyTkJO?oc=5",
           "medio": "Potosinoticias.com",
-          "pais": "España",
+          "pais": "Chile",
           "titulo": "Fiscalía de SLP alerta sobre fraudes en la compra de paquetes vacacionales por internet - Potosinoticias.com",
           "anillo": 1,
           "fecha": "2026-10-13T14:00:25.696Z"
@@ -229,7 +229,7 @@
         {
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRmd5YXBRVWxSYW5UMlZET1V1RmtaRWJkU1RYLUh1UUhDenJRYk55UHoydDBpN2I4clIxSjFaM0pMYlZ5VEhvNkZwMjVZN185dW9aS242VWhBUmxXR3FzNXpSeXJGSEVOZGd3dlRIaWFZQWgzWGNyVkZXTWRhSkxRcVEzdUlOLUhjckJHczdhMjV6QQ?oc=5",
           "medio": "MONCLOA.COM",
-          "pais": "España",
+          "pais": "Chile",
           "titulo": "La Policía Nacional alerta del repunte de estafas online en el Black Friday: 429.677 casos en 2025 - MONCLOA.COM",
           "anillo": 1,
           "fecha": "2026-11-25T15:00:19.336Z"
@@ -237,7 +237,7 @@
         {
           "url": "https://www.ocu.org/tecnologia/ciberseguridad/noticias/suplantacion-lidl",
           "medio": "OCU",
-          "pais": "España",
+          "pais": "Chile",
           "titulo": "Cuidado: tiendas online falsas suplantando a Lidl",
           "anillo": 2,
           "fecha": "2026-09-09T04:00:24.463Z"
@@ -245,7 +245,7 @@
         {
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORW9RXzd4WENTSm5kZFpPdzhYdzMtc1FRWEpER0hTWE1xUTZxSW9YaHRoSE1TbHdUa2g3RExPanZDRC1uaDlaeUlfMFl3Ym1HbWtGcGk0NzA4eXFVd1J6eTk5eXJsWmkxNjVZcU0yUFlpaTdsWEdXTVF0amRIUXNFclZSemRTOXZEQ2FrN0l1bU02OXN3dW1ub2VWOWN2TnpPNUlzcXN3bzVRU2NxLURranJfYi1vVExnSzBWYVVIdHdXMndhYXQ3Rw?oc=5",
           "medio": "Canton Repository",
-          "pais": "España",
+          "pais": "Chile",
           "titulo": "Don't fall for phony Halloween costume deals | BBB Scam Alert - Canton Repository",
           "anillo": 2,
           "fecha": "2026-09-27T16:00:30.378Z"
@@ -253,7 +253,7 @@
         {
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWDZyb3BrOHpGeDNTUWRVbE45c2d3QXVRMjdVVmNhYlR1a0JCRjJxMVZ3Z1d1NGxxUGpQU3hOZlVIbHJSY1k0eHVMZS12cGVXbjZJaVpTV05qZnl0dEZXQnRfWi1hODVCNTBoZWpCSU95LVBRTGpCZWdnQk8zaC05c3NwUURkSEg4NnF2MnpORkVtWE5pa1Y2YUVoYkV6QlR1RmdZS1IzcXlKYldadXp3ZTZtMW5kcGdOZUU2TDUxU3FOQQ?oc=5",
           "medio": "Canton Repository",
-          "pais": "España",
+          "pais": "Chile",
           "titulo": "Use care with ads for holiday decor | BBB Scam Alert - Canton Repository",
           "anillo": 2,
           "fecha": "2026-10-11T14:00:18.494Z"
@@ -322,46 +322,11 @@
     },
     {
       "pos": 7,
-      "key": "marketplace_falso@intl",
-      "nombre": "Vendedor falso en marketplace",
-      "canal": "MARKETPLACE",
-      "act": 58,
-      "delta": 0,
-      "riesgo": "medio",
-      "emergente": false,
-      "como": "Los estafadores publican consolas PlayStation 5 a un precio muy tentador en plataformas de compraventa online. Los compradores, creyendo que adquieren el producto, pagan los 250 euros, pero en realidad la letra chica del aviso indica que solo están comprando una simple foto impresa de la consola.",
-      "detectar": "Precios exageradamente bajos para productos muy demandados, descripciones ambiguas que mencionan la venta de una imagen o caja vacía, y vendedores con perfiles nuevos.",
-      "fuente": "Diario TAG (España)",
-      "origen": "España",
-      "pais": "España",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNREx2alNjcmdMSEFoZVNvYkJodmJBNERGTXpwLWhMNDh6U1JhVUpRaE9lTEJUd05qR3NkdFozNkhXQURsTURkQTFJSDNNQnVUYy05ck1nT2hxaHNDTU1rcHhIUmdNWG5pdFQ3SXpjVlNRWEdPMTVsdTZsVlpTeUJycVgtTzJ6RjBrMGx4UGVKQWRCRnhjNTB6Q2F4SzR3eC1rVnFfX3kyNnJFNHNiN3c?oc=5",
-      "evidencias": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNREx2alNjcmdMSEFoZVNvYkJodmJBNERGTXpwLWhMNDh6U1JhVUpRaE9lTEJUd05qR3NkdFozNkhXQURsTURkQTFJSDNNQnVUYy05ck1nT2hxaHNDTU1rcHhIUmdNWG5pdFQ3SXpjVlNRWEdPMTVsdTZsVlpTeUJycVgtTzJ6RjBrMGx4UGVKQWRCRnhjNTB6Q2F4SzR3eC1rVnFfX3kyNnJFNHNiN3c?oc=5",
-          "medio": "Diario TAG",
-          "pais": "España",
-          "titulo": "Retiran la mercadería y después desconocen el pago: cómo prevenir esta estafa - Diario TAG",
-          "anillo": 3,
-          "fecha": "2026-11-14T01:00:18.009Z"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT1R2OTJSd3BLUXZWN2tFdWV2TUxuMkdzS29iTXpRaGtORm9JaUJnY3Bla2tQT2ZleTlCZGRXOWRhc3h1WXhKYmhVdWtYVU9YWUxRV3dLZHc1X3ZVMWMyTGVhR3ZxNHFNZUF4a0VPNHM0a2hkTFdKd25LNTR0Ri1QRkxDWWxWYXpxQ2U4OHhESGNjT0xuZnBXcUNvTHNwVlBvemhkX0ktM2o2S3lMZ1E1N1RaOUxJYTZQLWxYOFVDONIBxAFBVV95cUxPVzZQTlZLRDZkNkNWUmp4Zk5DS1A2NDR1SXBpVUVVS3hNc0l3MnhjUi1QcDlRcjFUSWtCaTNibWpOUEQwSy13QmNTbjJLSnlUT21fWVUtSHgxSVZNZVE0R25DYTBEUFdsYXhIamQxN2RWZjM5b0V6YkIwY2QzajdXbXpXb2RLeDU4dzlWXzNQLWVRdWNBTm9Cb2RnZTdLV05zbTRSSVZDcjlhWDFxWTBWTEdFd1ZvN2lXbU1rUzhBMmRVeFgw?oc=5",
-          "medio": "Noticias de Gipuzkoa",
-          "pais": "España",
-          "titulo": "La nueva estafa online: anuncian una PS5 por 250 euros, pero solo venden su foto - Noticias de Gipuzkoa",
-          "anillo": 3,
-          "fecha": "2026-11-21T15:00:18.892Z"
-        }
-      ],
-      "provincias": []
-    },
-    {
-      "pos": 8,
       "key": "secuestro_whatsapp@intl",
       "nombre": "Secuestro de cuenta de WhatsApp",
       "canal": "WHATSAPP",
       "act": 85,
-      "delta": -1,
+      "delta": 0,
       "riesgo": "alto",
       "emergente": true,
       "como": "Los estafadores utilizan nuevos ganchos como supuestos stickers con audio relacionados con bonos gubernamentales para engañar a las víctimas. Al interactuar con el contenido malicioso, logran robar el acceso a la cuenta de WhatsApp de los usuarios para cometer más fraudes.",
@@ -415,6 +380,41 @@
       "provincias": []
     },
     {
+      "pos": 8,
+      "key": "marketplace_falso@intl",
+      "nombre": "Vendedor falso en marketplace",
+      "canal": "MARKETPLACE",
+      "act": 58,
+      "delta": 0,
+      "riesgo": "medio",
+      "emergente": false,
+      "como": "Los estafadores publican consolas PlayStation 5 a un precio muy tentador en plataformas de compraventa online. Los compradores, creyendo que adquieren el producto, pagan los 250 euros, pero en realidad la letra chica del aviso indica que solo están comprando una simple foto impresa de la consola.",
+      "detectar": "Precios exageradamente bajos para productos muy demandados, descripciones ambiguas que mencionan la venta de una imagen o caja vacía, y vendedores con perfiles nuevos.",
+      "fuente": "Diario TAG (España)",
+      "origen": "España",
+      "pais": "España",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNREx2alNjcmdMSEFoZVNvYkJodmJBNERGTXpwLWhMNDh6U1JhVUpRaE9lTEJUd05qR3NkdFozNkhXQURsTURkQTFJSDNNQnVUYy05ck1nT2hxaHNDTU1rcHhIUmdNWG5pdFQ3SXpjVlNRWEdPMTVsdTZsVlpTeUJycVgtTzJ6RjBrMGx4UGVKQWRCRnhjNTB6Q2F4SzR3eC1rVnFfX3kyNnJFNHNiN3c?oc=5",
+      "evidencias": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNREx2alNjcmdMSEFoZVNvYkJodmJBNERGTXpwLWhMNDh6U1JhVUpRaE9lTEJUd05qR3NkdFozNkhXQURsTURkQTFJSDNNQnVUYy05ck1nT2hxaHNDTU1rcHhIUmdNWG5pdFQ3SXpjVlNRWEdPMTVsdTZsVlpTeUJycVgtTzJ6RjBrMGx4UGVKQWRCRnhjNTB6Q2F4SzR3eC1rVnFfX3kyNnJFNHNiN3c?oc=5",
+          "medio": "Diario TAG",
+          "pais": "España",
+          "titulo": "Retiran la mercadería y después desconocen el pago: cómo prevenir esta estafa - Diario TAG",
+          "anillo": 3,
+          "fecha": "2026-11-14T01:00:18.009Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT1R2OTJSd3BLUXZWN2tFdWV2TUxuMkdzS29iTXpRaGtORm9JaUJnY3Bla2tQT2ZleTlCZGRXOWRhc3h1WXhKYmhVdWtYVU9YWUxRV3dLZHc1X3ZVMWMyTGVhR3ZxNHFNZUF4a0VPNHM0a2hkTFdKd25LNTR0Ri1QRkxDWWxWYXpxQ2U4OHhESGNjT0xuZnBXcUNvTHNwVlBvemhkX0ktM2o2S3lMZ1E1N1RaOUxJYTZQLWxYOFVDONIBxAFBVV95cUxPVzZQTlZLRDZkNkNWUmp4Zk5DS1A2NDR1SXBpVUVVS3hNc0l3MnhjUi1QcDlRcjFUSWtCaTNibWpOUEQwSy13QmNTbjJLSnlUT21fWVUtSHgxSVZNZVE0R25DYTBEUFdsYXhIamQxN2RWZjM5b0V6YkIwY2QzajdXbXpXb2RLeDU4dzlWXzNQLWVRdWNBTm9Cb2RnZTdLV05zbTRSSVZDcjlhWDFxWTBWTEdFd1ZvN2lXbU1rUzhBMmRVeFgw?oc=5",
+          "medio": "Noticias de Gipuzkoa",
+          "pais": "España",
+          "titulo": "La nueva estafa online: anuncian una PS5 por 250 euros, pero solo venden su foto - Noticias de Gipuzkoa",
+          "anillo": 3,
+          "fecha": "2026-11-21T15:00:18.892Z"
+        }
+      ],
+      "provincias": []
+    },
+    {
       "pos": 9,
       "key": "sextorsion@intl",
       "nombre": "Sextorsion",
@@ -459,59 +459,59 @@
     },
     {
       "pos": 10,
-      "key": "robo_identidad@intl",
-      "nombre": "Robo de identidad digital",
-      "canal": "REDES",
-      "act": 54,
-      "delta": 0,
+      "key": "acceso_remoto_app@intl",
+      "nombre": "App de acceso remoto",
+      "canal": "WHATSAPP",
+      "act": 56,
+      "delta": 1,
       "riesgo": "alto",
-      "emergente": false,
-      "como": "La empresa TransUnion emite una alerta sobre el incremento del fraude digital y las nuevas modalidades de robo de identidad. Los delincuentes utilizan información personal robada para solicitar créditos, abrir cuentas bancarias truchas o realizar compras a nombre de la víctima, afectando seriamente su historial financiero y reputación.",
-      "detectar": "Revisá periódicamente tus informes de crédito y movimientos bancarios para detectar solicitudes de préstamos o aperturas de cuentas que no hayas realizado.",
-      "fuente": "El Periódico (Guatemala)",
-      "origen": "Guatemala",
-      "pais": "Guatemala",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTGJ3TDJmdmxEQUVpSzU5RWxBWmNFYWVhQW1KUDFOZlc0NGhpUnRpa25xc0l5MDc1b0JpckV2cWdGTHV4dHpUTmlsbGhIUlBUZDZVYmdEYi1WTmJjSnRPSzFsdklsMmNZdTJpSUJYOWUyckFNQWtsMzJMTEpJTl9kNFJLcW1PSzBLTUx1N0RmMHRFUDlQaS15S0hlV2pJd2p6QkF6MElxUWnSAagBQVVfeXFMUGVBRzFIX1Q0ck44X2ZEbThIS3ppUUxBSV9vLWRSMVhiZUwwZGx0VUZvZnBfMEkybExma09RWXk2bjVSaXhFS09lako2cnJ6MVl1TnNZc1hlbElEZGE3RVJibXhFODFCWC1TczJJSm1INDA0SWlfUEhUdE1aTVdNV1NJSUJzSDNiek9MVU04M2dzMVFLMW4zNHFJaVFNQkdvX1p0cTRSZ3Q0?oc=5",
+      "emergente": true,
+      "como": "Los delincuentes se comunican con la víctima a través de una videollamada de WhatsApp y le solicitan que active la función de compartir pantalla bajo algun pretexto falso. De este modo, logran visualizar las aplicaciones bancarias, claves y códigos de validación que recibe el usuario en su dispositivo, facilitando el robo de sus fondos.",
+      "detectar": "Desconfiá si un desconocido te pide compartir la pantalla de tu celular en una videollamada, ya que ninguna entidad legítima te solicitará ver tu información confidencial de esta manera.",
+      "fuente": "segre.com",
+      "origen": "Exterior",
+      "pais": "Exterior",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaTJXOUVsWHJuaDZFeDFvSFpQbFFPYWE0bTl4ZUM5aldJMkplaXdOLVBhWjdhMDIzWjl6aUlTNk9HQ0RpTjgzc24weHNsX0tkY2htRUFqc0hHQ0FhSkhjakU0MVJhc2tHRHpOMGdKUDRkakVYeTJSNEhlVFBORmVxemRsalk1a3F0SGcwZTBYUHppNC1zcDVEdjA3S2FZMWpLczlzel9mZlRDZ3pNbWtXU1JGTEZ6S183YlQ5bnFPNG4?oc=5",
       "evidencias": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTGJ3TDJmdmxEQUVpSzU5RWxBWmNFYWVhQW1KUDFOZlc0NGhpUnRpa25xc0l5MDc1b0JpckV2cWdGTHV4dHpUTmlsbGhIUlBUZDZVYmdEYi1WTmJjSnRPSzFsdklsMmNZdTJpSUJYOWUyckFNQWtsMzJMTEpJTl9kNFJLcW1PSzBLTUx1N0RmMHRFUDlQaS15S0hlV2pJd2p6QkF6MElxUWnSAagBQVVfeXFMUGVBRzFIX1Q0ck44X2ZEbThIS3ppUUxBSV9vLWRSMVhiZUwwZGx0VUZvZnBfMEkybExma09RWXk2bjVSaXhFS09lako2cnJ6MVl1TnNZc1hlbElEZGE3RVJibXhFODFCWC1TczJJSm1INDA0SWlfUEhUdE1aTVdNV1NJSUJzSDNiek9MVU04M2dzMVFLMW4zNHFJaVFNQkdvX1p0cTRSZ3Q0?oc=5",
-          "medio": "El Periódico",
-          "pais": "Guatemala",
-          "titulo": "Los Mossos alertan de una nueva ciberestafa: 'clonan' tu tarjeta con el móvil para sacar dinero del cajero - El Periódico",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaTJXOUVsWHJuaDZFeDFvSFpQbFFPYWE0bTl4ZUM5aldJMkplaXdOLVBhWjdhMDIzWjl6aUlTNk9HQ0RpTjgzc24weHNsX0tkY2htRUFqc0hHQ0FhSkhjakU0MVJhc2tHRHpOMGdKUDRkakVYeTJSNEhlVFBORmVxemRsalk1a3F0SGcwZTBYUHppNC1zcDVEdjA3S2FZMWpLczlzel9mZlRDZ3pNbWtXU1JGTEZ6S183YlQ5bnFPNG4?oc=5",
+          "medio": "segre.com",
+          "pais": "Exterior",
+          "titulo": "La Guardia Civil alerta de una nueva estafa, esta vez con apps falsas para ver partidos de fútbol - segre.com",
           "anillo": 1,
-          "fecha": "2026-11-02T01:00:18.495Z"
+          "fecha": "2026-09-05T04:00:30.470Z"
         },
         {
-          "url": "https://ogp.me/menores/tematicas/suplantacion-de-identidad",
-          "medio": "Ogp",
-          "pais": "Guatemala",
-          "titulo": "Suplantación de identidad",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdlNrVEU5cE1Qd1lQYmpmOHMzMWFsZ3BiTG5iNndGZkstM3lsNk40eHZkX2E5SmhjbU1FajdnbTdmdERNdnpMRXV4aUdYTmpqWHhUdTc4ZHhtZWQ4dm51QnJ5YWM4VlRrMWsyaVNPaU1HVGZPU1FNQVJETzVqaXdxQmxGbzMtOTltUXh5QWVwQ0FJYTcwSjJmazlWNC1rMjZKZnpodXFLeHBTa20tUTFYU2JJTzd4ZUdRYzlLV29mSmVDNllpV1Zqd0EtUFZBSThSQXc?oc=5",
+          "medio": "El Debate - Uruguay",
+          "pais": "Exterior",
+          "titulo": "Policía de Castillos alerta por nueva modalidad de estafa telefónica en la ciudad - El Debate - Uruguay",
           "anillo": 1,
-          "fecha": "2026-11-10T01:00:18.581Z"
+          "fecha": "2026-09-06T04:00:28.007Z"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnBWbHFJXzloaU9Vb0NfeE9qajd3VnRuTmcxU010MVZpbG95ZXFWMzVGOFdzbUdIMThUbHpuUVhxaXdNNG5IV2d3Q2xVanE4R2w5OUFvRG9vR2ItUkQ0bERKMmV3ZUdGdXczMkh4M0kwR3pfN2ZfcnktQzlBRFptUXB0UWFZV3hrS0ZGbmxlNWNQUW5GLVhGcjNIT284cTJ6V0N5MXM1Tnh2eUlEMEFvWkFzUWplZXZ3b2VBLUhKNDU3eF9w?oc=5",
-          "medio": "El Pitazo",
-          "pais": "Guatemala",
-          "titulo": "Estafas con Cashea: delincuentes roban cuentas para comprar productos a nombre de otros usuarios - El Pitazo",
-          "anillo": 3,
-          "fecha": "2026-10-23T00:00:19.797Z"
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTll0SS1Bamp1YWVVaGg1R3ptbnd4d0VOYldhaU83bklhZXN6TWFEMmJaSy0wckl3SVZkMXRoeEpnSXRJUWVzRGJsT3NaaTRYX3NMalZRQ3lPZFh5RU1ZTW54ZTc0RGpxdzVyM2dTLU9QT0d3NmlvRzVCTUJWM1FoWlM5dThtNmtVNmhmQ1dLcGg0WDgxTlJFQ1MweHI1dkHSAaQBQVVfeXFMTVYtWXc0T3FYeUoyWGxGcGpQeFdEX3JMZWFPNHRLSmo0YzNUaDZWVUNFWmhMYWRLeUh4QzgwOUZFWnRpOGoxODNvZ3dCRFVRU3RvcXV6cDNKekRUaW9OX0tNSC1LcDcwWkw4VFJNVmlFaC1RMUNNTmhxb2VlbjZOY0g5LVdUOGVYb0VNVm9KY1l0dzV5d1FIVGQwNnpLZ1lWSnN4bVo?oc=5",
+          "medio": "eldiariocantabria.es",
+          "pais": "Exterior",
+          "titulo": "El Instituto Nacional de Ciberseguridad alerta de una nueva modalidad de estafa - eldiariocantabria.es",
+          "anillo": 1,
+          "fecha": "2026-09-09T16:00:29.430Z"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdzg5eHlFZ0NXNDQ4cEtzQlpIaGdkR0R2QXdjeXA5V1lsWFJha0Rqbk10dlR6NXZrcVZOY3JmUFdlT2s1cFl2UXVETzZ1WW1EV0x6WG1IUFlySHhZazJiWldISEl3V1RlcWEwNUJweEVhMjRVTWF4Q1ZxRGpYZGxsUC1oYw?oc=5",
-          "medio": "Alta Densidad",
-          "pais": "Guatemala",
-          "titulo": "Tu tarjeta bancaria puede terminar en el celular de un delincuente: así es el nuevo fraude con Apple Pay y Google Pay - Alta Densidad",
-          "anillo": 3,
-          "fecha": "2026-12-02T01:00:18.281Z"
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOVh2TTNRVFd1dG9acmtqYk9zTTYzTE45VHhRcTJuVWxwYTNEZ1d1ZlI2Z2tLeDBEV0NrdnpUb1JneGh0MC1YSGdMR05PZDlET2pmbTdObHM4NF9sbXFUNEFRVmY0RG9HS0dUSDNCTnNSRDk3eEE5NkZrLWJaenVReklFekFSdENsSFY0c0dCVUdTQmJPYUVFaVZvTVp3SnMtVy0xd2hyUm5VajRNb1ZzT2Q5RTV3bVBzN1N1RmQtSTY1TDZDeEtV?oc=5",
+          "medio": "VilaPress",
+          "pais": "Exterior",
+          "titulo": "La Diputación de Barcelona alerta del fraude digital a las personas mayores - VilaPress",
+          "anillo": 1,
+          "fecha": "2026-10-03T14:00:18.790Z"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYXZxcUxURmNlOW1NTEpQeUhyTmhwMFUyUlpobnlrcU82c19ybHo2UU5CeDhzQW5GZ3NMYWVpX3pSLWdLMlRwZU8zaXdjLUpROWVJTEdkRlRyOWM3WjE4RkVxcnhNLU12YkVMaUF2aF83bjc0VzRFclNTam5KcnhNQ3BUQlRLa1B5QV9VNkJsRWRwa2I0YnF2SlRYdlJqLTVkcWFuYUltazRNV1puV01nNUJXN1F3VnpiWXRVLU43VUhqcVo2bFVnQTFvTXRza3NzNUZ6QndGWEo3QQ?oc=5",
-          "medio": "Risaraldahoy.com",
-          "pais": "Guatemala",
-          "titulo": "Presidente del Senado denuncia nueva modalidad de suplantación de identidad para estafar a ciudadanos y funcionarios - Risaraldahoy.com",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPek4zb2tENjZYQnJuMlE4eFZadGlGZGlSaVZXbE55Umo3eGZKbzFJTWFKdmlKUW03aDNuZF9NVEtKeG1QU2JqV0pmdGd0WGEzY3Ztc1ZJTzRPa3ZjYnY5Q0EzMi1fZ3Bpckgxa3ZyaS1kSkVZWTNVNXMxaUIydHU4YVFMcGQ4YW95bWdxT0xlSW5NME1fSUdwTG0wbUNmUjMtZVh0TkZWZFkwZlB6WVVkbzVvLXhueVBqb1Z6WUlKMUxjbEJrQjQwN01KQlNvRU1DUXc3MmpraHJub0NwaEx2bVJhVkFQeE91?oc=5",
+          "medio": "Albaceteabierto",
+          "pais": "Exterior",
+          "titulo": "Estafa Online: Investigan Grupo Criminal en Castilla La Mancha - Albaceteabierto",
           "anillo": 3,
-          "fecha": "2026-12-12T15:00:34.342Z"
+          "fecha": "2026-09-02T16:00:28.001Z"
         }
       ],
       "provincias": []
@@ -521,19 +521,19 @@
     "provincias": [
       {
         "nombre": "Buenos Aires",
-        "casos": 889,
+        "casos": 899,
         "modalidades": [
           "App de acceso remoto",
           "Phishing de servicios (luz, gas, agua)",
           "Deepfake de inversion con figuras publicas",
           "Secuestro de cuenta de WhatsApp",
           "Phishing bancario",
-          "Premios y sorteos falsos"
+          "Plataforma de inversion falsa"
         ]
       },
       {
         "nombre": "Santiago del Estero",
-        "casos": 208,
+        "casos": 209,
         "modalidades": [
           "App de acceso remoto",
           "Secuestro de cuenta de WhatsApp",
@@ -545,14 +545,14 @@
       },
       {
         "nombre": "Catamarca",
-        "casos": 195,
+        "casos": 197,
         "modalidades": [
           "App de acceso remoto",
-          "Falsa oferta laboral",
           "Secuestro de cuenta de WhatsApp",
+          "Falsa oferta laboral",
           "Phishing bancario",
-          "cuento del tio",
-          "Plataforma de inversion falsa"
+          "Plataforma de inversion falsa",
+          "cuento del tio"
         ]
       },
       {
@@ -581,7 +581,7 @@
       },
       {
         "nombre": "Córdoba",
-        "casos": 150,
+        "casos": 151,
         "modalidades": [
           "App de acceso remoto",
           "secuestro virtual",
@@ -776,8 +776,8 @@
       "delta": 0,
       "riesgo": "alto",
       "emergente": false,
-      "como": "Los estafadores contactaron telefónicamente a un jubilado haciéndose pasar por operadores o técnicos. Bajo diversos pretextos, lograron convencerlo para que descargue una aplicación de acceso remoto, con la cual tomaron el control de sus dispositivos y le robaron 8 millones de pesos de sus cuentas bancarias.",
-      "detectar": "Llamadas inesperadas de supuestos representantes bancarios o de entidades que solicitan la instalación de aplicaciones de control remoto en el celular o la computadora.",
+      "como": "Los estafadores engañaron a un jubilado haciéndose pasar por operadores del banco para robarle 8 millones de pesos. Mediante ardid telefónico, lograron que la víctima descargue una aplicación de acceso remoto o revele credenciales, vaciando sus cuentas bancarias.",
+      "detectar": "Llamadas inesperadas de supuestos empleados bancarios que solicitan la instalación de aplicaciones de asistencia remota o datos confidenciales de la cuenta.",
       "fuente": "Defensoria Santa Fe",
       "origen": "Argentina",
       "pais": "Argentina",
@@ -827,11 +827,11 @@
       "provincias": [
         {
           "nombre": "Buenos Aires",
-          "n": 455
+          "n": 456
         },
         {
           "nombre": "Santiago del Estero",
-          "n": 101
+          "n": 102
         },
         {
           "nombre": "Córdoba",
@@ -908,8 +908,8 @@
       "delta": 0,
       "riesgo": "alto",
       "emergente": false,
-      "como": "Los estafadores contactan a las víctimas a través de redes sociales para ofrecerles supuestas inversiones con ganancias extraordinarias y rápidas. Utilizan plataformas apócrifas que simulan rendimientos reales para convencerlos de depositar más dinero, hasta que finalmente bloquean los retiros y desaparecen.",
-      "detectar": "Promesas de retornos financieros desmedidos en poco tiempo y la utilización de plataformas de inversión desconocidas o no reguladas.",
+      "como": "Los estafadores promueven el uso de una aplicación apócrifa para realizar supuestas inversiones financieras con promesas de ganancias extraordinarias y rápidas. Las víctimas depositan su dinero creyendo operar en un mercado bursátil o cripto, pero la plataforma es una simulación que les impide retirar los fondos, concretando un fraude millonario.",
+      "detectar": "Ganancias garantizadas, presión para invertir rápido, pagos extra para poder retirar y ofertas para recuperar dinero perdido a cambio de una comisión.",
       "fuente": "0221",
       "origen": "Argentina",
       "pais": "Argentina",
@@ -959,7 +959,7 @@
       "provincias": [
         {
           "nombre": "Buenos Aires",
-          "n": 82
+          "n": 84
         },
         {
           "nombre": "Entre Ríos",
@@ -1001,15 +1001,87 @@
     },
     {
       "pos": 3,
+      "key": "deepfake_inversion",
+      "nombre": "Deepfake de inversion con figuras publicas",
+      "canal": "REDES",
+      "act": 87,
+      "delta": 1,
+      "riesgo": "alto",
+      "emergente": true,
+      "como": "Los estafadores utilizan inteligencia artificial para clonar la voz o la imagen de figuras públicas y difundir falsos anuncios o videos donde promocionan plataformas de inversión fraudulentas. El objetivo es engañar a los ciudadanos aprovechando la confianza en los famosos para robarles su dinero mediante falsas promesas de ganancias.",
+      "detectar": "Desconfiá de videos o audios donde famosos promocionen inversiones milagrosas o criptomonedas. Verificá siempre en sus redes oficiales y en medios masivos si realmente hicieron esa recomendación antes de poner un peso.",
+      "fuente": "Chequeado",
+      "origen": "Argentina",
+      "pais": "Argentina",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFR0Y0FLb0xGc0VNYktXbmNMLUdqSjAzbmFrV1ZidmlTN3F2Z3AwS01TSHlER1hfTV9GcV82QlUzVEtrYzRvbldQdjlfVGxpNms5VF9LN1NDdFBxU0luWG5nVV9QS1JQN2QtT2dueXF6djctWGJiREVNdFJ6cXJTbW90bEplbjVVaFFyMlExM3REWGt0SnY2QlQtUHJHX2E5cWFaTGVobVpxdjAwS0F1ajR3NW1oMHRTS2w0b3BnSmdSRUptY2JraHAzYmlJREhBdmJCcVdRNA?oc=5",
+      "evidencias": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFR0Y0FLb0xGc0VNYktXbmNMLUdqSjAzbmFrV1ZidmlTN3F2Z3AwS01TSHlER1hfTV9GcV82QlUzVEtrYzRvbldQdjlfVGxpNms5VF9LN1NDdFBxU0luWG5nVV9QS1JQN2QtT2dueXF6djctWGJiREVNdFJ6cXJTbW90bEplbjVVaFFyMlExM3REWGt0SnY2QlQtUHJHX2E5cWFaTGVobVpxdjAwS0F1ajR3NW1oMHRTS2w0b3BnSmdSRUptY2JraHAzYmlJREhBdmJCcVdRNA?oc=5",
+          "medio": "Chequeado",
+          "pais": "Argentina",
+          "titulo": "Es falso que La Nación publicó que emboscaron a Gabriel Batistuta: es una estafa con una criptomoneda - Chequeado",
+          "anillo": 2,
+          "fecha": "2026-12-02T15:00:22.694Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcmhjLTF3OEQwY0hOamJSQTZoR19nMU1MaWNkSGNiSEZ3WUNjeTRJZmtKT3FlYnZaVGFjQ0pTUVVkeWt4VlBRcTdZdzdXMzliZkxWQnpjaWZmbGdIWC1jUmdESTljWmlXSTJldGRxdlNTZ2Nfcmd1Y0piOU4tM19YWktmWGtrN3NIdENIV1dBOGhZdXJmLUhwbWxuaGJwbm9UVXlLb08xVmxNOHlxQUFjSEFTaWRYMkF6a0NnYzNDWUZOSU9hRU9N0gHWAUFVX3lxTE1XbjZmaEowWlVScXhfVEpEOW0wUUhKakgzUnByclMtdjBiMlJtbjBKcDFDUlhfdU9tVk9NckozVjBvSzZnOGwxYktwdFpuYkNicmhRb0JpWmdWMzRucmVzNEk0WWFoMFdqT3FBTzAzWkg1YnB1NWtYOWdWNkIzYzVuM2JrWVV2NjFHZTRzZkFTU253Sk9IdDBxc3BoSmZCQVM2Mm1kWEVZNk1XcWo3dTAzeGFBc29GSE9jQjliNVlhOFNVWkZqZHMtM3RPbFJkYVdOMFdSTXc?oc=5",
+          "medio": "Bardeo.news",
+          "pais": "Argentina",
+          "titulo": "Batistuta desmintió un supuesto accidente y alertó por una estafa virtual - Bardeo.news",
+          "anillo": 3,
+          "fecha": "2026-12-12T15:00:34.343Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLU5fa1YwTW1WbHhNbERmR3I2aURCdmpzQS15MEx2SUg2XzJDRGhBQXNiYXgzamVnQkJQMTd4MkFmbjMxOGNrQWU4ak9qVDhuX0J1ZVRIQWlyTG1EMzdmbWxLQmx1cDJkZVhpZFhKSFp3VlpZVlpIY1RnZGx4X1p3WlpBczhFTDZ2MDRFZHdyQ3ZHUmVMcTd4LWlXam96dw?oc=5",
+          "medio": "Las Rosas Digital",
+          "pais": "Argentina",
+          "titulo": "Usan a Batistuta en una noticia falsa para estafar - Las Rosas Digital",
+          "anillo": 3,
+          "fecha": "2026-12-13T01:00:17.544Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPa3VNRnpVOWs2NnhrODlxTkppT1ZhMnFnZ0ZlWGk2b2NiNS1LNG1BZ3FZT0w2RXIzWDlydlVidjQtQVM5ZFJWSXVheTVjTndvTk9oWmFBTFh0bGozcms2VGtKMzBlS0hxZ1lxaTZEQ2RXZEY2VXlyd1FCZ2JoNm43Q0d2bi1wV2JYd0RzUkU1clFMRlZxcExLcS11TTBZLThNSWNocEFvMzFwUWZpeGc3VTNhWUF0OGhGcGwxQ1A0enh3ekhnN2VRWDItUjZzS1hMdW5uM1FnZXo3cmpYQ21idVVfVzg0Vno2RGcyNkR30gGCAkFVX3lxTE52WnU0ZzRmNEdpVU1EaDlMVXZTQWxCc3hNQUlwMXlBYTlHaG9JOEdyNk9GbFUzMDRDNEtUQkRCTFczZHV1dnlvSEpsMEJZbVZOVVN0TVM0b0lfMm1kRzJHVUdnYzJmTlZDM1B3VWJOZGhlR2tnUkFDRlhwNEdMbEt2a0oyNEt5amFSeWU0TC1uVUFodFBJVFFoc0xvdXNncFdQaFhYcHREZVVCSW00VUJfZjloM2xRdEV4NUU0SlZDRlFubnN0YUEzcEdIQnJtM3RHU2c2d1FyR2JUM2xlaUFsODZiRTFiQmxUVGVaeFJUV3dBcXhzSWNzOXJPT0ZQQ2l3Zw?oc=5",
+          "medio": "TN",
+          "pais": "Argentina",
+          "titulo": "Georgina Barbarossa fue víctima de un intento de estafa virtual con IA: cuáles fueron los detalles que la alertaron - TN",
+          "anillo": 3,
+          "fecha": "2026-12-16T01:00:40.296Z"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZGU0S2tUTml5Z1JYUVNzRHJ1NFdWQ2hmN0dvbEM2X0gxVkpnQ2tWMWFmQTUyZGd6WjdNb1RaVXgxSkQ1SFpiWlFyT3k2OFpMcFdUbXk3VmRoX1pnTmNUUkZtV2JWaWROdkFaQy1WZmE5SWgwVFlVTTZoaUdoNDJRd2c4VjlIN2E4YUhBWTdBbzhHZXBwZXMzRkV6VjJoREl6RWR4b1AySEpSSnpXSFhTcHh2N0N5QzZkY2lF0gHAAUFVX3lxTE1iYTdqaUVHUUxJTGFCSXl1d1FhVDNUWUUwV2t3cWdKaWxtbmVvNGt1MnNEOUc1UFE0QmlVemwzRXNtbVpWSDRQSjNMS1pCdmk5UzVzM2N0bEtTcG9pQ0MwVmRNTXI3MlJxVlU4RnNfOEpqY1k3YU5BNU1BLU45a0JOSmJCYTdzbUZmOFZmVnFFLXpBdGc1NzNjcngwSmxKb2k2LTFmQlJxcEk0ampJcnpRN3FCNnk4RVhuMEhhSjFxbA?oc=5",
+          "medio": "Clarin.com",
+          "pais": "Argentina",
+          "titulo": "El relato de Georgina Barbarossa tras un intento de estafa virtual con IA: \"Si me pasó a mí, te puede pasar a vos\" - Clarin.com",
+          "anillo": 3,
+          "fecha": "2026-12-16T01:00:40.296Z"
+        }
+      ],
+      "provincias": [
+        {
+          "nombre": "Buenos Aires",
+          "n": 14
+        },
+        {
+          "nombre": "Santa Fe",
+          "n": 5
+        },
+        {
+          "nombre": "Salta",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "pos": 4,
       "key": "suplantacion_contacto",
       "nombre": "Suplantacion de un contacto conocido",
       "canal": "REDES",
       "act": 87,
       "delta": 0,
-      "riesgo": "alto",
+      "riesgo": "medio",
       "emergente": false,
-      "como": "Los delincuentes suplantaron la identidad de un conocido mediante una cuenta falsa para engañar a la víctima y lograr su objetivo. En este tipo de maniobras, suelen pedir dinero prestado o invitar a negocios falsos haciéndose pasar por allegados.",
-      "detectar": "Desconfiá si un conocido te contacta desde un número nuevo o perfil extraño pidiendo dinero urgente o favores económicos sin previa verificación por llamada.",
+      "como": "Los delincuentes suplantaron la identidad de un conocido de la víctima mediante una cuenta falsa o hackeada en redes sociales para intentar engañarlo y cometer una estafa virtual, logrando asustarlo antes de que pudiera advertir la maniobra fraudulenta.",
+      "detectar": "Desconfiá si un conocido te escribe desde una cuenta nueva o te pide dinero y favores urgentes. Verificá siempre por otra vía alternativa.",
       "fuente": "Ministerio Público Fiscal Córdoba",
       "origen": "Argentina",
       "pais": "Argentina",
@@ -1063,7 +1135,7 @@
         },
         {
           "nombre": "Buenos Aires",
-          "n": 38
+          "n": 39
         },
         {
           "nombre": "Santa Cruz",
@@ -1071,7 +1143,7 @@
         },
         {
           "nombre": "Córdoba",
-          "n": 18
+          "n": 19
         },
         {
           "nombre": "La Pampa",
@@ -1100,78 +1172,6 @@
       ]
     },
     {
-      "pos": 4,
-      "key": "deepfake_inversion",
-      "nombre": "Deepfake de inversion con figuras publicas",
-      "canal": "REDES",
-      "act": 86,
-      "delta": 0,
-      "riesgo": "alto",
-      "emergente": true,
-      "como": "Los delincuentes utilizan inteligencia artificial para clonar la voz o la imagen de personas famosas o de confianza, generando audios o videos falsos. Con este material engañoso, simulan promocionar supuestas inversiones muy rentables o piden dinero prestado de urgencia a través de redes sociales y aplicaciones de mensajería para estafar a las víctimas.",
-      "detectar": "Desconfiá de videos o audios donde famosos recomiendan plataformas milagrosas de inversión. Chequeá las redes oficiales de las personas involucradas y recordá que la IA puede falsificar rostros y voces.",
-      "fuente": "Chequeado",
-      "origen": "Argentina",
-      "pais": "Argentina",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFR0Y0FLb0xGc0VNYktXbmNMLUdqSjAzbmFrV1ZidmlTN3F2Z3AwS01TSHlER1hfTV9GcV82QlUzVEtrYzRvbldQdjlfVGxpNms5VF9LN1NDdFBxU0luWG5nVV9QS1JQN2QtT2dueXF6djctWGJiREVNdFJ6cXJTbW90bEplbjVVaFFyMlExM3REWGt0SnY2QlQtUHJHX2E5cWFaTGVobVpxdjAwS0F1ajR3NW1oMHRTS2w0b3BnSmdSRUptY2JraHAzYmlJREhBdmJCcVdRNA?oc=5",
-      "evidencias": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFR0Y0FLb0xGc0VNYktXbmNMLUdqSjAzbmFrV1ZidmlTN3F2Z3AwS01TSHlER1hfTV9GcV82QlUzVEtrYzRvbldQdjlfVGxpNms5VF9LN1NDdFBxU0luWG5nVV9QS1JQN2QtT2dueXF6djctWGJiREVNdFJ6cXJTbW90bEplbjVVaFFyMlExM3REWGt0SnY2QlQtUHJHX2E5cWFaTGVobVpxdjAwS0F1ajR3NW1oMHRTS2w0b3BnSmdSRUptY2JraHAzYmlJREhBdmJCcVdRNA?oc=5",
-          "medio": "Chequeado",
-          "pais": "Argentina",
-          "titulo": "Es falso que La Nación publicó que emboscaron a Gabriel Batistuta: es una estafa con una criptomoneda - Chequeado",
-          "anillo": 2,
-          "fecha": "2026-12-02T15:00:22.694Z"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcmhjLTF3OEQwY0hOamJSQTZoR19nMU1MaWNkSGNiSEZ3WUNjeTRJZmtKT3FlYnZaVGFjQ0pTUVVkeWt4VlBRcTdZdzdXMzliZkxWQnpjaWZmbGdIWC1jUmdESTljWmlXSTJldGRxdlNTZ2Nfcmd1Y0piOU4tM19YWktmWGtrN3NIdENIV1dBOGhZdXJmLUhwbWxuaGJwbm9UVXlLb08xVmxNOHlxQUFjSEFTaWRYMkF6a0NnYzNDWUZOSU9hRU9N0gHWAUFVX3lxTE1XbjZmaEowWlVScXhfVEpEOW0wUUhKakgzUnByclMtdjBiMlJtbjBKcDFDUlhfdU9tVk9NckozVjBvSzZnOGwxYktwdFpuYkNicmhRb0JpWmdWMzRucmVzNEk0WWFoMFdqT3FBTzAzWkg1YnB1NWtYOWdWNkIzYzVuM2JrWVV2NjFHZTRzZkFTU253Sk9IdDBxc3BoSmZCQVM2Mm1kWEVZNk1XcWo3dTAzeGFBc29GSE9jQjliNVlhOFNVWkZqZHMtM3RPbFJkYVdOMFdSTXc?oc=5",
-          "medio": "Bardeo.news",
-          "pais": "Argentina",
-          "titulo": "Batistuta desmintió un supuesto accidente y alertó por una estafa virtual - Bardeo.news",
-          "anillo": 3,
-          "fecha": "2026-12-12T15:00:34.343Z"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLU5fa1YwTW1WbHhNbERmR3I2aURCdmpzQS15MEx2SUg2XzJDRGhBQXNiYXgzamVnQkJQMTd4MkFmbjMxOGNrQWU4ak9qVDhuX0J1ZVRIQWlyTG1EMzdmbWxLQmx1cDJkZVhpZFhKSFp3VlpZVlpIY1RnZGx4X1p3WlpBczhFTDZ2MDRFZHdyQ3ZHUmVMcTd4LWlXam96dw?oc=5",
-          "medio": "Las Rosas Digital",
-          "pais": "Argentina",
-          "titulo": "Usan a Batistuta en una noticia falsa para estafar - Las Rosas Digital",
-          "anillo": 3,
-          "fecha": "2026-12-13T01:00:17.544Z"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPa3VNRnpVOWs2NnhrODlxTkppT1ZhMnFnZ0ZlWGk2b2NiNS1LNG1BZ3FZT0w2RXIzWDlydlVidjQtQVM5ZFJWSXVheTVjTndvTk9oWmFBTFh0bGozcms2VGtKMzBlS0hxZ1lxaTZEQ2RXZEY2VXlyd1FCZ2JoNm43Q0d2bi1wV2JYd0RzUkU1clFMRlZxcExLcS11TTBZLThNSWNocEFvMzFwUWZpeGc3VTNhWUF0OGhGcGwxQ1A0enh3ekhnN2VRWDItUjZzS1hMdW5uM1FnZXo3cmpYQ21idVVfVzg0Vno2RGcyNkR30gGCAkFVX3lxTE52WnU0ZzRmNEdpVU1EaDlMVXZTQWxCc3hNQUlwMXlBYTlHaG9JOEdyNk9GbFUzMDRDNEtUQkRCTFczZHV1dnlvSEpsMEJZbVZOVVN0TVM0b0lfMm1kRzJHVUdnYzJmTlZDM1B3VWJOZGhlR2tnUkFDRlhwNEdMbEt2a0oyNEt5amFSeWU0TC1uVUFodFBJVFFoc0xvdXNncFdQaFhYcHREZVVCSW00VUJfZjloM2xRdEV4NUU0SlZDRlFubnN0YUEzcEdIQnJtM3RHU2c2d1FyR2JUM2xlaUFsODZiRTFiQmxUVGVaeFJUV3dBcXhzSWNzOXJPT0ZQQ2l3Zw?oc=5",
-          "medio": "TN",
-          "pais": "Argentina",
-          "titulo": "Georgina Barbarossa fue víctima de un intento de estafa virtual con IA: cuáles fueron los detalles que la alertaron - TN",
-          "anillo": 3,
-          "fecha": "2026-12-16T01:00:40.296Z"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZGU0S2tUTml5Z1JYUVNzRHJ1NFdWQ2hmN0dvbEM2X0gxVkpnQ2tWMWFmQTUyZGd6WjdNb1RaVXgxSkQ1SFpiWlFyT3k2OFpMcFdUbXk3VmRoX1pnTmNUUkZtV2JWaWROdkFaQy1WZmE5SWgwVFlVTTZoaUdoNDJRd2c4VjlIN2E4YUhBWTdBbzhHZXBwZXMzRkV6VjJoREl6RWR4b1AySEpSSnpXSFhTcHh2N0N5QzZkY2lF0gHAAUFVX3lxTE1iYTdqaUVHUUxJTGFCSXl1d1FhVDNUWUUwV2t3cWdKaWxtbmVvNGt1MnNEOUc1UFE0QmlVemwzRXNtbVpWSDRQSjNMS1pCdmk5UzVzM2N0bEtTcG9pQ0MwVmRNTXI3MlJxVlU4RnNfOEpqY1k3YU5BNU1BLU45a0JOSmJCYTdzbUZmOFZmVnFFLXpBdGc1NzNjcngwSmxKb2k2LTFmQlJxcEk0ampJcnpRN3FCNnk4RVhuMEhhSjFxbA?oc=5",
-          "medio": "Clarin.com",
-          "pais": "Argentina",
-          "titulo": "El relato de Georgina Barbarossa tras un intento de estafa virtual con IA: \"Si me pasó a mí, te puede pasar a vos\" - Clarin.com",
-          "anillo": 3,
-          "fecha": "2026-12-16T01:00:40.296Z"
-        }
-      ],
-      "provincias": [
-        {
-          "nombre": "Buenos Aires",
-          "n": 12
-        },
-        {
-          "nombre": "Santa Fe",
-          "n": 5
-        },
-        {
-          "nombre": "Salta",
-          "n": 1
-        }
-      ]
-    },
-    {
       "pos": 5,
       "key": "phishing_banco",
       "nombre": "Phishing bancario",
@@ -1180,8 +1180,8 @@
       "delta": 0,
       "riesgo": "alto",
       "emergente": false,
-      "como": "Los estafadores contactan a las víctimas haciéndose pasar por entidades bancarias o plataformas de pago mediante llamados, mensajes o perfiles falsos. Mediante engaños, logran que las personas revelen sus credenciales de acceso, claves token o realicen transferencias a cuentas controladas por los delincuentes.",
-      "detectar": "Desconfiá de comunicaciones que urjan a blanquear claves o transferir dinero. Ningún banco oficial solicita datos sensibles por canales informales.",
+      "como": "Los delincuentes se valen de diversas metodologías digitales, como llamados telefónicos, mensajes de texto falsos o perfiles truchos en redes sociales, para suplantar la identidad de bancos y organismos. Su objetivo es engatusar a las víctimas para que entreguen sus claves o datos sensibles, logrando así vaciarles las cuentas o sacarles créditos a su nombre.",
+      "detectar": "Desconfiá siempre de comunicaciones que soliciten datos bancarios o contraseñas personales de forma urgente y revisá que los canales de contacto sean oficiales.",
       "fuente": "Diario El Día de La Plata",
       "origen": "Argentina",
       "pais": "Argentina",
@@ -1231,7 +1231,7 @@
       "provincias": [
         {
           "nombre": "Buenos Aires",
-          "n": 124
+          "n": 125
         },
         {
           "nombre": "Santiago del Estero",
@@ -1242,15 +1242,15 @@
           "n": 19
         },
         {
+          "nombre": "Catamarca",
+          "n": 9
+        },
+        {
           "nombre": "Entre Ríos",
           "n": 9
         },
         {
           "nombre": "Córdoba",
-          "n": 8
-        },
-        {
-          "nombre": "Catamarca",
           "n": 8
         },
         {
@@ -1288,12 +1288,12 @@
       "key": "secuestro_whatsapp",
       "nombre": "Secuestro de cuenta de WhatsApp",
       "canal": "WHATSAPP",
-      "act": 82,
-      "delta": 3,
+      "act": 84,
+      "delta": 2,
       "riesgo": "alto",
       "emergente": false,
-      "como": "Los delincuentes hackearon la cuenta de WhatsApp de una persona allegada a la víctima para hacerse pasar por ella. A través de mensajes, le pidieron dinero con urgencia bajo excusas inventadas, logrando engañarlo y generando una situación de alarma y preocupación.",
-      "detectar": "Desconfiá siempre si un contacto te pide dinero o transferencias urgentes por WhatsApp, incluso si es alguien conocido. Verificá llamándolo por teléfono.",
+      "como": "Los estafadores se apoderan de una cuenta de WhatsApp y utilizan fotos de perfil alteradas con inteligencia artificial para hacerse pasar por una persona conocida. Desde allí, contactan a sus allegados simulando una urgencia económica o pidiendo dinero prestado bajo falsos pretextos.",
+      "detectar": "Uso de números desconocidos o cuentas suplantadas que piden dinero urgente, sumado a fotos de perfil con anomalías visuales generadas por inteligencia artificial.",
       "fuente": "Chequeado",
       "origen": "Argentina",
       "pais": "Argentina",
@@ -1343,7 +1343,7 @@
       "provincias": [
         {
           "nombre": "Catamarca",
-          "n": 47
+          "n": 48
         },
         {
           "nombre": "La Pampa",
@@ -1355,7 +1355,7 @@
         },
         {
           "nombre": "Buenos Aires",
-          "n": 24
+          "n": 25
         },
         {
           "nombre": "Santa Cruz",
@@ -1382,7 +1382,7 @@
       "canal": "REDES",
       "act": 80,
       "delta": 0,
-      "riesgo": "medio",
+      "riesgo": "alto",
       "emergente": false,
       "como": "Los estafadores aprovechan las compras navideñas para crear sitios web falsos que simulan ser tiendas reconocidas. Ofrecen productos con grandes descuentos para atraer compradores, quienes ingresan sus datos de tarjetas y realizan pagos por mercadería que nunca reciben.",
       "detectar": "Precios demasiado bajos, dominios que imitan a una marca con pequeñas diferencias, tiendas sin historial ni datos de contacto reales y pagos solo por transferencia.",
@@ -1458,7 +1458,7 @@
       "canal": "TELEFONO",
       "act": 77,
       "delta": 0,
-      "riesgo": "medio",
+      "riesgo": "alto",
       "emergente": false,
       "como": "Los estafadores se hacen pasar por empresas de luz, gas o agua y ofrecen descuentos o bonificaciones (por ejemplo, para jubilados), o avisan de cortes y deudas. Por llamada, WhatsApp o redes sociales piden datos personales y bancarios, o mandan un link para \"pagar\" o \"adherirse\". Con eso se quedan con el dinero o toman el control de las cuentas.",
       "detectar": "Avisos de corte inminente, deudas o descuentos que llegan por canales no oficiales, con links o números que no son los de la factura, y pedidos de datos bancarios, claves o códigos. Verificá siempre con el número que figura en tu factura.",
@@ -1618,7 +1618,7 @@
       "canal": "REDES",
       "act": 69,
       "delta": 0,
-      "riesgo": "medio",
+      "riesgo": "alto",
       "emergente": true,
       "como": "Los estafadores contactan a las víctimas ofreciendo falsos puestos laborales en marcas reconocidas como Nvidia o Coca-Cola. Les proponen realizar entrevistas de trabajo fraudulentas y prometen pagos de hasta 600 dólares, buscando robarles información personal o exigirles dinero bajo algún pretexto.",
       "detectar": "Prometen altos pagos por supuestas entrevistas laborales rápidas para marcas internacionales de renombre contactando por redes sociales.",
@@ -1692,7 +1692,7 @@
       "canal": "TELEFONO",
       "act": 67,
       "delta": 0,
-      "riesgo": "medio",
+      "riesgo": "alto",
       "emergente": false,
       "como": "Los ciberdelincuentes mandan mensajes de texto haciéndose pasar por la ANSES con la excusa de gestionar un beneficio, un retroactivo o un falso aumento. Incluyen un enlace trucho que te lleva a una página web falsa idéntica a la oficial, donde te piden los datos de tus cuentas bancarias y claves para vaciartelas.",
       "detectar": "Fijate bien si el mensaje llega por canales oficiales de la ANSES y desconfiá de cualquier enlace web que te pida ingresar datos personales o bancarios.",
@@ -1735,8 +1735,8 @@
       "nombre": "Premios y sorteos falsos",
       "canal": "WHATSAPP",
       "act": 66,
-      "delta": 1,
-      "riesgo": "bajo",
+      "delta": 0,
+      "riesgo": "medio",
       "emergente": false,
       "como": "Los estafadores contactan a jubilados por WhatsApp ofreciéndoles supuestos viajes gratis que no están vinculados a la ANSES. El objetivo es engañar a las víctimas con falsos beneficios para obtener información personal, datos bancarios o realizar algún tipo de estafa económica.",
       "detectar": "Promesas de viajes gratis o beneficios sorpresivos para jubilados enviados a través de mensajes de WhatsApp por remitentes desconocidos.",
@@ -1774,12 +1774,12 @@
       "key": "prestamo_falso",
       "nombre": "Falso prestamo preaprobado",
       "canal": "TELEFONO",
-      "act": 56,
-      "delta": 1,
+      "act": 58,
+      "delta": 2,
       "riesgo": "alto",
       "emergente": false,
-      "como": "Un jubilado en San Isidro fue engañado mediante una estafa virtual donde los delincuentes lograron sacarle un crédito personal preaprobado por más de 17 millones de pesos a su nombre. La Justicia intervino y logró anular la maniobra financiera tras el fraude.",
-      "detectar": "La toma repentina de préstamos bancarios de gran monto a espaldas del cliente y llamadas sospechosas pidiendo datos sensibles o instalación de aplicaciones.",
+      "como": "Un jubilado en San Isidro fue víctima de una estafa virtual donde los delincuentes lograron engañarlo para sacarle datos personales y pedir un préstamo a su nombre por más de 17 millones de pesos, el cual finalmente pudo ser anulado por la justicia.",
+      "detectar": "Desconfiá de llamados supuestamente bancarios que soliciten datos sensibles o te guíen para operar cajeros o home banking bajo excusas de seguridad.",
       "fuente": "El Informante",
       "origen": "Argentina",
       "pais": "Argentina",
@@ -1829,7 +1829,7 @@
       "provincias": [
         {
           "nombre": "Buenos Aires",
-          "n": 9
+          "n": 10
         }
       ]
     },
@@ -1867,7 +1867,7 @@
       "canal": "REDES",
       "act": 48,
       "delta": 0,
-      "riesgo": "medio",
+      "riesgo": "alto",
       "emergente": true,
       "como": "",
       "detectar": "",
@@ -1990,12 +1990,12 @@
     {
       "id": "2026-12",
       "mes": "diciembre de 2026",
-      "actualizado": "2026-12-19T01:00:40.334Z",
+      "actualizado": "2026-12-19T15:00:40.272Z",
       "totalModalidades": 16,
       "internacionales": 10,
       "riesgo": {
-        "alto": 7,
-        "medio": 3,
+        "alto": 9,
+        "medio": 1,
         "bajo": 0
       },
       "top": [
@@ -2019,21 +2019,21 @@
         },
         {
           "pos": 3,
-          "nombre": "Suplantacion de un contacto conocido",
-          "act": 87,
-          "riesgo": "alto",
-          "canal": "REDES",
-          "fuente": "Ministerio Público Fiscal Córdoba",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdzB1dHZCdXhEZHZmazZjSUtnazR4N05qX1FfSmhpSnVuTG5MVWxJMnVpM0ZmT05FUlcwRkRRQjhTU2Vyb2xJX3JfdTJBRkk5a1Y1SGU2SGRZSXd6cm1UM0RxWWV6SmFfYjA3X05rbUFocFduZWMtVzJLQ3pOdVF4ZEZhbmdKY0tXOC16QWI3WQ?oc=5"
-        },
-        {
-          "pos": 4,
           "nombre": "Deepfake de inversion con figuras publicas",
-          "act": 86,
+          "act": 87,
           "riesgo": "alto",
           "canal": "REDES",
           "fuente": "Chequeado",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFR0Y0FLb0xGc0VNYktXbmNMLUdqSjAzbmFrV1ZidmlTN3F2Z3AwS01TSHlER1hfTV9GcV82QlUzVEtrYzRvbldQdjlfVGxpNms5VF9LN1NDdFBxU0luWG5nVV9QS1JQN2QtT2dueXF6djctWGJiREVNdFJ6cXJTbW90bEplbjVVaFFyMlExM3REWGt0SnY2QlQtUHJHX2E5cWFaTGVobVpxdjAwS0F1ajR3NW1oMHRTS2w0b3BnSmdSRUptY2JraHAzYmlJREhBdmJCcVdRNA?oc=5"
+        },
+        {
+          "pos": 4,
+          "nombre": "Suplantacion de un contacto conocido",
+          "act": 87,
+          "riesgo": "medio",
+          "canal": "REDES",
+          "fuente": "Ministerio Público Fiscal Córdoba",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdzB1dHZCdXhEZHZmazZjSUtnazR4N05qX1FfSmhpSnVuTG5MVWxJMnVpM0ZmT05FUlcwRkRRQjhTU2Vyb2xJX3JfdTJBRkk5a1Y1SGU2SGRZSXd6cm1UM0RxWWV6SmFfYjA3X05rbUFocFduZWMtVzJLQ3pOdVF4ZEZhbmdKY0tXOC16QWI3WQ?oc=5"
         },
         {
           "pos": 5,
@@ -2047,7 +2047,7 @@
         {
           "pos": 6,
           "nombre": "Secuestro de cuenta de WhatsApp",
-          "act": 82,
+          "act": 84,
           "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "Chequeado",
@@ -2057,7 +2057,7 @@
           "pos": 7,
           "nombre": "Tienda online falsa",
           "act": 80,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "REDES",
           "fuente": "PRENSA GOBIERNO DE MENDOZA",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYUZhclVlQzdtUzMzRWlPM01vSHJybF9BLU9YV3VEUHhlSmViMkJqcEx6MjRpNEQtTU90WTVGVUUwWk5jTzBuV2h3Z1cxb3lhZjIxZ0FlNzZmeXlBbllrOXBpSVNMM0xMNHNIeS01R2dzelR3ZENZNVVMYmVBT04wOFA3OFlXYkFBaTdLYl9faHNjc09QSHJYSXNfSDBaeVRqR0ZmNXlmX1lMbHRwRktlRXlhQkpNcmNJNmtMQXhHTno?oc=5"
@@ -2066,7 +2066,7 @@
           "pos": 8,
           "nombre": "Phishing de servicios (luz, gas, agua)",
           "act": 77,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "TELEFONO",
           "fuente": "Gobierno de Río Negro",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbEJDV3RLaWdENi1qcFhHb1V4TlJCYXVuNmxTRjE0TVRzQjRaNTkxNUJCa1JNWF9vaDlxeGhrWk5iaTZBY3loaVpXRkN3ODlLRjdvakNVVkt1WWc3NXluUGJpNXJsdmRabDRndmppY2hwV2RCU2ZjcUtSNXRSUFVIeVhjaFp2a09UX0RZUWc1TEFwOWFSOFlIZU9kdndQMTVyWk93NUtJVW9HNGYwbFBvSEtGcS1SN0JjaEE?oc=5"
@@ -2084,7 +2084,7 @@
           "pos": 10,
           "nombre": "Falsa oferta laboral",
           "act": 69,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "REDES",
           "fuente": "Chequeado",
           "url": "https://chequeado.com/el-explicador/estafas-virtuales-como-pueden-enganarte-con-mensajes-del-extranjero-que-ofrecen-trabajo-y-que-podes-hacer-para-evitar-caer-en-el-engano/"
@@ -2098,8 +2098,8 @@
       "totalModalidades": 13,
       "internacionales": 10,
       "riesgo": {
-        "alto": 6,
-        "medio": 4,
+        "alto": 10,
+        "medio": 0,
         "bajo": 0
       },
       "top": [
@@ -2125,7 +2125,7 @@
           "pos": 3,
           "nombre": "Phishing de PAMI",
           "act": 90,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "Diario Inforama - Catamarca",
           "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMUNWTkpxSXJnRGlKWTlPN0JwbS1aeUlBX3RybERGV0VZUGthTFpVRWNzU3BzNDZfcUxDMU53eHZOR3NWVjlSVGlUSk00QXB1eDhlUU9KZTFDbVRvVlpvLWtGcFNQTzRCbHlPNlVsTDZKUXB1QTJLTDBhdktxeEdsbDM1THRyZWQxUy1kR2dQaDlxa1hDdDVrY2FuVGdKNGpGYXR1X3FFclVVZkt4MGlwTmpsVDA0amxReFJMemtkaDZMZkM3NlNjaU5QT2xlUnh5RDFlT2RwVGNYcGN2SDBuUEoxR240SE91dEYzYzZxMEpIOFN1aV9zbmRKUWZYdWxlSVpDSm1KdHhpbnPSAZACQVVfeXFMUDFURFlReVNjX3plWDNYd1psRHRsS0lpZmxuVlpDdlZHR2phaHlwWHJSQmVXeXQyazg4MmlCbGRnSnd4VUlQMC1VZEhKU1VBbG9nbFlCZzQxdjVaSmxqcU91N3YydFhBTWktMENodWRZc3dNU0FTNHN3OVE4R0hzeFpvWHBJY0ZFNGF6S2VDNXRlQmRYdnAtLURXOUMydkZlZGgtRk5JdFNiNktKOTZTMVA4OVhkc21XcUxFTGhxRDJJN05KaFJkbHpNX3BtVkc5bzlwb19PbVRYZGplSU5mbk1fcVNMMmxMSHpVSm1NVmliM2xMVTU0aVFlWkdNeXY1NzZRR3ZKTkFtX1ZLWGVUTWE?oc=5"
@@ -2143,7 +2143,7 @@
           "pos": 5,
           "nombre": "Phishing de ARCA",
           "act": 84,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "diariomendoza.com.ar",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc3RKQnJ3MUpXbi1aU2llTlUtb3ZVUVJVNlhWQTZETWpnblZZUjZEMkxGZ3dPVXJxb0RiZC16SXo0U2RXSDhDMU9ySERfZ1hIZWNfZmhLUGpJeVlYOWM4VGo1MlFvWlZMczV0YUtXa1k4QU5HeDg5cmtUaUU1RTJXU2d1b0xnaWpHMGh5X1F6bmxZMGlpZG00aDMxaEVtcDVpMzdBRHdVeDNJd2NtY0tLa3dDRFN6aE83ZW0wM2VESnpVTFRVblJEeNIBzgFBVV95cUxNbTJGb210cndmc3hKeXZwdFg5enktbXhXeTJSSG53cGgyNWZvck9URk1JcTlUQWpSQ3pfQWYwVlZEbWtRaHRvaFc4TjBLcHJaaGJHWk5fS3JCM0ZhV0tUSWh1WFN1WmNZSXZrUkpDZmdpVFI2YVYwT3Z0RWZDM3ktN0pNRWJVVzNGUHh0MmxLOUhRQzduS2FQWDRpOVZmRTFkb2I4a3l0Q25tcXI3TUpWVFI1dlhGZW1JZ3JKYThhWjE0Q29KNTJIMnhXMlhJUQ?oc=5"
@@ -2152,7 +2152,7 @@
           "pos": 6,
           "nombre": "Falsa oferta laboral",
           "act": 80,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "Chequeado",
           "url": "https://chequeado.com/el-explicador/estafas-virtuales-como-pueden-enganarte-con-mensajes-del-extranjero-que-ofrecen-trabajo-y-que-podes-hacer-para-evitar-caer-en-el-engano/"
@@ -2179,7 +2179,7 @@
           "pos": 9,
           "nombre": "Tienda online falsa",
           "act": 76,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "REDES",
           "fuente": "PRENSA GOBIERNO DE MENDOZA",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYUZhclVlQzdtUzMzRWlPM01vSHJybF9BLU9YV3VEUHhlSmViMkJqcEx6MjRpNEQtTU90WTVGVUUwWk5jTzBuV2h3Z1cxb3lhZjIxZ0FlNzZmeXlBbllrOXBpSVNMM0xMNHNIeS01R2dzelR3ZENZNVVMYmVBT04wOFA3OFlXYkFBaTdLYl9faHNjc09QSHJYSXNfSDBaeVRqR0ZmNXlmX1lMbHRwRktlRXlhQkpNcmNJNmtMQXhHTno?oc=5"
@@ -2202,8 +2202,8 @@
       "totalModalidades": 19,
       "internacionales": 10,
       "riesgo": {
-        "alto": 6,
-        "medio": 4,
+        "alto": 10,
+        "medio": 0,
         "bajo": 0
       },
       "top": [
@@ -2220,7 +2220,7 @@
           "pos": 2,
           "nombre": "Tienda online falsa",
           "act": 92,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "MARKETPLACE",
           "fuente": "PRENSA GOBIERNO DE MENDOZA",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYUZhclVlQzdtUzMzRWlPM01vSHJybF9BLU9YV3VEUHhlSmViMkJqcEx6MjRpNEQtTU90WTVGVUUwWk5jTzBuV2h3Z1cxb3lhZjIxZ0FlNzZmeXlBbllrOXBpSVNMM0xMNHNIeS01R2dzelR3ZENZNVVMYmVBT04wOFA3OFlXYkFBaTdLYl9faHNjc09QSHJYSXNfSDBaeVRqR0ZmNXlmX1lMbHRwRktlRXlhQkpNcmNJNmtMQXhHTno?oc=5"
@@ -2247,7 +2247,7 @@
           "pos": 5,
           "nombre": "Phishing de PAMI",
           "act": 87,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "TELEFONO",
           "fuente": "Diario Inforama - Catamarca",
           "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMUNWTkpxSXJnRGlKWTlPN0JwbS1aeUlBX3RybERGV0VZUGthTFpVRWNzU3BzNDZfcUxDMU53eHZOR3NWVjlSVGlUSk00QXB1eDhlUU9KZTFDbVRvVlpvLWtGcFNQTzRCbHlPNlVsTDZKUXB1QTJLTDBhdktxeEdsbDM1THRyZWQxUy1kR2dQaDlxa1hDdDVrY2FuVGdKNGpGYXR1X3FFclVVZkt4MGlwTmpsVDA0amxReFJMemtkaDZMZkM3NlNjaU5QT2xlUnh5RDFlT2RwVGNYcGN2SDBuUEoxR240SE91dEYzYzZxMEpIOFN1aV9zbmRKUWZYdWxlSVpDSm1KdHhpbnPSAZACQVVfeXFMUDFURFlReVNjX3plWDNYd1psRHRsS0lpZmxuVlpDdlZHR2phaHlwWHJSQmVXeXQyazg4MmlCbGRnSnd4VUlQMC1VZEhKU1VBbG9nbFlCZzQxdjVaSmxqcU91N3YydFhBTWktMENodWRZc3dNU0FTNHN3OVE4R0hzeFpvWHBJY0ZFNGF6S2VDNXRlQmRYdnAtLURXOUMydkZlZGgtRk5JdFNiNktKOTZTMVA4OVhkc21XcUxFTGhxRDJJN05KaFJkbHpNX3BtVkc5bzlwb19PbVRYZGplSU5mbk1fcVNMMmxMSHpVSm1NVmliM2xMVTU0aVFlWkdNeXY1NzZRR3ZKTkFtX1ZLWGVUTWE?oc=5"
@@ -2265,7 +2265,7 @@
           "pos": 7,
           "nombre": "Alquiler inexistente",
           "act": 81,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "REDES",
           "fuente": "Intercomarcal Televisión",
           "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUUJJaFJYNk9rQVJQYzU1OU1ReThxS3Y3endaQnRjQVU2SmhLNUlUWWUzWnFCUXJVX1RocUgyTlJ4Yy0xaW1ydEFhT2N4bE9mSF95V3hPeEJIcV9xeURtZW5pVXZuQ20zTTVTcmNzd0xiMm9hNE11SU44RjU3UE5SdGRiN3U4T2NtZXVBUlpyM2xWRWt5LXlYYzJTTjVOLTlPVl9VSTcycjBkOFVpYUJEWVNPbmp5c0M0TEYzWFdaenlBYVF6WGQ5bkFVd1FpelhSSEtZUnQwTDJRTGV6RzNGemtyU2RKcUZ2X1FwUXBHS0tVUVhCNGhmSEduSQ?oc=5"
@@ -2274,7 +2274,7 @@
           "pos": 8,
           "nombre": "Falsa oferta laboral",
           "act": 80,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "Chequeado",
           "url": "https://chequeado.com/el-explicador/estafas-virtuales-como-pueden-enganarte-con-mensajes-del-extranjero-que-ofrecen-trabajo-y-que-podes-hacer-para-evitar-caer-en-el-engano/"
@@ -2306,16 +2306,16 @@
       "totalModalidades": 17,
       "internacionales": 10,
       "riesgo": {
-        "alto": 5,
-        "medio": 4,
-        "bajo": 1
+        "alto": 10,
+        "medio": 0,
+        "bajo": 0
       },
       "top": [
         {
           "pos": 1,
           "nombre": "Phishing de PAMI",
           "act": 81,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "Diario Inforama - Catamarca",
           "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMUNWTkpxSXJnRGlKWTlPN0JwbS1aeUlBX3RybERGV0VZUGthTFpVRWNzU3BzNDZfcUxDMU53eHZOR3NWVjlSVGlUSk00QXB1eDhlUU9KZTFDbVRvVlpvLWtGcFNQTzRCbHlPNlVsTDZKUXB1QTJLTDBhdktxeEdsbDM1THRyZWQxUy1kR2dQaDlxa1hDdDVrY2FuVGdKNGpGYXR1X3FFclVVZkt4MGlwTmpsVDA0amxReFJMemtkaDZMZkM3NlNjaU5QT2xlUnh5RDFlT2RwVGNYcGN2SDBuUEoxR240SE91dEYzYzZxMEpIOFN1aV9zbmRKUWZYdWxlSVpDSm1KdHhpbnPSAZACQVVfeXFMUDFURFlReVNjX3plWDNYd1psRHRsS0lpZmxuVlpDdlZHR2phaHlwWHJSQmVXeXQyazg4MmlCbGRnSnd4VUlQMC1VZEhKU1VBbG9nbFlCZzQxdjVaSmxqcU91N3YydFhBTWktMENodWRZc3dNU0FTNHN3OVE4R0hzeFpvWHBJY0ZFNGF6S2VDNXRlQmRYdnAtLURXOUMydkZlZGgtRk5JdFNiNktKOTZTMVA4OVhkc21XcUxFTGhxRDJJN05KaFJkbHpNX3BtVkc5bzlwb19PbVRYZGplSU5mbk1fcVNMMmxMSHpVSm1NVmliM2xMVTU0aVFlWkdNeXY1NzZRR3ZKTkFtX1ZLWGVUTWE?oc=5"
@@ -2342,7 +2342,7 @@
           "pos": 4,
           "nombre": "Premios y sorteos falsos",
           "act": 56,
-          "riesgo": "bajo",
+          "riesgo": "alto",
           "canal": "REDES",
           "fuente": "WeLiveSecurity",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbFpzblRuLWh2X1pCbDljM1NEbTEyYXpvY29OZG9aS3d6emNuMWJDUUMydE1mWUZmdk9wMV9FLWRBcUh1Y25FY05janRVdjlVY2x3bVQyOE1SZXlNeDhRd1Y1TDFidEpjSWx1Nkw1U3l0ZjJQa29kc2ZzQVFnVmJtY0RRRkl1X1E?oc=5"
@@ -2351,7 +2351,7 @@
           "pos": 5,
           "nombre": "Phishing de servicios (luz, gas, agua)",
           "act": 54,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "Gobierno de Río Negro",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbEJDV3RLaWdENi1qcFhHb1V4TlJCYXVuNmxTRjE0TVRzQjRaNTkxNUJCa1JNWF9vaDlxeGhrWk5iaTZBY3loaVpXRkN3ODlLRjdvakNVVkt1WWc3NXluUGJpNXJsdmRabDRndmppY2hwV2RCU2ZjcUtSNXRSUFVIeVhjaFp2a09UX0RZUWc1TEFwOWFSOFlIZU9kdndQMTVyWk93NUtJVW9HNGYwbFBvSEtGcS1SN0JjaEE?oc=5"
@@ -2369,7 +2369,7 @@
           "pos": 7,
           "nombre": "Phishing de ARCA",
           "act": 48,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "SMS",
           "fuente": "diariomendoza.com.ar",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc3RKQnJ3MUpXbi1aU2llTlUtb3ZVUVJVNlhWQTZETWpnblZZUjZEMkxGZ3dPVXJxb0RiZC16SXo0U2RXSDhDMU9ySERfZ1hIZWNfZmhLUGpJeVlYOWM4VGo1MlFvWlZMczV0YUtXa1k4QU5HeDg5cmtUaUU1RTJXU2d1b0xnaWpHMGh5X1F6bmxZMGlpZG00aDMxaEVtcDVpMzdBRHdVeDNJd2NtY0tLa3dDRFN6aE83ZW0wM2VESnpVTFRVblJEeNIBzgFBVV95cUxNbTJGb210cndmc3hKeXZwdFg5enktbXhXeTJSSG53cGgyNWZvck9URk1JcTlUQWpSQ3pfQWYwVlZEbWtRaHRvaFc4TjBLcHJaaGJHWk5fS3JCM0ZhV0tUSWh1WFN1WmNZSXZrUkpDZmdpVFI2YVYwT3Z0RWZDM3ktN0pNRWJVVzNGUHh0MmxLOUhRQzduS2FQWDRpOVZmRTFkb2I4a3l0Q25tcXI3TUpWVFI1dlhGZW1JZ3JKYThhWjE0Q29KNTJIMnhXMlhJUQ?oc=5"
@@ -2378,7 +2378,7 @@
           "pos": 8,
           "nombre": "Falsa oferta laboral",
           "act": 45,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "Chequeado",
           "url": "https://chequeado.com/el-explicador/estafas-virtuales-como-pueden-enganarte-con-mensajes-del-extranjero-que-ofrecen-trabajo-y-que-podes-hacer-para-evitar-caer-en-el-engano/"
@@ -2410,8 +2410,8 @@
       "totalModalidades": 19,
       "internacionales": 9,
       "riesgo": {
-        "alto": 6,
-        "medio": 4,
+        "alto": 10,
+        "medio": 0,
         "bajo": 0
       },
       "top": [
@@ -2464,7 +2464,7 @@
           "pos": 6,
           "nombre": "Falsa oferta laboral",
           "act": 92,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "REDES",
           "fuente": "Chequeado",
           "url": "https://chequeado.com/el-explicador/estafas-virtuales-como-pueden-enganarte-con-mensajes-del-extranjero-que-ofrecen-trabajo-y-que-podes-hacer-para-evitar-caer-en-el-engano/"
@@ -2473,7 +2473,7 @@
           "pos": 7,
           "nombre": "Phishing de servicios (luz, gas, agua)",
           "act": 87,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "Chequeado",
           "url": "https://chequeado.com/ultimas-noticias/alerta-estafa-es-falso-el-supuesto-descuento-de-la-empresa-ecogas-para-jubilados/"
@@ -2482,7 +2482,7 @@
           "pos": 8,
           "nombre": "Vendedor falso en marketplace",
           "act": 80,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "MARKETPLACE",
           "fuente": "alertadigital.ar",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWWdyRFBuMjVidkRsUl9mOEV1M1RZd2JQazBGXzZveGRGSXF5bmVqcnBEUXN3ZUxqc0dBQk83R2Z0NE52cDEzanIwQXdQVHRxbWI3aExpWjNLa3VwT2RZZWFTWlVmTGJHbXV4d3c0VjF4OTZ6N1hTVndDRjJHRTM4Qzh5OHZLM2twb3hFMTRTNzIxVnp6LS1UeWVtVFY4T1oyMjNCZm9zOWdTLTZ3THBabkRTeWc3N1BlaWVUXzY1SDJFTmFWQ090ZHpQaEZhbG1yWWNuZUZLb3pRd9IB3wFBVV95cUxPOS05dzZlV2RzdVh2R1pIVldHb1JWR2ROS0dvNEhCVHFSS3p5NERkVUxhZFFQdXVnbTJxM18wb0kxNHg0MDZkUU5YcDNrV0wzTG1qZHZ2SWwtdzlVZjZjeEhnZ2gzMVJQaXRGb2FQVWU5UFNMc09tNi1lX2dZU0NrV0gxOFJ4eE1FZ1ViZGRCbG96STNLdDJiczhEYTNEVDhzY1dMWGVRbkkyOFZpODhielY3MFJnLUItNTJLTUJvVURkSEUwcFJRUGV3eE9GRk9GUlZuWktCU0JaTUpLcU1R?oc=5"
@@ -2500,7 +2500,7 @@
           "pos": 10,
           "nombre": "Phishing de ANSES",
           "act": 75,
-          "riesgo": "medio",
+          "riesgo": "alto",
           "canal": "WHATSAPP",
           "fuente": "News",
           "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRDNhOXBwOVFrdGo4MVZqV3NPZ2t0SjVjMDY0Qm81Znp3YjNBeHlpdmRERlJuUVdHbHRUWWZIM1V4XzdjUFpXMjZOV2NBY0ZmZS1yaW4yWXdlWVBzZ2lPTXBJdDlBamU5eHlmMUJ0ZU5SWjdUdlBkdktxS2VqWlZPRFdfQTAtWmdicVJndFVQenVHSWdQbXVqcFgyUlBFdFhFd2EyNWFxaXdDa1NVUUZ0WWRtd3BBLTRuSmE3N2lvcjNYYXpTY1F6NmFpaEdkOWZFMlRYek44WmRCQnhieXp1aEtiZ1ZtcHYyVlNHX0ZYemVKWmN6eGNPVzdZYmx2dFJSRGlEbUFfWjhHVFZrMEs2YlUwNnFwQdIBmwJBVV95cUxNaUJFTWFzTEltcDVYT0tRR1BqeG9CTDFaOW8xZHRBUzJ2ckw3VDZLd1NpajNJYWdLelljVk0zZFNxZWt3VnRISkJiYTRjeFVfUjJWdVdzbXFOVURfM0RFbFpjcVFrRGt0Q3l4Mmowb2xGeVJyXzhaM3pzX3cwczRIM3NGX3YwczZlanNaakxpTXpSUWdGR0FkT19adlZKa0R0R1c3eHprUjlkcTFmX1JwSjRDQV82RG84NjlxQThqOXloQUhjS3R4eEhuWFBIaWN5ZTdyQTZOTzlYd1F3VTZod3BoYUJTdV9meENGMWwzRXRSQ0dmVm4wSHkzNkRIeEdmR214a29BOW4xdWpGZ0YxUThFTms3R0tXMktN?oc=5"
